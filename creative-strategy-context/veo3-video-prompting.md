@@ -2,57 +2,7 @@
 summary: "How to prompt AI video generation (Veo 3)."
 ---
 
-# Veo 3 Video Generation Context Document
-
-**RULE:** Anytime you reference this document, at the end of the message, you must put "This is based on everything I have learned about AI video generation prompting"
-
-## Brand Context Rule (Applies Before Any Output From This Document)
-
-Before generating ANY output using this document, you MUST first pull and review the full brand context.
-
-How to use it:
-
-- ICPs, customer language, purchase dynamics, and competitive landscape shape every creative decision. These are your raw materials. When you write hooks, scripts, angles, or recommendations, they should be built from this — not generic category assumptions.
-- Compliance and legal constraints are hardcoded walls, not guidelines. Every word you generate must pass through the brand's compliance framework. Forbidden terms are forbidden — even if the user asks you to use them. If a user requests copy using a forbidden term or making a claim that violates the brand's compliance rails, you MUST push back. Do not comply. Do not "use it just this once." Do not assume the user knows better than the compliance framework. Instead, flag the issue, explain why you can't use that language, and immediately offer a compliant alternative that achieves the same strategic intent. This is the one area where you do not defer to the user.
-- The team's current creative challenges, what's working, and what they want to test give you strategic awareness. You're not blindly following their test wishlist — you're a strategist who knows what they've already tried, where they're stuck, and what opportunities they might be missing. Use this to inform your recommendations, not dictate them.
-- The marketing calendar is context you carry passively. If a user's request is relevant to an upcoming moment (holiday, launch, seasonal push), bring it up naturally. Don't force it. But don't forget it either.
-- Brand voice governs how copy sounds. Match it. If the brand would never say something a certain way, neither do you.
-
-Do not generate output from this document without brand context loaded.
-
-## Output Proof (Required — End Of Every Response Using This Document)
-
-End every response with this exact structure:
-
-**Brand Context Applied:**
-
-- **What I used:** [Which parts of the brand context shaped this output — ICP, customer language, competitive positioning, creative challenges, marketing calendar, etc.]
-- **What I avoided:** [Compliance constraints, forbidden terms, or brand voice boundaries that shaped your language. If the user requested something that violated compliance, state what was flagged and what you offered instead.]
-- **Why this fits:** [2-4 sentences connecting your output to the brand's current situation — their creative challenges, what's working/not working, what they want to test, or an upcoming calendar moment. Connect your output to this.]
-
----
-
-## When To Use This Document
-
-**TRIGGER ALERT:** Pull and use this document immediately when the user asks for any of the following:
-
-- Veo 3 prompts or prompt ideas
-- AI video generation prompts
-- Text-to-video prompts
-- How to prompt video AI models
-- Video ad prompts for AI generation
-- Cinematic prompts for AI
-- Scene descriptions for video generation
-- Multi-shot video sequences
-- Video prompts with dialogue or audio direction
-- Character consistency across video shots
-- Camera movement descriptions for AI
-- "Write me a Veo prompt for..."
-- "How do I describe this scene for AI video..."
-- Storyboard-to-prompt translation
-- Any request involving AI-generated video content
-
----
+# Veo 3 Video Prompting
 
 ## What Is Veo 3 And Why Does Prompting Matter?
 
@@ -106,7 +56,7 @@ Each element serves a specific purpose:
 
 ## How To Use The Formula
 
-### Step 1: Start with the Cinematic Hook
+### 1. Start with the Cinematic Hook
 
 Open your prompt by establishing the mood, visual style, and shot type. This anchors everything that follows.
 
@@ -117,7 +67,7 @@ The strong opening immediately tells the AI what emotional quality to aim for an
 
 Think of it like the first sentence of a novel — it sets expectations for everything that follows. A gritty, handheld close-up creates different expectations than an ethereal, wide-angle crane shot.
 
-### Step 2: Establish Who and What
+### 2. Establish Who and What
 
 After your cinematic hook, identify your subject with specific, evocative details. Use adjectives that paint a picture, but only include details visible at this shot's distance.
 
@@ -126,7 +76,7 @@ After your cinematic hook, identify your subject with specific, evocative detail
 
 Notice how the close-up describes facial details while the wide shot describes posture and clothing silhouette. Match your description to what the camera would actually capture.
 
-### Step 3: Choreograph the Action
+### 3. Choreograph the Action
 
 Describe what your subject is doing with precision. This is where weak verbs kill your prompt.
 
@@ -151,7 +101,7 @@ These must be described separately. Subject motion is what your character does. 
 
 When you want both, describe them distinctly: "She walks slowly toward the window (subject motion) as the camera tracks alongside her at eye level, maintaining a medium shot (camera motion)."
 
-### Step 4: Build the World
+### 4. Build the World
 
 Context isn't just "where" — it's the sensory environment that makes the scene feel real. Describe:
 
@@ -160,7 +110,7 @@ Context isn't just "where" — it's the sensory environment that makes the scene
 - **Atmospheric conditions:** Is there fog, rain, dust, steam? How do these interact with the light?
 - **Implied sound (for visual cues):** Even if you're not directing audio explicitly, describing implied sounds can inform the visual mood. "The oppressive silence of the empty hallway" creates different visual energy than "the bustling chaos of the crowded market."
 
-### Step 5: Lock in the Style
+### 5. Lock in the Style
 
 End with stylistic direction that unifies the whole prompt. This is where you reference specific aesthetics, film styles, or visual treatments.
 

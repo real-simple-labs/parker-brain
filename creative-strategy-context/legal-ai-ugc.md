@@ -55,5 +55,3 @@ This is a flag to raise, not a legal judgment to make on the brand's behalf. Poi
 
 - `ai-static-ad-generation.md`, `veo3-video-prompting.md`, `ai-animation-prompting.md` — where AI creative that may contain synthetic humans gets generated; the disclosure trigger lives at that step.
 - `algospeak.md` — the sibling compliance layer: platform content policy and the guardrails that keep a brand's account alive.
-
-This is everything I know about the legal side of AI UGC.

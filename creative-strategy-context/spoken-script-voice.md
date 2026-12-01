@@ -11,29 +11,19 @@ corpus_studied: 30+ real scripts across paid video, competitor examples, expert-
 
 Our scripts sound written. Real winning scripts sound spoken. The gap is the whole problem.
 
-A written script is built for the eye. Balanced clauses, parallel lists, clean grammar, every sentence the same temperature. A spoken script is built for the mouth. It starts in the middle, drops words, repeats itself, breaks grammar, and changes speed constantly. When a human reads a written-sounding line out loud it dies. When a human reads a spoken-sounding line out loud it lands, because that is how the human was going to say it anyway.
+A written script is built for the eye. Balanced clauses, parallel lists, clean grammar, every sentence the same temperature. A spoken script is built for the mouth. It starts in the middle, drops words, repeats itself, and breaks grammar. When a human reads a written-sounding line out loud it dies. When a human reads a spoken-sounding line out loud it lands, because that is how the human was going to say it anyway.
 
 This document is the doctrine. It does two jobs. First, it shows how winning scripts actually sound, pattern by pattern, with real quoted lines. Second, it gives the method for studying any brand's own account so adaptation lands in that brand's register and not in generic ad-voice. Read it before writing any script. Audit every script against it before output.
 
 The studied corpus is the authority. Nothing below is theory.
 
-This doc has a written twin: `ai-writing-tells.md` carries the written-slop signs — vocabulary tiers, rhetoric, and formatting tells — that mark generated copy whether or not it is spoken, plus the lint-then-judge review every creative deliverable passes before shipping. Scripts pass both docs; this one governs the spoken register.
+This doc has a written twin: `ai-writing-tells.md` carries the written-slop signs — vocabulary tiers, rhetoric, and formatting tells — that mark generated copy whether or not it is spoken, plus the lint-then-judge review that hooks, headlines and other written copy pass before shipping. Scripts are held to both docs; this one governs the spoken register.
 
 ---
 
 ## Part 1: How winning scripts actually sound
 
-### Pattern 1: Sentences are short, and the length jumps around
-
-Real scripts do not hold a steady sentence length. They snap between two-word fragments and long run-ons, and the jumping is the rhythm. The page-written instinct is to make every sentence a complete, medium-length thought. The mouth does the opposite.
-
-- A comedy apparel script used a one-word numbered beat, then a long complaint, then another one-word beat. The length jump is the move.
-- A testimony script dropped a short honest caveat right after two longer setup lines.
-- A creator proof script used a two-word fragment as the whole punchline.
-
-The measure: read the script aloud and watch where you breathe. If every breath comes at the same interval, the rhythm is written. Winning scripts make you breathe at uneven intervals.
-
-### Pattern 2: Contractions and elisions everywhere: the mouth never spells it out
+### Pattern 1: Contractions and elisions everywhere: the mouth never spells it out
 
 Every winning script contracts. "You are" is always "you're." "It is" is always "it's." And past the textbook contractions, real scripts elide the way speech actually slurs. Dropping the back half of words, swallowing "going to" into "gonna," "them" into "'em."
 
@@ -43,7 +33,7 @@ Every winning script contracts. "You are" is always "you're." "It is" is always 
 
 A script with zero contractions reads as a press release. A script that also elides reads as a person.
 
-### Pattern 3: Fragments are sentences
+### Pattern 2: Fragments are sentences
 
 Real speech is full of fragments that a grammar checker would flag. They are not errors. They are emphasis. A fragment lands harder than a complete sentence because it strips out everything but the hit.
 
@@ -52,7 +42,7 @@ Real speech is full of fragments that a grammar checker would flag. They are not
 - "I'm extension-free. It's so healthy." A simple fragment can sound more human than a polished claim.
 - "Yikes... yellow pee?" The fragment works because it sounds like a real reaction, not a product benefit.
 
-### Pattern 4: Real speakers start in the middle and leave the mess in
+### Pattern 3: Real speakers start in the middle and leave the mess in
 
 Written scripts open with a clean topic sentence. Spoken scripts open mid-thought, with a filler, a false start, or a stammer. And the mess is what reads as real.
 
@@ -63,7 +53,7 @@ Written scripts open with a clean topic sentence. Spoken scripts open mid-though
 
 The discipline that feels wrong but is right: leave the "so," the "okay," the "um," the small stumble. Polishing them out is what makes a script sound like an AI wrote it.
 
-### Pattern 5: Direct address: "you" and "your," constantly, about the body
+### Pattern 4: Direct address: "you" and "your," constantly, about the body
 
 Winning scripts talk *to* one person about *their* specific situation, and they name body parts and private problems out loud. The copy is not about the product. It is about the viewer's body.
 
@@ -72,7 +62,7 @@ Winning scripts talk *to* one person about *their* specific situation, and they 
 - A partner-targeted script repeated "this" while pointing at the problem on screen.
 - An expert creator opened by naming the viewer's urgent symptom and the expert's own lived version of it.
 
-### Pattern 6: Repetition as emphasis: say it twice, say it three times
+### Pattern 5: Repetition as emphasis: say it twice, say it three times
 
 Written copy fears repetition and reaches for a synonym. Spoken copy repeats the exact word, because repetition is how the voice underlines. The studied scripts repeat openers, repeat structures, repeat the punch.
 
@@ -81,7 +71,7 @@ Written copy fears repetition and reaches for a synonym. Spoken copy repeats the
 - "I'm ordering it right now! I'm ordering it right now!" The repeated sentence is the emotion.
 - "Nothing digs in, nothing gaps, and nothing needs fixing." Anaphora the mouth can ride.
 
-### Pattern 7: Specificity: numbers, brand names, places, exact body facts
+### Pattern 6: Specificity: numbers, brand names, places, exact body facts
 
 Winning scripts are concrete to the point of over-sharing. They name the real number, the real city, the real competitor, the real measurement. Vague copy reads as marketing; specific copy reads as someone who actually knows.
 
@@ -91,7 +81,7 @@ Winning scripts are concrete to the point of over-sharing. They name the real nu
 - A physician-led script named one technical lab marker, and that specificity was the whole proof moment.
 - A hydration script used the exact electrolyte count and sugar count instead of vague replenishment language.
 
-### Pattern 8: Transitions are spoken, not signposted: and they vary
+### Pattern 7: Transitions are spoken, not signposted: and they vary
 
 The written instinct is to bridge every beat with the same connective tissue: "but here's the thing," "the best part?," "here's why." Real scripts transition by just moving. A hard cut to the next thought, a "so," a "and," a question, or simply the next fragment. They almost never use the same bridge twice.
 
@@ -102,7 +92,7 @@ The written instinct is to bridge every beat with the same connective tissue: "b
 
 Across the entire corpus, "but here's the thing" appears zero times. That phrase is an AI tell, not a human transition.
 
-### Pattern 9: CTAs sound like a friend's recommendation, not an ad close
+### Pattern 8: CTAs sound like a friend's recommendation, not an ad close
 
 The studied CTAs are conversational, low-pressure, and often framed as personal advice or risk reversal. They rarely say "Buy now." They say "give it a shot," "nothing to lose," "thank me later," "go check them out."
 
@@ -111,7 +101,7 @@ The studied CTAs are conversational, low-pressure, and often framed as personal 
 - A consistency-based CTA closed with a soft "thank me later" style nudge.
 - "go pick these up... so I hope this helps." (organic petite creator). The softest possible close, and it is the highest-engagement organic unit in the set
 
-### Pattern 10: Humor and self-awareness break the ad frame
+### Pattern 9: Humor and self-awareness break the ad frame
 
 The comedy-register winners earn attention by being willing to be silly, crude, or self-mocking in a way no AI default reaches for. The joke is specific and a little unhinged.
 
@@ -201,18 +191,14 @@ These are operational. Apply them while writing and while auditing.
 Every line has to survive being said out loud by a real person on camera. If a line can only be read, it fails. The test is not "does this look good". It is "would a human say this exact string of words."
 
 ### Make the read-aloud test operational
-Read the full script out loud, at performance speed, before output. Three specific checks:
-1. **Breath check.** Mark where you naturally pause for breath. If the pauses are evenly spaced, the sentence-length variety is too flat. Break some sentences, run others together.
-2. **Stumble check.** Find any line you stumble on while reading. A line you trip over is a line the talent will trip over. Either it is too long, too grammatical, or too written. Rewrite it the way you would actually say it.
-3. **Cringe check.** Find any line that makes you feel like you are reading an ad. That line has an AI tell in it. Usually an em-dash cadence, a triplet, or a signposted transition. Cut it to plain speech.
+Read the full script out loud, at performance speed, before output. Two specific checks:
+1. **Stumble check.** Find any line you stumble on while reading. A line you trip over is a line the talent will trip over. Either it is too long, too grammatical, or too written. Rewrite it the way you would actually say it.
+2. **Cringe check.** Find any line that makes you feel like you are reading an ad. That line has an AI tell in it. Usually an em-dash cadence, a triplet, or a signposted transition. Cut it to plain speech.
 
 ### Keep the mess
 Do not polish out the "so," the "okay," the "um," the repeated word, the small false start. They are the realness. The instinct to clean them is the instinct that produces AI-sounding scripts. This does not mean inventing fake stumbles. It means not deleting the natural ones, and writing openers that start mid-thought the way speech does.
 
 **This is the default for every script, not an optional flavor.** A draft with no disfluencies is not done. Place each one where the thought genuinely turns, in the brand's register, sourced from the brand's real transcripts, never generic "um, like." The single exception is a brand whose voice profile or explicit instruction calls for a clean, polished read; when you take that exception, note it in one line.
-
-### Vary the speed on purpose
-Mix two-word fragments with long run-ons in the same beat. The jumping is the rhythm. A script where every sentence is the same length is written, not spoken.
 
 ### Name the concrete thing
 Numbers, brand names, cities, body parts, exact sizes, real competitors. Specificity is credibility. Reach for the named thing over the abstract benefit every time.
@@ -245,7 +231,7 @@ This is the purest spoken voice in the whole corpus, because no agency touched i
 
 ## Part 5: The brand script-voice profile method
 
-Before adapting any script for a brand, build that brand's voice fingerprint from its own account. This is what makes adaptation land in the brand's register instead of in generic ad-voice. The operational steps live in the process file `skills/scriptwriting/processes/build-brand-voice-profile.md`. The doctrine is here.
+Before adapting any script for a brand, build that brand's voice fingerprint from its own account. This is what makes adaptation land in the brand's register instead of in generic ad-voice.
 
 ### What to pull
 Pull the brand's own winning video scripts first. Top spenders and top hook-rate units from the brand's ad account, with full transcripts. Ten to fifteen scripts is enough to see the fingerprint. If the brand's own account is thin or too polished to read a voice from, pull the captured competitor and inspo scripts already in the brand's vault next, then the niche's top organic creators. The brand's own account is always the first source; organic is the purest spoken register when you need to hear how the audience actually talks.
@@ -272,7 +258,6 @@ A short voice fingerprint: pacing read, diction list with exact recurring phrase
 
 Read the line out loud. If a real person would say it that way to a friend, keep it. If it sounds like an ad, it has a tell. Find it and cut it to plain speech.
 
-
 ## Two more tells: rhythm and cleanliness
 
 **The stacked-declarative drumbeat.** Short parallel statements are punchy alone and robotic in sequence. When consecutive lines share the same shape, the script stops sounding like a person and starts sounding like copy: a human builds a rhythm and then breaks it with a fragment, a sentence that runs long and corrects itself midway, or a stray aside. The check: if three consecutive lines share a structure, rewrite the middle one into a different shape.
@@ -288,21 +273,6 @@ Read the line out loud. If a real person would say it that way to a friend, keep
 **Acting notes.** Parenthetical emotion directions on dialogue are the writer doing the actor's job, and they are where generated scripts hide feelings the words failed to carry. If the line needs a note to land, rewrite the line until it lands alone. Physical direction belongs in the visual column and only when it traces to an observed shot.
 
 **The page test, inverted.** These are spoken scripts. The draft is not done when it reads well. It is done when saying it out loud feels like something a person would actually say to someone they know, hesitations and all. Read it to an empty room before delivering it. If your mouth stumbles or your ear flags a line as copy, the line is wrong.
-
-## Written customer language is not spoken customer language
-
-Customer language is the raw material, but it arrives in two registers, and the register of the *source* has to match the register of the *deliverable*.
-
-A review, a post-purchase survey answer, a Reddit comment — these are **written**. The customer typed them, edited them, punctuated them. Carried into a written deliverable — a static headline, a review headline, overlay copy — they are perfect verbatim, and the rule stands: ship them untouched.
-
-Carried into a spoken script, a written verbatim is a trap. Nobody *says* their own review. Typed sentences are too complete, too punctuated, too composed for a mouth — a written-cadence line read aloud is itself a tell, the same class of miss as an em-dash. So the rule for spoken work is **voice it, don't paste it**: keep the customer's exact vocabulary — their words for the problem, the body part, the product, the feeling are the grounding and the gold — but re-cadence the line for the mouth. Break the typed sentence. Add the disfluencies where the thought genuinely turns: the "so," the "like," the "honestly," the "you know," the repeated word, the small false start — placed per the keep-the-mess rule, in the brand's register, never sprinkled as decoration.
-
-- WRITTEN SOURCE (review, ships as-is on a static): "I forgot I was even wearing them by lunch, no red marks at all."
-- SPOKEN LINE (the voiced adaptation): "And guys I literally forgot I was wearing them. Look. No red marks. None."
-
-The customer's words survived: forgot I was wearing them, red marks. The typed cadence did not, because the mouth was never going to say it that way. And note what the voicing did *not* add: no written pause dressed as an em-dash, no "honestly?" self-question — the emphasis is spoken words ("guys," "literally"), because the voicing rules are still these rules.
-
-**The provenance shape.** Voicing a verbatim must not break its trail back to the source. The exact written verbatim lands in the Script Brief's key VoC phrases with its source, and the script line is presented as its voiced adaptation. The grounding review traces the brief's verbatim to the vault; the voice review checks the spoken line was voiced rather than pasted. One customer phrase, two registers, both accounted for.
 
 ## The hundred-script rule
 

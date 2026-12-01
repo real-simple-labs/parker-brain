@@ -1,5 +1,5 @@
 ---
-summary: "The written AI-slop signs — vocabulary, rhetoric, and formatting tells that mark generated copy — and the lint-then-judge review every creative deliverable passes before it ships."
+summary: "The written AI-slop signs — vocabulary, rhetoric, and formatting tells that mark generated copy — and the lint-then-judge review creative copy passes before it ships; scripts and recreations run it only when asked."
 status: pending Jimmy's review [~]
 purpose: The doctrine of written AI tells across every creative deliverable — headlines, hooks, overlay and static copy, ad-prompt spoken lines, iteration copy, and the written surface of scripts. The spoken twin is spoken-script-voice.md; this doc covers what shows up on the page.
 source: "Generalized from Wikipedia: Signs of AI writing (en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), retrieved 2026-07-03. The sign inventory is stated by that source and adapted here for marketing creative; the WRONG/RIGHT contrasts are Parker's application of it."
@@ -20,6 +20,8 @@ The tells are not mysterious. They are a finite, named inventory — catalogued 
 ## How the check runs: lint, then judge
 
 The check is two layers, in order, and the order matters.
+
+Two skills don't run it on their own: `scriptwriting` and `recreate`. An adaptation's job is to stay close to its source, and a rewrite pass pulls the lines away from it. There the tells below are the writer's own check, and this review runs when the user asks for it.
 
 **Layer 1 — the mechanical scan.** Run `scripts/voice-lint.py` on the draft. It detects the pattern-shaped tells below deterministically: flagged-word hits, the named constructions, dash cadence, balanced triplets, weasel attributions. It reports per line with a density score. The linter cannot be argued with, which is the point — it exists so no draft ships because the writer talked itself into "this one's fine."
 
@@ -93,7 +95,7 @@ Synonym-cycling to avoid repeating a word real speech would just repeat: "the je
 This section is load-bearing. The source inventory itself carries the caveat, and it survives the adaptation:
 
 - **One flagged word is not a verdict. Clustering is.** The linter reports density for a reason. A single "unlock" in an otherwise human draft is noise; judge the pattern.
-- **Customer verbatims are exempt — register-aware.** If a real customer said "this seriously transformed my mornings," the verbatim's *language* ships untouched, flagged word and all. Real language beats the list, always. The reviewer's job is to check the *source*, not to sand the quote. In **written deliverables** the whole verbatim ships as-is. In **spoken deliverables** the exemption covers the customer's vocabulary, not their typed cadence: a written review pasted into a script as a spoken line is itself a tell, and the fix is voicing it — same words, re-cadenced for the mouth — per the written-vs-spoken rule in `spoken-script-voice.md`.
+- **Customer verbatims are exempt.** If a real customer said "this seriously transformed my mornings," the verbatim's *language* ships untouched, flagged word and all. Real language beats the list, always. The reviewer's job is to check the *source*, not to sand the quote.
 - **The brand's corpus outranks the inventory.** If a brand's winning ads genuinely use a pattern on this list, the voice profile records that and the profile wins. The list describes model defaults, not universal bans.
 - **Humans increasingly write like models.** The tells are drifting into human speech, which is exactly why the check is density-and-pattern, never gotcha-on-a-word.
 - **Clean-but-generic is the residual failure.** Stripping every tell from a draft written without brand context produces copy that offends no one and sounds like no one. The tells check removes the AI surface; only the voice profile and real customer language supply a voice. If a draft passes the lint and still sounds like anybody, the problem is upstream — a thin voice profile — and the fix is more corpus, not more scrubbing. The voice reviewer says so with a `needs-corpus` verdict, which ends the gate and names the missing corpus instead of flagging the same lines forever.

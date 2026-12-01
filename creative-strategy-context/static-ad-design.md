@@ -83,5 +83,3 @@ The whole philosophy in one line: be intentional with every choice. Know what yo
 - `ai-static-ad-generation.md` — the prompt-template library that executes these design choices in AI image tools.
 - `hooks.md` and `hook-psychology.md` — the hook is a hook whether it's the first frame of a video or the biggest text on a static.
 - `ad-formats/static/index.md` — the taxonomy of static ad formats.
-
-This is everything I know about static ad design.

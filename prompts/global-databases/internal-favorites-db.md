@@ -72,7 +72,7 @@ The team makes the final keep-archive-update calls. Parker does not archive an i
 
 The internal favorites DB loads into Parker skills as a high-priority, human-vetted reference surface. The retrieval order across the three databases is: internal favorites first for human-vetted matches, Parker favorites second for Parker's codified patterns, global DB third for the long-tail search.
 
-- **`/Users/jimmyslagle/Parker-skills/skills/scriptwriting/processes/find-reference-ads.md`** — searches the internal favorites DB first; a human-vetted match wins against anything else. The reason_why_saved field is what the strategist reads to decide whether the reference applies to the current brand work.
+- **`.claude/skills/scriptwriting/SKILL.md`** — the scriptwriting skill's reference search looks in the internal favorites DB first; a human-vetted match wins against anything else. The reason_why_saved field is what the strategist reads to decide whether the reference applies to the current brand work.
 - **`/Users/jimmyslagle/Parker-skills/skills/iterations/processes/frankenstein-stitch.md`** — anchors stitches in internal favorites entries when available, since the human-written reason_why provides a clearer constraint on what to preserve in the stitch.
 - **`/Users/jimmyslagle/Parker-skills/skills/iterations/processes/mashup.md`** — uses internal favorites as the safe seed for the mashup, since the human-vetted entries are higher-confidence ports.
 - **`/Users/jimmyslagle/Parker-skills/skills/iterations/processes/hook-iteration.md`** — pulls internal favorites hooks first.

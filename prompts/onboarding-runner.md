@@ -168,7 +168,6 @@ Every prompt's output gets a check before any node that depends on it runs. Do i
 - counts carry their denominators; no invented, smoothed, or filled numbers;
 - the open-loops tail is present and in the canonical four-part form;
 - `generated_on` and `refresh_by` are stamped;
-- the sign-off lines for the method docs the prompt required to be loaded are present — the proof the expertise was actually read, not skipped;
 - the output reads as built from the full prompt, not a paraphrase of it — whole missing sections are the tell that the prompt was shortened;
 - the doc meets its evidence floor (below), or names each shortfall the data couldn't fill;
 - no reasoning repeats word for word across entries (a grade, a ranking reason, a persona line): a sentence that repeats means the text came from a template, not from each entry's evidence;

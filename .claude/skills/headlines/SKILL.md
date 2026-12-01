@@ -99,7 +99,6 @@ The gate's receipt, required on every set: the `creative-voice-review` verdict (
 - **No headline set ships without the `creative-voice-review` gate run to its end: `ships`, `needs-corpus`, or three passes with the open flags shown as unresolved.** The independent agent runs the mechanical lint (`scripts/voice-lint.py`) and the judgment pass against `ai-writing-tells.md`; its verdict and the before/after lint density appear in the Voice Review block. Self-review does not substitute — the reviewer must not be the writer.
 - **Under 10 words.** Always. If it can be shorter, make it shorter.
 - **Specific ICP + specific emotion.** Every headline targets a specific person feeling a specific emotion. Generic headlines fail.
-- **Customer language only.** No marketing voice, no dictionary words. Read it out loud — would the actual customer say this to a friend?
 - **Cold-audience first.** Headlines must work for cold audiences. Cold-focused headlines work for both cold and warm; warm-focused headlines never scale.
 - **Clear beats clever.** Simple language, no jargon. State the transformation, benefit, or identity signal directly.
 - **Fifth-grade reading level or below.** No words over 3 syllables unless absolutely necessary.

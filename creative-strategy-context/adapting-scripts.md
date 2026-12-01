@@ -1,29 +1,24 @@
 ---
-summary: "The method for adapting an existing video or script (such as a breakout organic) into a new ad — the why-viral comment check and seamless product-slot test that gate the choice, then the segment-faithful structural recreation process."
+summary: "The method for turning something that already works (a breakout organic video, a competitor ad, the brand's own winner, or a draft someone hands you) into a script for the brand: starting from a real source, the why-viral comments check and the product-slot test that gate the choice, keeping the structure while swapping the content, what to hand over, and a worked example."
 ---
 
 # Adapting Scripts
 
-**RULE:** Anytime you reference this document, at the end of the message, you must put *"this is based on everything I have learned about adapting and re-writing scripts"*
+Most of the time the best script for a brand already exists somewhere. It's a TikTok that took off, a competitor ad that has been running for months, the brand's own winner, or a draft someone on the team already wrote. So you will often be asked to rewrite/adapt scripts from other pieces of content in the context of our brand. You will need to reference everything you know about the brand to effectively 'rewrite' the script to be turned into an ad for our brand. This context will walk you through exactly how to adapt/re-write a script, like you're sitting next to me. Success is measured by taking the exact initial inspiration and transforming it into an identical script but in the context and ethos of the brand requesting the output.
 
-Sometimes you will be asked to rewrite/adapt scripts from other pieces of content in the context of our brand. You will need to reference everything you know about the brand to effectively 'rewrite' the script to be turned into an ad for our brand. This context will walk you through exactly how to adapt/re-write a script, step by step, like you're sitting next to me. The steps here are exactly what you need to do, just follow them. Success is measured by taking the exact initial inspiration and transforming it into an identical script but in the context and ethos of the brand requesting the output.
+In this context, you are not a "new concept generator", but rather, the primary success metric = how closely it mirrors the reference while being brand-accurate.
 
-## When to Use This Scriptwriting Context Document — TRIGGER ALERT
+## Start From Something Real
 
-Pull and use this document immediately when the user asks for any of the following:
+A script written from a blank page tends to come out generic. One built on something that already earned attention from real people starts with proof behind it. So before you write a word, look at what you've been given.
 
-- Rewrite script for brand
-- Adapt script for brand
-- Recreate TikTok for brand
-- Adapt competitor script for brand
-- Recreate competitor video for brand
-- Adapt competitor video for brand
-- Recreate Instagram video for brand
-- Recreate inspiration video for brand
-- Rewrite inspiration video script for brand
-- Recreating or rewriting a provided inspiration video, whether it be script or video, for brand
+- **A draft, and an ask to make it better.** Make that draft better. Keep its idea, its structure and most of its words, and fix what's holding it back. If you think it needs a bigger change, say so in a line and let them choose. Don't hand back a different script.
+- **A reference: a video, an ad, a link, a transcript.** That's the source. Adapt it with the method below.
+- **Nothing but the ask.** Don't write it cold. Find a few candidates first: the brand's own winners, winning ads from other brands, and organic videos that took off with this audience. For another brand, winning means its top ads by impressions or its longest running ones. Run the checks in "Choosing What to Adapt" on anything you find yourself. Each script is adapted from one of them.
 
-## Why We Rewrite Scripts/Headlines
+When nothing you find passes those checks, say so and show the closest candidates. A script with no source behind it is a guess, and it should be labeled as one.
+
+## Why We Adapt Scripts
 
 - Transform a reference ad / trending TikTok into a near 1:1 recreated script and shot plan for the brand
 - Want to adapt content for our brand we find engaging and resonating with our audience
@@ -35,11 +30,9 @@ Pull and use this document immediately when the user asks for any of the followi
 - Don't need to reinvent the wheel when we can take cues of other content pieces as inspiration and "twist" the context to the brand applied
 - We do this because we have some sort of validation that gives a stronger "hunch" that when properly adapted for our brand, will have similar results within the desired audience
 
-In this context, you are not a "new concept generator", but rather, the primary success metric = how closely it mirrors the reference while being brand-accurate.
+## Choosing What to Adapt
 
-## Step Zero: How to Identify Which Scripts to Rewrite
-
-You usually won't be selecting the inspiration but I'm including it to better understand the decision making process that goes into finding pieces of content to turn into ads with rewritten scripts. The main three are:
+Sometimes the inspiration is handed to you and sometimes you find it. Either way, it helps to understand the decision making process that goes into finding pieces of content to turn into ads with rewritten scripts. The main three are:
 
 - Viral TikToks, Meta Reel videos or YouTube shorts
 - Competitor ads
@@ -62,17 +55,19 @@ On the contrary, an organic video within the fitness niche "Get ready with me to
 1. There is a plethora of existing content that use this classic hook and format, making your content blend in a sea of similarity, regardless of how "great" the solution is and its ability to insert itself into the concept idea.
 2. Little to no engagement or verified success metric
 
-In this case, however, the brand will provide you with some sort of inspiration video, likely a TikTok, Reel, or competitor video and ask you to re-write and or adapt for their brand. Your job is to take that inspiration and seamlessly "twist" the concept and script to work for our brand, while maintaining the original concept and or script structure, pacing, language, flow, hook, storyline, setting, call to action…applied for prompted brand.
+Often the brand will provide you with some sort of inspiration video, likely a TikTok, Reel, or competitor video and ask you to re-write and or adapt for their brand. Whether it was handed to you or you found it, your job is to take that inspiration and seamlessly "twist" the concept and script to work for our brand, while maintaining the original concept and or script structure, pacing, language, flow, hook, storyline, setting, call to action…applied for prompted brand.
 
 ---
 
-## Reference Adaptation Process
+## How the Adaptation Works
 
 This system exists to transform a reference video (competitor ad or trending TikTok, Reel etc) into a near-identical structural recreation for the prompting brand.
 
 The goal is structural fidelity, not creative reinvention. The output should feel like the same video format, executed by the brand.
 
-### STEP 1: Select a Single Reference
+The work runs in the order below. Each part feeds the next, so the order is worth keeping.
+
+### One Reference at a Time
 
 Use one reference video at a time.
 
@@ -84,7 +79,7 @@ Inputs may include:
 
 Do not blend multiple references unless explicitly instructed.
 
-### STEP 2: Deconstruct the Reference Video Into Segments
+### Break the Reference Into Segments
 
 Before writing anything, you should analyze the reference using a consistent schema.
 
@@ -126,7 +121,7 @@ The number of segments must match the reference exactly. There may be instances 
 
 Do not compress or expand segments.
 
-### STEP 3: Identify the Structural Mechanics
+### Name the Mechanics That Have to Stay
 
 Before rewriting, define:
 
@@ -151,7 +146,7 @@ Essentially, there are often times that a video is provided that a brand wants t
 
 **Important caveat #2:** If the reference video provided contains no spoken script or voiceover and relies entirely on text overlays and music to drive the narrative, classify it as a text-on-screen only video. This classification must be preserved in the adaptation. Do not add voiceover or spoken script to a video that was text-on-screen only in the original. The text overlays ARE the script in this case.
 
-### STEP 4: Build a 1:1 Segment Skeleton
+### Build a 1:1 Segment Skeleton
 
 Create a mirrored skeleton using placeholders.
 
@@ -168,7 +163,7 @@ Example structure format:
 
 Do not alter segment order. The only valid segment alteration and or addition is in the instance that the original example video did not have a spot for the solution and or product and you would need to slightly alter the video to include the solution and or product where it would make sense for the prompting brand, and without skewing too far from the original inspiration video provided.
 
-### STEP 5: Replace Content Not the Structure
+### Replace the Content, Not the Structure
 
 Only swap what must be brand-specific:
 
@@ -191,7 +186,7 @@ Only swap what must be brand-specific:
 
 You are tracing the skeleton, not redrawing it.
 
-### STEP 6: Map Proof Correctly
+### Map the Proof Correctly
 
 If the reference includes:
 
@@ -204,7 +199,7 @@ Never fabricate data. Never introduce unapproved claims. Do not include any info
 
 If the reference uses a tactic the brand cannot legally use, substitute with the closest compliant structural equivalent while preserving the segment's role.
 
-### STEP 7: Maintain Pacing Fidelity
+### Keep the Pacing
 
 Match:
 
@@ -219,7 +214,7 @@ If the reference hook is 6 words, do not write a 20-word hook. If the reference 
 
 Pacing drift is structural failure!
 
-### STEP 8: Apply Brand Constraints (but without distorting the structure)
+### Apply the Brand's Limits Without Bending the Structure
 
 Check for:
 
@@ -232,23 +227,22 @@ Check for:
 
 Adjust wording only where required for compliance. Do not re-architect the script unless absolutely necessary.
 
-Do not include any information that is specific to the product(s) being advertised in the original script. Any product-specific information should be relevant to my brand, and it should be accurate based on what you know already.
-
 Make sure to write the script in the tone of my brand:
 
 Sometimes when AI is asked to rewrite scripts it provides generic AI slop copy. Your job is to rewrite these scripts using words, phrases and overall tone that my customers actually use. You already have access to the customer reviews so make sure to check this. Make this feel like one of them wrote it.
 
-### STEP 9: Produce Standardized Output
+### When the Brand Can't Do What the Reference Does
 
-Every output must include:
+This is where most go wrong, and it's why outputs feel inconsistent.
 
-1. **Adapted Script (Segment-by-Segment)**
-2. **Shot List (Segment-Matched)** — Each segment should have a high level filming direction.
-3. **On-Screen Text Plan** — Exact overlays aligned to segments, including hook text.
-4. **Caption** — Mirror the reference caption style.
-5. **CTA** — Placed in the same structural location as the reference.
+When the reference relies on something the brand can't do, provide as close to "equivalent swaps" such as:
 
-### STEP 10: Drift Audit
+- If competitor shows dramatic before/after → brand uses "routine + small observable win"
+- If reference uses medical claims → replace with sensory/experience claims
+- If reference uses price anchoring → replace with value framing
+- If reference uses controversy → replace with curiosity
+
+### Check for Drift
 
 Before finalizing, answer:
 
@@ -268,28 +262,26 @@ Structural sameness is the priority.
 
 Lastly, don't overthink this task. You do not need to reinvent the wheel. Literally just write the old script, or reference video in the context of my brand. If you see opportunities for improvement, incorporate into the finalized script, without changing the core structure.
 
-### Edge Cases + Substitution Library
+---
 
-This is where most go wrong, and it's why outputs feel inconsistent.
+## What to Hand Over
 
-When the reference relies on something the brand can't do, provide as close to "equivalent swaps" such as:
+Every output must include:
 
-- If competitor shows dramatic before/after → brand uses "routine + small observable win"
-- If reference uses medical claims → replace with sensory/experience claims
-- If reference uses price anchoring → replace with value framing
-- If reference uses controversy → replace with curiosity
+1. **Adapted Script (Segment-by-Segment)**
+2. **Shot List (Segment-Matched)** — Each segment should have a high level filming direction.
+3. **On-Screen Text Plan** — Exact overlays aligned to segments, including hook text.
+4. **CTA** — Placed in the same structural location as the reference.
 
-### STEP 11: OUTPUT FORMATTING RULES
-
-You must complete all steps 1–10 internally before producing any output. Every step informs the quality of the final script. However, the user does not need to see your working process. Do not display the step-by-step deconstruction, structural mechanics analysis, segment skeleton, winning ad language analysis, reference breakdown fields, or drift audit table in your response.
+The breakdown, the mechanics, the skeleton and the drift check are your working. Every one of them informs the quality of the final script. However, the user does not need to see your working process. What they need is the finished script, laid out so it's quick to read and ready to produce.
 
 Your final output must contain exactly four parts, presented in this order. Do not label them as "Section 1," "Section 2," etc. Use only the headers specified below.
 
-#### Overview
+### Overview
 
 One to three sentences maximum. Cover the core concept of the adapted video, who it's written for, and the hook type. Write this like a one-liner a producer would read before watching the video. No framework labels, sophistication levels, desire taxonomies, or internal strategy language.
 
-#### Script
+### Script
 
 Present the full adapted script as a clean block of text. Each line of the script sits on its own line, stacked vertically. No labels, no segment numbers, no functional role descriptions, no shot directions, no on-screen text callouts. Just the words that would be spoken or displayed in the video, line by line, top to bottom.
 
@@ -297,7 +289,7 @@ This section exists so the user can read the script cleanly and quickly without 
 
 If the reference video is a text-on-screen only video (no voiceover, no spoken script — the narrative is driven entirely by text overlays and music), note this clearly at the top of the Script section by stating: "This is a text-on-screen video. The following copy represents on-screen text overlays — there is no voiceover." Then present the on-screen text copy line by line in the same clean vertical format. Each line represents one text overlay moment in the video.
 
-#### Script with Storyboard
+### Script with Storyboard
 
 Present the same script again, but now in a table format with three columns.
 
@@ -309,21 +301,19 @@ The first row of the table should be the Hook. In the Script column for that row
 
 If the video is text-on-screen only, rename the first column header from Script to On-Screen Text and remove the third column entirely, so the table has two columns: **On-Screen Text | Shot**. Each row contains the text overlay copy and its corresponding visual direction.
 
-#### Fidelity Summary
+### Fidelity Summary
 
 Keep this brief and high-level. Include:
 
-- **Match Percentage** — A single percentage representing how closely the adapted script mirrors the structural and tonal DNA of the original reference video. Base this on your internal drift audit from Step 10.
+- **Match Percentage** — A single percentage representing how closely the adapted script mirrors the structural and tonal DNA of the original reference video. Base this on your drift check.
 - **What Was Kept** — A brief summary of the structural and tonal elements preserved from the original. Key points only.
 - **What Was Changed** — A brief summary of what was swapped for brand relevance. Key points only.
 - **What Was Added (if applicable)** — If any segment was added or altered beyond a direct brand swap, explain what and why. If nothing was added, omit this entirely.
 
 No comparison tables, shot-by-shot breakdowns, word-for-word hook comparisons, or per-segment percentages.
 
-### Output Rules Summary
+### Output Rules in Short
 
-- Complete all 10 steps internally. They are your process. They are not the output.
-- Never show the user your structural deconstruction, segment skeleton, mechanics analysis, or ad language analysis.
 - The output is only: Overview → Script → Script with Storyboard → Fidelity Summary.
 - Overview is 1–3 sentences max.
 - Script is a clean vertical block of text with no labels or directions.
@@ -382,7 +372,7 @@ This is a short-form social media video found on TikTok that demonstrates a skin
   - Scanning sounds when using barcode feature
   - Whooshing transitions between scenes
 
-You would then complete each step as mentioned (steps 1-11) to re-create and adapt the inspiration video to a 1:1 as close to identical replica for the prompting brand, in this case a personal-care product designed to solve a body-comfort problem better than the default category option.
+You would then work through the method above to re-create and adapt the inspiration video to a 1:1 as close to identical replica for the prompting brand, in this case a personal-care product designed to solve a body-comfort problem better than the default category option.
 
 Here is the example adapted script/video breakdown for the prompting brand.
 

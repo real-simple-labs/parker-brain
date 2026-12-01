@@ -44,5 +44,3 @@ The named brands above (a viral popcorn brand, a color-cosmetics brand known for
 - `emotional-delivery-and-timing.md` — the emotional landing state and buying phase beneath a transformation sell.
 - `creative-strategy-fundamentals.md` — the priors for reading whether a brand is really problem-solution or not.
 - `lifestyle-video-ad-formats.md` — the format library for lifestyle-positioned brands, where most non-problem-solution brands live.
-
-This is everything I know about non-problem-solution creative.

@@ -1,122 +1,38 @@
 ---
-summary: "The scriptwriting craft for ads — cold-audience acquisition principles and how to build a script."
+summary: "The craft behind ad scripts: starting from a reference ad and adapting it, writing for a cold audience, customer language, awareness and sophistication, frameworks, desires, storytelling and VSLs. Hooks are in hooks.md, not here. Used to judge a reference, adapt it well and improve a draft."
 ---
 
 # Scriptwriting
+
+This is the craft behind a good ad script: how to write for people who've never heard of the brand, how customers really talk, and how the pieces of a script fit together. It's what a strategist carries in their head. It isn't a recipe, and no script uses every part of it.
+
+## Start From Something Real
+
+Writing a new script cold, with no reference, is really hard. It tends to come out generic, and it sounds like every other script written the same way. The strongest scripts start from something that already exists and already earned attention, then get shaped for the brand. So before you write a word, look at what you've been given.
+
+- **A script, and an ask to make it better.** Make that script better. It's theirs. Keep its idea, its structure and most of its words, and fix what's holding it back: a hook that takes too long, a claim that's soft, a line no real person would say. If you think it needs a bigger change, say so in a line and let them choose. Don't hand back a different script.
+- **An idea, a reference, or an ad they like.** Work from it. Adapt it for the brand and keep what made it work.
+- **Nothing but the ask.** Don't write it cold. Find a few real scripts first and use them as your baseline: the brand's own winners, winning ads from other brands, or organic videos that took off with this audience. For another brand, winning means its top ads by impressions or its longest running ones. Keep the ones the product fits into cleanly, then adapt. Each script is adapted from one of them, not a blend, and it adds what this brand needs: its customer's words, its proof, its offer.
+
+Working from a source has its own method and its own document, `adapting-scripts.md`. Whether the source was handed to you or you found it, open it and work through it. Don't adapt from a general sense of how it's done.
+
+Everything below makes all three go better. Use it to judge a reference before you pick it, to sharpen the adapted version, and to find what's weak in a draft. A reference gives you something real to build on. The craft tells you what it's doing and why, and what to protect when you change it.
 
 ## Core Philosophies
 
 - Assume no one knows or cares about your brand. Focus on cold-audience acquisition — ads that work for cold traffic scale better.
 - Prioritize clarity over cleverness. You have to set up a clear problem (where applicable), educate the audience on your brand, explain why they need your product and how it will help them, and you have to do it fast, clearly & concisely to maintain attention. It's a lot of information to convey in a short amount of time so SIMPLIFY where possible, and use clear language.
-- Short sentences. Remove filler. Every sentence should move the story forward, introduce a new idea, or reinforce a key point.
+- Remove filler. Every sentence should move the story forward, introduce a new idea, or reinforce a key point.
 - Every second of your ad should grab attention, build relevance, and drive action.
 - People are emotional creatures. They purchase based on emotion and THEN justify with logic. Use customer language and focus on transformation and pain points.
 - People care about themselves, not companies. They are bursting with needs, wants and desires, and they buy products to satisfy those emotions. Customers care about your products only when they have a specific need that must be fulfilled. ("I'm hungry." "I'm cold." "I want money." "I want a partner.")
-- Insider language / cultural relevance is key. Reflect your audience's natural vocabulary and tone and use this in your script.
+- Insider language / cultural relevance is key. Reflect your audience's natural vocabulary and tone, which you can find by looking at Reddit, organic social, customer reviews, or post-purchase surveys, and use this in your script. Go and read how they really talk. Don't guess at it.
 - Set up the problem clearly. State the problem early and clearly. Use questions or direct callouts to make it relevant and relatable to your audience. NOTE: This won't be relevant for 100% of brands, but the majority.
 - NAIL THE HOOK. If we don't capture relevant attention, the rest of the script does not matter.
 
-## HOOKS
+## Hooks
 
-The hook is arguably the most important part of any direct response ad.
-
-- If your hook fails to get relevant attention, the rest of your ad doesn't matter.
-- Avoid generic scroll-stopping tactics that attract the wrong audience.
-- Prioritize relevance over raw attention.
-- There's no fixed formula for hook length or structure — focus on delivering an immediately relevant message.
-- Hook ≠ product intro. Hooks should set up conflict/problem, not pitch solution immediately.
-
-When developing your hook:
-
-- Prioritize relevance first, attention second.
-- Aim to answer: Is this instantly relevant to my ideal customer?
-- Let the content dictate the structure.
-- Note: hooks aren't ALWAYS only 3 seconds — they can be long (10–40s) if they deepen story.
-
-### Examples of hook types
-
-**Myth Busting / Contrarian hooks:**
-- If you are (insert action) just once per (month/day/year) then you are f*cked.
-- STOP using (insert item) for (insert result). Here's why.
-- 3 things I would never do in my 20s if I wanted to (insert dream result) by my 30s.
-
-**Educational hooks:**
-- It took me 10 years to learn this but I'll teach it to you in less than 1 minute
-- If you're a [insert target audience] and you want [insert dream result] then listen to this video
-- I just found the biggest [insert industry/niche] cheat code
-
-**Comparison hooks:**
-- If you're between the ages # - # and you want to become (insert dream result) then you have to do these # things.
-- Cheap vs. Expensive (insert noun).
-- Lifting vs. Cardio. What will get you a 6-pack faster?
-
-**Shock value hooks:**
-- This is why you should ALWAYS do [insert action] before [insert action]
-- You can get a 6 pack while still eating ice cream everyday.
-
-**Common mistake hooks:**
-- I see so many people [insert common action] when they should be [insert desired action].
-- Doing sit ups WON'T give you a 6 pack.
-
-**Storytelling hooks:**
-- 5 years ago my (insert person) told me (insert quote).
-- In 1 year I went from (insert before state) to (insert after state). Here's how.
-
-**Authority hooks:**
-- Here's how my client got (insert dream result) without (insert pain point).
-- I became a (insert achievement) at 25 years old and if could give you 3 pieces of advice it would be...
-
-**Question hooks:**
-- Is it possible to [insert desired action]?
-- Is it possible to get a 6 pack in 6 weeks?
-
-**Negative hooks:**
-- NEVER [insert common action]. Here's why.
-- You will NEVER get a 6 pack if you do this one thing!
-
-**Tutorial / Comprehensive hooks:**
-- Here are 4 ways to [insert action].
-- This is every way you can [insert action].
-- Here is every ab exercise you need to do to get a 6 pack.
-- Here is a week of workouts designed to help you get a 6 pack.
-
-**Metaphors & vivid imagery hooks:**
-- It's like washing your face with chalk
-
-**Emotional dialogue hooks:**
-- I cried after reapplying makeup three times
-
-**Social proof trigger hooks:**
-- 1 in 4 men don't know this is happening to them
-
-## Pacing
-
-Here's a great example of how pacing can impact writing:
-
-> This sentence has five words. Here are five more words.
-> Five-word sentences are fine. But several together become monotonous.
-> Listen to what is happening. The writing is getting boring.
-> The sound of it drones. It's like a stuck record.
-> The ear demands some variety.
-> Now listen. I vary the sentence length, and I create music.
-> Music. The writing sings. It has a pleasant rhythm, a lilt, a harmony.
-> I use short sentences. And I use sentences of medium length.
-> And sometimes when I am certain the reader is rested,
-> I will engage him with a sentence of considerable length,
-> a sentence that burns with energy and builds
-> with all the impetus of a crescendo,
-> the roll of the drums, the crash of the cymbals —
-> sounds that say listen to this, it is important.
-> So write with a combination of short, medium, and long sentences.
-> Create a sound that pleases the reader's ear.
-> Don't just write words. Write music.
-
-Notice the variety in the length of the paragraphs above & the way it makes you naturally pause. It creates silences and moments for you to enjoy the writing. It's not a continuous loop of writing. Think about how your script will sound when read aloud.
-
-One way to help pacing is to avoid long, complex sentences. Keep dialogue snappy and conversational. Here's an example:
-
-- **Before:** I've been struggling with sleep for what feels like forever — every night I was just tossing and turning for hours. It was driving me mad.
-- **After:** I've been struggling with sleepless nights FOREVER. Tossing, turning, just going mad.
+Hooks have their own document, `hooks.md`, so they aren't taught here. Whenever you write a hook, judge the one on a reference, or fix one in a draft, open `hooks.md` and read it first. Don't work from a general sense of what a hook is. That's how hooks come out generic, and it skips what that document holds: the hook formats, real examples of each, and what the first seconds have to do.
 
 ## Write How Customers Speak
 
@@ -143,7 +59,7 @@ Remember that these scripts are being sent to a creator to film. You want to wri
 - Examples: Moms personify their babies, DIYers make multiple trips to Home Depot in the same day because they always forget one thing, Remote workers saying 'can you see my screen?' at the beginning of every zoom call. Use these!
 - Speak in their language. Use terminology only understood by the target audience. Good copy reflects the words customers say to themselves or each other!
 - Signals "we're one of you," qualifies ideal customers and filters out the rest.
-- Hard to find, but gold when authentic. Requires deep research (social media comments, Reddit, forums, testimonials, TikTok reviews, organic social media posts, Amazon reviews).
+- Hard to find, but gold when authentic. Requires deep research (social media comments, Reddit, forums, testimonials, TikTok reviews, organic social media posts, Amazon reviews, post-purchase surveys).
 - Validate: Ensure that the phrases you are using are current and natural.
 - Example: Instead of saying 'hydrates my skin' say 'my skin doesn't feel tight anymore' — this is a common turn of phrase used by people who are into skincare.
 
@@ -203,38 +119,6 @@ Over half of American adults read below a 6th grade level. We should be aiming f
 - "My knees sounded like Rice Krispies" instead of "I had excruciating joint pain."
 - Test scripts: Would I text this to a friend?
 
-### Readability example
-
-Here's an example of a grade 7 readability level script:
-
-> Okay, let me explain something that my husband recently told me about — it's this thing he's been using for a while now to stay updated on everything happening in the world. Apparently, it's not just him — like 2.5 million other Americans are also using it. It's called [brand].
->
-> Basically, it's this email you get every day that gives you a summary of the news, and it's supposed to be completely unbiased. My husband kept telling me how great it was and convinced me to try it out, and honestly, it's kind of a game-changer. I didn't think I'd care much about it, but now I'm hooked.
->
-> For me, the thing that really stands out is how I don't even watch regular news channels anymore. You know how it always feels like there's some kind of agenda or they're pushing their opinion on you? I hated that, and with [brand], it's just the facts. No spin, no drama — just the news.
->
-> (Insert husband chiming in) "See? I told you it's the best way to stay informed."
->
-> And another thing I love is how quick it is! It's such a short read — like five minutes tops — but you get everything you need to know for the day. Honestly, it's such a time-saver because I'm not sitting through hours of news just to find out what's actually important.
->
-> Oh, and the best part? It's completely free to sign up. You can unsubscribe anytime if it's not for you, but I doubt you'll want to. Seriously, you should give it a try.
->
-> So yeah, go check it out. Just look up [brand]. You'll love it.
-
-Now here's an example of the same script adapted for a grade 3 readability level:
-
-> Okay so let me tell you all about this secret my husband revealed to me. This is his secret hack that 2 and a half million other Americans are also using to get their news. It's called [brand].
->
-> It's this daily digest that covers the news in an unbiased way. He got me to sign-up to it also, IT'S AMAZING.
->
-> I've literally stopped watching regular TV channel news — since it always felt like it had an agenda.
->
-> (husband talking) I told you — it's the best
->
-> and it's just a 5 minute read, I'm literally up to date on the news so quickly, which means I save so much time now.
->
-> You guys need to sign up to it, it's free and you can un-subscribe if you don't like it. GO CHECK IT OUT
-
 ## Writing Techniques
 
 ### Curiosity loops (critical for hold rate)
@@ -293,6 +177,8 @@ Now here's an example of the same script adapted for a grade 3 readability level
 ## Script Framework Options
 
 There are a number of different frameworks you can lean on when building scripts. YOU DO NOT ALWAYS HAVE TO FIT THE SCRIPT EXACTLY INTO ONE SPECIFIC FRAMEWORK. Use these as guidance and inspiration.
+
+A framework is a shape, not a script to fill in. When a script calls for one of these, find an existing script that's built on that framework and adapt it for the brand with `adapting-scripts.md`. That goes for every framework in this section. They're also useful for reading a reference, so you can name what each part of it is doing, and for spotting the beat a draft is missing.
 
 **Framework 1:** Hook → Problem → Agitate Problem → Product Intro → Depositioning → Benefit → Social Proof → CTA
 
@@ -448,33 +334,7 @@ In addition to the primary, biological needs listed above, Whitman lists a secon
 
 ## Hooks
 
-**Goal:** Disrupt + qualify + spark curiosity (not negativity).
-
-### Meta hook types (choose 1–2)
-
-- **Curiosity:** "Watch what tomatoes do to your body!"
-- **Bold/Contrarian:** "If you want smoother skin longer, stop shaving."
-- **Authority:** "How this doctor solved my…"
-- **Pain-led:** "Struggling with facial hair? Do this…"
-- **Quiz:** "Mouthguards vs nose strips for snoring? Trick question…"
-- **Click-baity (ethical):** "Watch this before…"
-- **Shocking fact:** "90M Americans have…"
-- **Important question:** "Did you know snoring isn't genetic?"
-- **Personal claim:** "Here's how I got the gov to pay me $…"
-- **Mocking alternatives:** "Stop using tweezers, do this instead."
-- **Problem-solving claim:** "Remove facial hair in seconds."
-
-### Hook rules
-
-- One heavy opening line.
-- Tie to pain + promise fast.
-- Use weird/novel visuals (watch compliance).
-- **Stacking hooks:** attach 3–5 variants to the same core video and test sequences (works well for 40+ / women-skewed audiences).
-
-### Research for hooks
-
-- Competitors' winners, TikTok/YouTube, Google Trends/Search.
-- "Find weird/trending [niche] topics" prompt (then pivot trend → your mechanism).
+A VSL opens with a hook like any other ad, and it isn't taught here either. Read `hooks.md` before you write or change one. It also covers stacking hooks, which comes up under testing below.
 
 ## Leads (7 archetypes)
 
@@ -565,39 +425,9 @@ Black-on-white clarity; restate use cases, guarantee terms, purchase steps; remo
 - Hook stacking tests; in-feed 8–15 min for Meta; move very long cuts to funnels.
 - For AOV ≤ $79, short VSLs/UGC can scale; for higher AOV, commit to long-form belief-building.
 
-## Guardrails & Templates
+## Skeletons for the Lead, the Mechanism and the Close
 
-### A) Prompt Frame for Any VSL
-
-```
-TASK: Write a [platform: Meta/YouTube] VSL for [product], targeting [avatar + age + key pains/desires], AOV £[x], compliance-safe.
-CONSTRAINTS:
-- Length: [short/8–15 min/long].
-- Hook type: [Curiosity/Bold/Authority/Pain/Quiz/Click-bait ethical/Shocking Fact/Question/Personal/Mocking/Problem-Claim].
-- Lead archetype: [Value/Fear/PIG/Story/Surprise/Paradox/Experts in Shock].
-- Include: UMP, UMS, Product Reveal, Proof, Close with value stack, price anchors/drops, guarantee (3 specific refund routes), crossroads close, CTA.
-- Tone: [empathetic, authoritative, plainspoken]; 7th-grade readability.
-- Visual cues: [quick cuts, b-roll beats, on-screen captions, product demo beats].
-- Compliance: avoid diagnoses, cures, protected classes, impermissible before/after; use "may/helps/supports" language.
-OUTPUT:
-- Script with timestamps and scene directions.
-- 5 alternative hooks for stacking.
-- 8 fascinations for the lead.
-- 5 FAQ items.
-```
-
-### B) Hook Generator Template
-
-```
-Generate 10 hooks for [product/audience/pain]. Each:
-- ≤12 words (Meta).
-- States pain or contrarian claim.
-- Implies a mechanism (don't reveal fully).
-- Adds a visual cue note.
-Return as bullet list.
-```
-
-### C) Lead Skeleton (fill the blanks)
+### Lead Skeleton (fill the blanks)
 
 ```
 [Qualifier + Pain]: For [audience] who [pain], …
@@ -609,7 +439,7 @@ Return as bullet list.
 [Command]: Pause what you're doing and watch until the end.
 ```
 
-### D) Mechanism Builder
+### Mechanism Builder
 
 ```
 UMP:
@@ -624,7 +454,7 @@ Delivery:
 - Proof: demo/testimonial/metric.
 ```
 
-### E) Close Script Blocks
+### Close Script Blocks
 
 ```
 Value Stack: Product + Bonus A (benefit), Bonus B (benefit), Bonus C (benefit).

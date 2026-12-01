@@ -69,7 +69,7 @@ Output the curate-pass report: entries demoted with reasons, patterns tightened,
 
 The favorites DB loads into the same Parker skills as the global DB, with the override priority described above.
 
-- **`/Users/jimmyslagle/Parker-skills/skills/scriptwriting/processes/find-reference-ads.md`** — searches the favorites DB first; if a strong-override match exists, it wins. Otherwise falls through to the global DB.
+- **`.claude/skills/scriptwriting/SKILL.md`** — the scriptwriting skill's reference search looks in the favorites DB first; if a strong-override match exists, it wins. Otherwise falls through to the global DB.
 - **`/Users/jimmyslagle/Parker-skills/skills/iterations/processes/frankenstein-stitch.md`** — pulls the highest-confidence visual hook and messaging atoms from the favorites DB to anchor the stitch, then sources additional atoms from the global DB.
 - **`/Users/jimmyslagle/Parker-skills/skills/iterations/processes/mashup.md`** — uses the favorites DB to seed the recombination with Parker's most durable patterns, then pulls cross-category candidates from the global DB.
 - **`/Users/jimmyslagle/Parker-skills/skills/iterations/processes/hook-iteration.md`** — pulls visual-hook favorites as the first-pass reference set.

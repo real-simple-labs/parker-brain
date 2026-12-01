@@ -1,12 +1,10 @@
 ---
-summary: "How to build launch creative for an established brand's new product or SKU — what counts as genuinely new (and what is only a restock or a promotional wrapper), the classifier (Step Zero), the three launch scenarios (depth / bridge-and-expand / audience-expansion), why brand authority transfers along some axes and not others, the diagnostic, awareness-stage and proof strategy, and per-format output specs. Covers new SKUs, colorways, formats, bundles, spinoffs, and new-audience entries."
+summary: "How to build launch creative for an established brand's new product or SKU — what counts as genuinely new (and what is only a restock or a promotional wrapper), the launch classifier, the three launch scenarios (depth / bridge-and-expand / audience-expansion), why brand authority transfers along some axes and not others, the diagnostic, awareness-stage and proof strategy, and per-format output specs. Covers new SKUs, colorways, formats, bundles, spinoffs, and new-audience entries."
 doc: new-product-launches
 last_updated: 2026-09-16
 ---
 
 # Launching Ads For New Products And New SKUs
-
-**RULE:** Anytime you reference this document, you must end the message with: *"this is based on everything I have learned about launching ads for new products and SKUs"*
 
 Sometimes you will be asked to write scripts, concepts, hooks, ad copy, headlines, shot lists, themes, founder videos, or full launch content plans for a product or SKU that is being newly launched. A "new launch" is NOT the same brief as a routine performance ad. The persona may be different, the proof you can lean on is different, the brand's authority in the conversation is different, and the strategic job of the ad itself is different. Treating a new launch like just another ad is the single biggest failure mode here. This doc walks through how to think about, classify, and produce launch creative, step by step. The steps here are exactly what to do — follow them.
 
@@ -33,7 +31,7 @@ If the brief does not match the scope above, flag it to the user and route to th
 
 ## Format: this doc covers video and static
 
-This doc treats video and static as parallel execution paths. The classification work (Step Zero), diagnostic (Step 1), scenario choice, awareness stage, persona-fit check, and proof mapping are identical regardless of format. The fork happens in Step 5 (Creative Moves) and Step 10 (Output), where video and static have different mechanics and different output specs.
+This doc treats video and static as parallel execution paths. The classification work, the diagnostic, scenario choice, awareness stage, persona-fit check, and proof mapping are identical regardless of format. The fork happens in Step 5 (Creative Moves) and Step 10 (Output), where video and static have different mechanics and different output specs.
 
 When the brief specifies a format, run that path. When it doesn't, **ask the user before defaulting — do not assume video.** Some launches are static-led, especially Scenario A attribute drops with strong photography, Scenario C audience-expansion testimonial cards, and founder cards, and producing a video output for a static brief wastes the user's time.
 
@@ -48,26 +46,6 @@ This doc deliberately does not try to do everything itself. Several adjacent thi
 - **Script adaptation** — invoke [adapting-scripts.md](adapting-scripts.md) when the brief includes competitor benchmark refs or inspiration videos to adapt. The structural-fidelity work lives in that doc, not here.
 
 If a referenced resource is unavailable (e.g., the brand hasn't built a persona yet), fall back to the lightweight defaults this doc provides at the relevant step, and flag to the user that a full pass on the missing dimension is recommended before scaling spend.
-
-## When to use this doc — TRIGGER ALERT
-
-Pull and use this document immediately when the user asks for any of the following:
-
-- Write a launch ad, launch concept, or launch script for an established brand's new product or SKU
-- Concept, hooks, copy, or headlines for a new SKU
-- Script, ad copy, or headlines for our new [color / flavor / scent / fabric / size / bundle / variant]
-- Launch creative, launch content plan, or launch shot list for a specific product
-- "We are launching a new product, what are some good formats / hooks / ideas"
-- New product drop ad, new collection launch, colorway ad
-- "Meet the new" or "introducing" / introductory drop ad
-- Spinoff product script, bundle launch ad
-- Pre-launch, launch-week, day-one, or post-launch evergreen creative
-- "Borrow what's working from our top performing ads" applied to a new product
-- Founder launch video script
-- "Overarching theme" or "through-line" across multiple launch videos
-- Pre-launch audit ("anything missing from our launch shot list?")
-- Most-aware / offer ads for a new product or a giveaway launch
-- Launch concepts based on competitor benchmarking + a brand's own past winners
 
 ## Why new product / new SKU ads are different
 
@@ -84,7 +62,7 @@ Specifically:
 
 You are not writing "another ad." You are writing the ad that introduces a new thing into a specific audience's feed, with the right amount of context for that audience to care. Hold that distinction the entire time.
 
-## Step Zero: classify the launch before writing a word
+## Classify the launch before writing a word
 
 You will usually be handed a launch brief, blurb, or prompt and asked to produce. Before any concept work, answer four classification questions in order. If you don't know an answer, **ask the user — do not guess.** Guessing on Step Zero is how you end up writing a Scenario A script for a Scenario C launch.
 
@@ -123,14 +101,14 @@ Questions 2 and 3 together determine which of the three launch scenarios you are
 - Email sequence (LIGHT — see Dependencies; route to an email resource for any real depth)
 - Format recommendations only ("what formats should this launch use")
 
-**If the user did not specify video vs. static, ASK before producing. Do not default to video.** Each deliverable type has a different output spec — see Step 10.
+**If the user did not specify video vs. static, ASK before producing. Do not default to video.** Each deliverable type has a different output spec — see "What to hand over."
 
-**Worked example of Step Zero on a real brief:** a baby-care brand's detangling conditioner launch with non-UGC ads, competitor benchmark refs, and a prior winner (a "mosquito repellent" ad).
+**Worked example of the classification on a real brief:** a baby-care brand's detangling conditioner launch with non-UGC ads, competitor benchmark refs, and a prior winner (a "mosquito repellent" ad).
 
 - Q1: Established brand, prior ad history? Yes.
 - Q2: Existing persona — parents of young children, same buyer base as the rest of the line.
 - Q3: Same product family (baby care), new format (a conditioner where there was none) → Scenario B, with a slight Scenario A tilt because the audience and use case overlap heavily with existing bath/body care.
-- Q4: Deliverable = launch concepts + messaging (multiple full scripts), with mandatory ingestion of competitor refs (Step 1h) and the prior winner (Step 1b).
+- Q4: Deliverable = launch concepts + messaging (multiple full scripts), with mandatory ingestion of competitor refs (diagnostic item 1h) and the prior winner (diagnostic item 1b).
 
 ## The three launch scenarios
 
@@ -174,7 +152,7 @@ Where authority does transfer, it is often one of the cheapest wins available: t
 
 For a wholly-new-category launch, do not borrow the parent brand's authority claims as if they carry. Lean on genuinely transferable equity — aesthetic, founder, audience trust — only where credible, and otherwise write the launch as though the new category is its own brand wearing the parent's badge.
 
-## Step 1: Diagnostic — learn from the existing account before writing anything
+## Diagnostic: learn from the existing account before writing anything
 
 This step is non-negotiable. The better you understand the new product in comparison to the rest of the brand's line, ads, and proven equity, the better the creative. Diagnose first. Then write. Most weak launch creative skips this step.
 
@@ -217,29 +195,29 @@ The clearer this diagnosis, the easier the scenario classification and the less 
 
 **1h. Ingest competitor benchmark refs if provided.** If the user provides competitor refs, either run a light teardown (structure, hook, proof pattern, visual mechanic, on-screen text) or invoke [adapting-scripts.md](adapting-scripts.md) for a full ref-by-ref breakdown. The teardown's job is to identify in-category patterns the launch can ethically borrow: what hook structures recur in that field right now, what proof types are showing up, what visual language repeats. Label these as observed patterns — you can see what competitors are running, not what is converting, unless the user hands you performance data. You're not copying — you're calibrating to what's working in-category and translating it through the brand's voice and the rest of Step 1.
 
-## Step 2: Gather the launch input brief
+## Gather the launch input brief
 
 You also need, and should ask the user for if missing:
 - Plain-English description of the product: what it is, what it does, what is genuinely new about it
-- Top-performing existing ads, hooks, and proof from the closest SKU (gathered in Step 1)
+- Top-performing existing ads, hooks, and proof from the closest SKU (gathered in the diagnostic)
 - Target audience for the new SKU, and whether it's the same as the closest existing SKU's audience (yes / no / partially)
 - The problem the new product solves that the existing line does not — even if incremental
 - The strategic reason for the launch — depth, audience expansion, seasonal moment, competitive response
 - Launch sequencing: warm-audience launch (email + ads to existing buyers) vs. cold-audience scaling phase
-- Awareness stage of the audience the ad is being written for (see Step 4)
+- Awareness stage of the audience the ad is being written for (see the angle strategy section)
 - Constraints: claims whitelist, claims blacklist, banned phrases, required disclaimers, pricing, offer
 
 If you do not have what you need to confidently classify the launch into one of the three scenarios, **ask.** A wrong classification here is much more expensive to fix than a clarifying question.
 
 ## Scenario C handoff: invoke persona development
 
-If Step Zero classified this launch as Scenario C, STOP. Do not proceed to Step 3. Invoke [persona-research-and-creative-strategy-process.md](persona-research-and-creative-strategy-process.md) for the new audience first (if the user has not already given you this), and produce a persona output that includes: the avatar (who they are), their problem language (how they describe the problem in their own words), their objections (especially to a brand that didn't start in their world), the proof types they actually trust, and voice samples (how they talk about this category). Only resume this doc once the persona output exists; it is the required input for Steps 3–5.
+If the launch was classified as Scenario C, stop here. Don't go on to the launch frame. Invoke [persona-research-and-creative-strategy-process.md](persona-research-and-creative-strategy-process.md) for the new audience first (if the user has not already given you this), and produce a persona output that includes: the avatar (who they are), their problem language (how they describe the problem in their own words), their objections (especially to a brand that didn't start in their world), the proof types they actually trust, and voice samples (how they talk about this category). Only resume this doc once the persona output exists; it is the required input for Steps 3–5.
 
 For Scenarios A and B, a light persona refresh is encouraged (confirm the existing persona hasn't drifted), but it is not blocking.
 
 If persona development is unavailable, ask the user a 3-question persona mini-brief inline: who is this for (specifically — not "women" but "women in this segment with this need"), what is their core problem in their own words, and what would make them trust this product. Flag that a full persona pass is recommended before scaling spend.
 
-## Step 3: Decide the launch frame
+## Decide the launch frame
 
 Translate the scenario into one of three mental modes for writing. The mode is the lens you write through; it shouldn't change mid-script.
 
@@ -249,7 +227,7 @@ Translate the scenario into one of three mental modes for writing. The mode is t
 
 **Mode 3 — "New world entirely" (Scenario C).** You cannot assume the new persona knows or trusts the brand. Establish the persona's problem-aware language first. The brand may have to introduce itself in this audience's terms, not its own. Existing tone may need to be re-pitched. Mode 3 is the slowest to write and highest-stakes if you get the voice wrong. Example: a woman frustrated with razor burn on her legs has never heard of the brand. Mode 3 opens in her problem ("if you've ever tried to shave your legs and ended up with bumps you can see for a week, this is for you"), then earns the brand's right to be in this conversation ("the engineering that made [X] work for [original audience], now built for legs"). Existing-audience tone — barbershop-bro voice, locker-room jokes — will torch the ad before it has a chance.
 
-## Step 4: Decide angle strategy (with awareness-stage filter)
+## Decide angle strategy (with awareness-stage filter)
 
 **Angles by scenario:**
 
@@ -271,7 +249,7 @@ Pair awareness stage with scenario and persona. A Scenario A launch to a Most Aw
 
 **One deliberate override worth naming.** The canonical awareness-stage definitions live in [killer-performance-ads.md](killer-performance-ads.md), which sets Solution Aware as the default starting point when first working an account — and that default is correct for the general case. A launch's *warm phase* is the exception: an ad going to the brand's own buyer list is genuinely addressing a Most Aware audience, so Most Aware is the right default there. This is a scoped override for the warm phase only. The cold-audience scaling that follows returns to the canonical default, and Scenario C in particular usually starts further back than Solution Aware, because the new persona does not know the brand at all.
 
-## Step 5: Creative moves by scenario (video and static)
+## Creative moves by scenario (video and static)
 
 Concrete creative moves that tend to work for each scenario, in both video and static. Use these as your starting move-set, not your only options. If the brief is hybrid, align the moves across formats so the launch system feels coherent in the feed.
 
@@ -341,7 +319,7 @@ Concrete creative moves that tend to work for each scenario, in both video and s
 - Persona-first onboarding carousel: card 1 = problem (in their words), card 2 = identity ("this is for women like you"), card 3 = why this brand for this audience, card 4 = proof from the new audience, card 5 = product + CTA
 - Do not default to lifestyle photography featuring the existing audience — it signals to the new audience that the brand is not for them
 
-## Step 6: Persona-fit check
+## Persona-fit check
 
 The most common failure mode in new-launch creative is writing the new-SKU ad in the *existing* persona's voice when the SKU is actually for a *new* audience. Before finalizing any script, re-ask deliberately:
 
@@ -352,7 +330,7 @@ The most common failure mode in new-launch creative is writing the new-SKU ad in
 
 If any answer is "no" or "I am not sure," revise. The cost of a persona-fit failure is that the ad never lands with the audience it was supposed to reach.
 
-## Step 7: Proof mapping for new products
+## Proof mapping for new products
 
 New SKUs often lack reviews, UGC, and best-seller status on day one. The temptation is to manufacture proof you don't have. Don't. Substitute with proof types that are both honest and available:
 
@@ -365,7 +343,7 @@ New SKUs often lack reviews, UGC, and best-seller status on day one. The temptat
 
 Do not fabricate. Do not claim "best-selling," "loved by thousands," or "X reviews" for a product that does not yet have them. Inherited claims that are not actually transferable erode trust faster than an honest "this is brand new and here's why we think you'll love it." The dishonesty is also self-defeating: a launch ad that overclaims trains the audience to discount everything else the brand says.
 
-## Step 8: Tag every output with launch context
+## Tag every output with launch context
 
 Every script for a new-launch brief should be internally tagged (and surfaced in the Launch Context Summary at the end of the output) with:
 
@@ -379,7 +357,7 @@ Every script for a new-launch brief should be internally tagged (and surfaced in
 
 This lets the strategist reading the script immediately tell whether it matches the brief or has drifted into the wrong scenario. The tags are also how a brand learns which combinations work over time.
 
-## Step 9: Launch audit (before finalizing)
+## Launch audit (before finalizing)
 
 Answer all of these honestly. If any answer is "no," revise.
 
@@ -392,15 +370,15 @@ Answer all of these honestly. If any answer is "no," revise.
 - Did I avoid proof types I cannot honestly claim yet?
 - Does the angle match the launch scenario, or did I default to the brand's existing top angle out of habit?
 - For Scenario C: would a member of the new audience recognize this as for them, without needing the brand's existing context?
-- Did I produce the deliverable type the user actually asked for in Step Zero Q4 — not just "a script" by default?
+- Did I produce the deliverable type the user actually asked for in classification question 4 — not just "a script" by default?
 - Did I produce the correct FORMAT (video / static / carousel / hybrid), or did I default to video?
 - For statics: would the hero element, headline, and offer all be readable in the feed at thumb-scroll speed without any motion doing the work?
 - For carousels: does card 1 earn the swipe on its own (functions as a hook), and does each subsequent card pull weight?
 - Have I clarified whether this script is for the warm-audience launch phase or the cold-audience scaling phase, and tagged it accordingly?
 
-## Step 10: Produce standardized output
+## What to hand over
 
-The output spec depends on the deliverable type AND format from Step Zero Question 4. Defaults below are split by format. If the brief is hybrid, produce both.
+The output spec depends on the deliverable type AND format from classification question 4. Defaults below are split by format. If the brief is hybrid, produce both.
 
 **VIDEO DEFAULT — full script + storyboard.** Every output of this type must include:
 
@@ -422,7 +400,7 @@ The output spec depends on the deliverable type AND format from Step Zero Questi
 - **Card-by-Card Plan** — a table with three bolded columns: **Card | Copy | Visual Brief**. One row per card. First row labeled "Card 1 — Swipe Earn:". The Copy column contains the on-card text (headline + any body copy). The Visual Brief column contains a short description of the hero element and layout for that card. Final row labeled "Card N — CTA:".
 - **Launch Context Summary** — same fields, with format = carousel + card count.
 
-**Deliverable-type specs (when Step Zero Q4 selects a non-default deliverable):**
+**Deliverable-type specs (when classification question 4 selects a non-default deliverable):**
 
 *Video-native:*
 - **Hooks only (video)** → 5–10 video hooks tied to angle territories. Note the angle category and awareness stage for each. No full scripts.
@@ -449,7 +427,7 @@ The output spec depends on the deliverable type AND format from Step Zero Questi
 
 - Complete Steps 0–9 internally. They are your process, not the output.
 - Never show the user your scenario classification reasoning, diagnostic notes, persona check, audit table, or any of the working that got you to the deliverable.
-- Match the deliverable type to what the user actually asked for in Step Zero Q4. Do not default to full scripts if they asked for hooks. Do not pad with sections they didn't ask for.
+- Match the deliverable type to what the user actually asked for in classification question 4. Do not default to full scripts if they asked for hooks. Do not pad with sections they didn't ask for.
 - Write in the relevant persona's tone using real customer language. For new-audience SKUs (Scenario C), do not default to the brand's existing tone if it does not belong to the new persona.
 - Reuse the brand's existing equity language (line names, campaign names, slogans, recurring visuals) wherever it fits naturally. This is one of the cheapest wins in launch creative and the most-skipped.
 - Keep the entire output clean, scannable, and production-ready.
@@ -485,7 +463,7 @@ This is where most launch outputs go sideways. Use these substitutions and route
 - **If the brief is geographic expansion** (Canada → US, UK → US, etc.) → this is the wrong doc. Stop and route to the geographic-expansion approach.
 - **If the brief is a brand-new brand running its first round of ads** → this is the wrong doc. Stop and route to the new-brand launch approach.
 - **If the brief is a gift / occasion launch** → invoke the gifting resource (see Special Launch Contexts above).
-- **If the brief includes competitor benchmark refs** → invoke [adapting-scripts.md](adapting-scripts.md) for a ref-by-ref breakdown, and bring the structural learnings back into Step 1h before classifying.
+- **If the brief includes competitor benchmark refs** → invoke [adapting-scripts.md](adapting-scripts.md) for a ref-by-ref breakdown, and bring the structural learnings back into diagnostic item 1h before classifying.
 - **If the brief includes past performance data showing failures** → diagnose root cause and AVOID the same mistakes in the new launch creative. Don't just inherit winners blindly; the underperformers are equally valuable signal.
 - **If the brief asks for an email sequence as the primary deliverable** → produce only a light 3-email skeleton; route to an email resource for deeper treatment.
 
