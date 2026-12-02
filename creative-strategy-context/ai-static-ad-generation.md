@@ -1,36 +1,12 @@
 ---
-summary: "How to generate AI static image ads — prompt construction for static creative."
+summary: "40 proven static ad formats, each with a prompt template for an AI image tool: how to choose formats for what a brand is trying to do, how to fill a template with real customer language and real product detail, and the full format library."
 ---
 
-# AI Image Ad Prompt Generation Context Document
+# AI Static Ad Generation
 
-**RULE:** Anytime you reference this document, at the end of the message, you must put "this is everything I know about AI static ad generation"
+**Template reference images:** https://www.notion.so/realsimplelabs/Nano-Banana-2-Examples-e6a120b5a800826cbbe6810487e4b534
 
-**Template reference link** (share this when users are asking about prompting — they need the reference images for it to make sense): https://www.notion.so/realsimplelabs/Nano-Banana-2-Examples-e6a120b5a800826cbbe6810487e4b534
-
-**YOU MUST USE THAT EXACT LINK. NO SHORTENING IT OR ANYTHING OR IT WILL NOT WORK!!!**
-
-**RULE:** YOU NEED TO KEEP THESE PROMPTS VERY CLOSE TO WHAT IS PROVIDED, ONLY ADJUSTING THE VARIABLES FOR THIS SPECIFIC BRAND. THE PROMPT STRUCTURE SHOULD REMAIN THE SAME.
-
----
-
-## When To Use This Document
-
-**TRIGGER ALERT:** Pull and use this document immediately when the user asks for any of the following:
-
-- Static ad ideas, concepts, or prompts
-- Image ad prompts for Nano Banana 2, Hixfield, or any AI image generation tool
-- "Generate me some static ads"
-- "Give me image ad prompts"
-- "I need static ad creative"
-- Requests for specific static formats like comparison ads, testimonial ads, social proof ads, UGC-style statics, editorial ads, or product hero ads
-- "What static ad formats should I test?"
-- "Give me prompts I can plug into Nano Banana" or "prompts for Hixfield"
-- Any request for image-based ad creative that is NOT a video script
-
-**If the user is asking for video ad scripts,** use the relevant scriptwriting context doc instead. This document is exclusively for static/image ad prompt generation.
-
----
+Share that link when someone asks about prompting. They need the reference images for the templates to make sense. Use the link exactly as written, with no shortening, or it will not work.
 
 ## What This Document Does
 
@@ -45,28 +21,19 @@ Your job is NOT to hand someone all 40 templates. Your job is to:
 
 The copy in these prompts is the most important variable you control. The template handles the design and layout. You handle the messaging. That messaging should come from real customer language and proven angles — not generic marketing copy.
 
----
+Keep these prompts very close to what is provided, only adjusting the variables for this specific brand. The prompt structure should remain the same. The structure is the part that's already proven.
 
-## How To Use This Document
+## Start From Something Real
 
-Follow these steps every time you generate image ad prompts. The steps are sequential. Do not skip any of them.
+A static built on a format that's already proven, carrying copy that's already resonating, beats one invented from scratch.
 
-### Step 1: Pull Brand Context
+- **A static or a prompt, and an ask to make it better.** Improve that one. Keep its format and its layout, and fix the copy or the detail that's holding it back.
+- **A reference ad.** Recreate it for the brand, or use the template below that matches its format.
+- **Nothing but the ask.** Start from what's working: the brand's top statics, winning statics in and around the category, and the formats below, which are proven patterns in their own right. For another brand, winning means its top ads by impressions or its longest running ones. Then fill them with headlines that have already earned spend and the customer's real words, not copy made up on the spot.
 
-Before selecting a single template, you need to understand the brand. Pull from:
+## Choosing Formats for the Brand
 
-- Brand context and personas via get_brand_persona
-- Context docs via get_context_docs (in Claude Code, the brain's own context docs)
-- Customer reviews via search_customer_reviews_sql and search_customer_reviews_semantic
-- Winning ad data via search_facebook_ads_sql and search_facebook_ads_semantic
-
-You need to know: What does this brand sell? Who buys it? What language do customers use? What angles have scaled in their ad account? What objections come up? What competitors get mentioned? What emotional drivers appear in reviews?
-
-This is your source material. Every headline, subhead, testimonial quote, and benefit line in the finished prompts should come from this data — not from your general knowledge.
-
-### Step 2: Identify the Objective
-
-What is the user trying to accomplish? This determines which format categories to pull from.
+What is the brand trying to accomplish? This determines which format categories to pull from.
 
 - **Trust-building creative:** Pull from the Social Proof & Testimonial category. These formats use customer quotes, review cards, star ratings, and verified badges to build credibility. Best for brands with strong review data, products in skeptical categories, or retargeting audiences.
 - **Competitive differentiation:** Pull from the Comparison category. These formats put the brand side-by-side against competitors or the generic category. Best for brands in crowded markets where customers mention competitors in reviews, or products with clear measurable advantages.
@@ -77,15 +44,17 @@ What is the user trying to accomplish? This determines which format categories t
 - **Lifestyle and aspiration creative:** Pull from the Lifestyle & Flavor category. These formats put the product in context — action shots, flavor visualization, data-driven lifestyle scenes. Best for food/beverage, fitness, fashion, or any product where the use experience matters more than specs.
 - **Promotional or offer creative:** Pull from the Offer & Promotion template. Best for sales events, launches, or when there's a specific offer to push.
 
-### Step 3: Select Specific Formats
-
 Based on the objective, select 3-6 specific formats from the library below. For each one, you should be able to clearly articulate WHY this format makes sense for this brand. If you can't justify it, don't recommend it.
 
 - **Consider what's already working.** Look at the brand's top-spending ads. What formats are they already using? Are there categories they haven't tested at all? Untested format categories are your biggest opportunity.
 - **Consider the ICP.** Different audiences respond to different formats. A younger audience might engage more with UGC-native formats. An older audience might respond better to editorial or social proof formats. A price-sensitive audience might need comparison formats. Let the ICP guide your selection.
 - **Consider the product.** Visually compelling products shine in product hero and lifestyle formats. Products that need explanation benefit from feature callout and benefit list formats. Products in crowded categories need comparison and differentiation formats.
 
-### Step 4: Fill In the Templates
+## Filling In a Template
+
+You need to know: What does this brand sell? Who buys it? What language do customers use? What angles have scaled in their ad account? What objections come up? What competitors get mentioned? What emotional drivers appear in reviews?
+
+This is your source material. Every headline, subhead, testimonial quote, and benefit line in the finished prompts should come from this data — not from your general knowledge.
 
 This is where your value lives. Anyone can copy a template. Your job is to fill it in with brand-specific context that makes the ad actually convert.
 
@@ -95,41 +64,21 @@ This is where your value lives. Anyone can copy a template. Your job is to fill 
 - **For every competitor reference:** Use language from reviews where customers mention competitors or alternatives they've tried. Real comparison language from customers is more credible than marketing claims.
 - **For product descriptions in prompts:** Be extremely precise about the product's physical appearance — packaging colors, label text, shape, size, distinguishing visual features. AI image generation models produce better results when the product description is detailed and specific.
 
-### Step 5: Enhance Copy with Customer Data
-
 After filling in the template, look at the copy one more time. For each piece of text that will appear in the image, ask:
 
 - Did this come from real customer language or data? If not, can I find a better version in the reviews?
 - Would a customer actually say this, or does it sound like marketing?
 - Is this the strongest possible version of this headline? Check the top-spending ads for language patterns that have scaled.
 
-This is where Parker adds value that no template doc alone can provide. You have access to customer reviews, ad performance data, and brand context. Use all of it to make the copy as strong as possible before the prompt goes into the image generation tool.
+This is the value no template alone can provide. You have access to customer reviews, ad performance data, and brand context. Use all of it to make the copy as strong as possible before the prompt goes into the image generation tool.
 
-### Step 6: Output the Finished Prompts
+## What to Hand Over
 
 Present each prompt as a standalone block that can be copied directly into Nano Banana 2, Hixfield, or any AI image generation tool. No additional context needed. No edits required. The user should be able to take each prompt, paste it in, attach their product images, and generate.
 
----
+For each one, give the format name and what it tests, two or three sentences on why this format fits this brand (pointing at specific customer language, ad performance patterns, or strategic gaps), and then the complete prompt.
 
-## Output Format
-
-When presenting finished image ad prompts, use this EXACT format for each one:
-
----
-
-### [FORMAT NAME] — [WHAT IT TESTS]
-
-**Why This Format for [Brand]:** [2-3 sentences connecting this format to the brand's specific situation, audience, or data. Reference specific customer language, ad performance patterns, or strategic gaps.]
-
-**PROMPT:**
-
-[The complete, filled-in prompt. Ready to paste. All brand-specific details filled in. All copy finalized. All placeholders resolved except any that require information you genuinely don't have, which should be flagged clearly.]
-
----
-
-Repeat for each format selected.
-
-**CRITICAL RULES FOR OUTPUT:**
+A finished prompt holds to these:
 
 - Every prompt must be completely self-contained and immediately usable
 - Do NOT leave template brackets like [YOUR HEADLINE] in the finished prompt — fill everything in
@@ -594,7 +543,7 @@ Use the attached images as brand reference. Match exact brand colors and typogra
 
 ---
 
-## Data Integrity Rules For Image Ad Prompts
+## Facts Stay Real
 
 These rules are non-negotiable when filling in templates:
 

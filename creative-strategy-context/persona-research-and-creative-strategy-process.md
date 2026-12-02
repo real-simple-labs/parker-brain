@@ -44,9 +44,9 @@ The evidence ranks roughly like this, strongest first: **post-purchase survey da
 
 **The brand's data situation sets the whole job.** Three states recur, and the persona work is genuinely different in each. A brand that has **never run ads and has little customer data** is near-zero confidence: the first round leans on category and competitor signal and an explicit testing on-ramp, and everyone should know the personas are hypotheses to be tested, not settled truth. A brand that **thinks it knows its personas but cannot validate them** — the common case — needs its stated personas checked against hard data, and the finding is often that the account's real buyers and its self-described personas diverge; surface that gap rather than confirming the brand's story back to it. A brand with **personas locked in and validated by first-party data** is a different exercise entirely: the job shifts from building personas to going deeper inside known ones, mining golden nuggets and sharper emotional reads. Confidence does not regress at the very top — a giant, data-rich brand plateaus rather than declining, and the advantage there becomes hyper-niche, high-production storytelling aimed at one deeply-understood persona at a time.
 
-## The process
+## The reads, in order
 
-### Step 1 - Manual reputation and market feel
+### 1. Manual reputation and market feel
 
 Start by manually reading the market. Look at forums, social comments, search results, review surfaces, organic content, competitor conversations, and the places real customers talk about the category.
 
@@ -54,7 +54,7 @@ The goal is not to produce the final persona doc. The goal is to build intuition
 
 This first pass protects the rest of the workflow. If Parker later produces a persona that does not smell like the market, the strategist has enough direct context to push back.
 
-### Step 2 - Run the served-audience read
+### 2. Run the served-audience read
 
 Read the brand's current paid creative for who it appears to serve. This is the ad-side persona picture. It comes from formats, visible cast, creator mix, hook style, on-screen text, scenes, message pillars, partnership split, spend concentration, and top ads.
 
@@ -62,7 +62,7 @@ This is not who buys. It is who the creative courts and who the platform is like
 
 The output should clarify the primary served audience, secondary served audiences, repeated message pillars, top-impression creative patterns, and any visible audience the account is starving.
 
-### Step 3 - Run the actual-buyer read
+### 3. Run the actual-buyer read
 
 Read reviews, post-purchase surveys, ad comments, third-party reviews, Reddit or forum discussion, support language, and any first-party buyer data to understand who actually buys.
 
@@ -70,7 +70,7 @@ The actual-buyer read should preserve volume and intensity separately. The most 
 
 Every buyer claim needs customer language behind it. If the evidence is not in the sources, mark the claim unsupported instead of rounding the persona into something complete-looking.
 
-### Step 4 - Compare served audience against actual buyer
+### 4. Compare served audience against actual buyer
 
 The gap between the served-audience read and the actual-buyer read is usually the opportunity. The brand may be over-serving the customer it already knows, ignoring a frequent buyer, missing an emotionally intense buyer, or spending against a message that does not match what customers say actually moves them.
 
@@ -78,7 +78,7 @@ Two real cases of how hard this gap pays when it's found (both stated by the ope
 
 Do not assume every gap should become a new paid creative lane. Some gaps point to lifecycle, wholesale, product education, creator selection, landing pages, retailer presence, or research. The response should fit the gap.
 
-### Step 5 - Read awareness and sophistication
+### 5. Read awareness and sophistication
 
 Map the account's top-performing and most-supported creative to awareness stage and market sophistication. The goal is to see whether the account is top-of-funnel starved, bottom-of-funnel saturated, over-explaining to people who already understand, or asking unaware buyers to convert too quickly.
 
@@ -86,7 +86,7 @@ Awareness stage and lifecycle stage are related but different. Awareness describ
 
 Sophistication is read against the category. If competitors all make the same claim, the buyer may need more specific proof, a sharper mechanism, or a more identifiable emotional frame. If the category is early, simple education may still carry.
 
-### Step 6 - Read creative diversity
+### 6. Read creative diversity
 
 Creative diversity is not variety for its own sake. It is how the account gives the platform enough distinct signals to find different buyers and different moments.
 
@@ -94,7 +94,7 @@ Read the diversity of format, hook style, visible cast, creator type, setting, m
 
 Do not score diversity mechanically. A category where the product itself is the variable may need different variety than a category where trust, education, creator authority, or lifestyle identity does the selling.
 
-### Step 7 - Write the diagnosis
+### 7. Write the diagnosis
 
 The diagnosis is the anchor. It is one to two sentences that explain the why behind the creative strategy for the next quarter.
 
@@ -112,7 +112,7 @@ A **behavioral overlay** is a buying behavior that cuts across personas — deal
 
 An **identity overlay** is an attribute or life stage that can apply to any persona — a chronic condition, a life stage like perimenopause or postpartum. A life stage is *usually* an overlay, not a persona, because a woman can be in it while sitting inside any of the trigger-personas. The exception earns its way in: when a life stage carries its own distinct trigger, message, and buyer journey — postpartum, where the body has changed and the old product no longer fits — it can stand up as its own persona. The discipline is to ask, every time, *is this who they are, or something they do or a stage they are in?* — and only the first is a persona.
 
-Keep volume and emotional intensity as two separate rankings when you order the set (per Step 3): the highest-volume persona and the highest-emotional-intensity persona are often not the same one, and both facts matter — volume sizes the opportunity, intensity points at the advocacy, creator-led, and message-testing plays. Name the divergence rather than flattening the two into one rank.
+Keep volume and emotional intensity as two separate rankings when you order the set (per the actual-buyer read): the highest-volume persona and the highest-emotional-intensity persona are often not the same one, and both facts matter — volume sizes the opportunity, intensity points at the advocacy, creator-led, and message-testing plays. Name the divergence rather than flattening the two into one rank.
 
 ## The buyer journey is not linear
 

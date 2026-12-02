@@ -71,4 +71,4 @@ The messaging menu, with when to pick each:
 - Never propose a messaging iteration when the message is converting.
 - Never agitate problems on brands without real emotional pain. Problem agitation on a snack brand is nonsensical.
 - Never change angle and structure and CTA all at once. Isolate the variable.
-- Never use marketing voice. Customer language only, sourced from VoC.
+- Never use marketing voice.

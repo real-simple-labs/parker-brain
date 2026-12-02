@@ -77,7 +77,6 @@ Run this when no specific ad has been named. The method is `selecting-ads-to-ite
 - **Account Read** — two to four sentences: the account's spend scale, the window, the shape of the top of the account (real scalers, promo distortion, dominant trend).
 - **Selected Ads (ranked)** — each named by its `ad-formats/` tag with spend, WoW trend, run time; the selection reasoning; the working elements and any uncommon-winning pattern to carry into Phase B.
 - **Not Selected (and why)** — the high-spend ads deliberately skipped, one line each (dropping WoW, promotional, low spend on a long run).
-- End with: *"This is based on everything I know about choosing which ads to iterate on"*.
 
 ---
 
@@ -110,7 +109,6 @@ The output the user sees has exactly three parts. Internal analysis, diagnostic 
 - **Execution Priority** — three to five sentences on which to test first and why; call out production lead time vs deploy-immediately so the team can sequence by speed-to-learn.
 - **Grounding Review** — the `context-grounding-review` verdict, one plain sentence on what it checked (performance data behind the diagnosis, doctrine vocabulary evidenced, verbatims traced), and — if it bounced — what was re-pulled and regenerated.
 - **Voice Review** — when any recommendation carries new customer-facing copy: the `creative-voice-review` verdict (for `needs-corpus`, the corpus that would fix it; after a third `flagged` pass, the open flags marked unresolved), the lint density before and after, and any flag kept with its reason. When no recommendation changes copy, one line saying so.
-- End with: *"This is based on everything I have learned about making iterations 2.0"*.
 
 ### How many iterations
 

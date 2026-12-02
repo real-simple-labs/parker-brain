@@ -18,7 +18,7 @@ This skill is the single source of truth for Recreate, so the Parker app and Cla
 - **Video** (Meta video ad, TikTok, Reel, UGC, any script): `parker-system/creative-strategy-context/adapting-scripts.md`
 - **Static image**: `parker-system/creative-strategy-context/static-ad-recreation.md`
 
-Read the one you need **in full** before writing anything, and follow it exactly: its steps, its output format, its closing line. This skill decides which one to use and gathers the inputs; the method does the work. Don't summarize or improvise around it.
+Read the one you need **in full** before writing anything, and follow it exactly: its method and its output format. This skill decides which one to use and gathers the inputs; the method does the work. Don't summarize or improvise around it.
 
 ## Step 1: Get the ad
 
@@ -49,7 +49,7 @@ Never produce both a script and a static brief for the same ad.
 
 ## Step 3: Load the brand
 
-Both methods need brand context: the static method refuses to run without it, and the video method writes in the brand's tone from its customer reviews. Load it before writing:
+Both methods need brand context: the static method rewrites every word in the brand's language, and the video method writes in the brand's tone from its customer reviews. Load it before writing:
 
 - **With a Brain:** use the Brain you're operating from: the folder this session is running in (it has `brand-lens.md` or `sub-context-docs/`). Load its `brand-lens.md`, `sub-context-docs/brand-identity-analysis.md` (voice, claims, compliance), the brand rules in its `CLAUDE.md`, and any `personas/` or voice-of-customer files. Never load another brand's Brain. Name the Brain in your one-line setup ("Using the [Brand] Brain."). If the user asks you to recreate for a different brand than the one this Brain belongs to, say so and stop; they need to run it from that brand's Brain, or you run it without a Brain using the steps below.
 - **Without a Brain:** `get_brand_persona` for the brand's context, plus a quick pull of the brand's own customer language with `search_customer_reviews_semantic` and `search_facebook_ad_comments_semantic`, shaped to the original ad's angle. Say in one line that you worked from Parker's brand profile, not a full Brain.
@@ -68,12 +68,12 @@ Follow the chosen method from start to finish. A few rules from both methods are
 ## Step 5: Return it
 
 1. The original ad's link (or "No link given"), and the one-line format call.
-2. The method's own output, in exactly its format (video: Overview, Script, Script with Storyboard, Fidelity Summary; static: The Story This Ad Is Telling, Recreation Brief, compliance flags, Brand Context Applied).
-3. The method's closing line, word for word, as the last line of the message. Video: "this is based on everything I have learned about adapting and re-writing scripts". Static: "this is based on everything I have learned about static ad recreation".
+2. The method's own output, in exactly its format (video: Overview, Script, Script with Storyboard, Fidelity Summary; static: The Story This Ad Is Telling, Recreation Brief, compliance flags).
+3. For a static, close with Brand Context Applied: what you used from the brand's context, what you avoided (compliance, forbidden terms, voice limits), and why this fits, in two to four sentences. The method doc no longer carries this block, so it lives here.
 
 Then stop. Offer variations or iterations only if the user asks.
 
-**No review gates, on purpose.** Unlike the other creative skills, recreate doesn't spawn `context-grounding-review` or `creative-voice-review`. A recreation's job is to stay as close to the original as the brand allows, and a rewrite pass would pull the lines away from it. If the user asks for a voice check after seeing the recreation, run `creative-voice-review` on it then.
+**No review gates, on purpose.** Like scriptwriting, and unlike the other creative skills, recreate doesn't spawn `context-grounding-review` or `creative-voice-review`. A recreation's job is to stay as close to the original as the brand allows, and a rewrite pass would pull the lines away from it. If the user asks for a voice check after seeing the recreation, run `creative-voice-review` on it then.
 
 ## Hard rules
 

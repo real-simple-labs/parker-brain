@@ -10,7 +10,7 @@ Doc type: global database spec plus capture and curate prompts. Scope: every ad 
 
 The global AI-tagged ads DB exists because a strategist's edge is cross-account pattern memory — recognizing a pattern that worked on another brand and judging it portable into the current one. A single strategist accumulates this memory through years of reading accounts; Parker accumulates it by reading every ad it encounters and tagging it for later retrieval. Three jobs the database does:
 
-1. **Power reference retrieval for scriptwriting and iteration.** When the scriptwriting skill runs its `find-reference-ads` process or the iterations skill runs `frankenstein-stitch` or `mashup`, the database is the surface they search. Without it, every reference lookup starts from scratch.
+1. **Power reference retrieval for scriptwriting and iteration.** When the scriptwriting skill looks for a reference to adapt or the iterations skill runs `frankenstein-stitch` or `mashup`, the database is the surface they search. Without it, every reference lookup starts from scratch.
 
 2. **Enable cross-account pattern memory with a lane-relevance gate.** A pattern that worked for a household-cleaning brand might or might not port into a feminine-care brand. The database stores the pattern with enough context that the gate can be applied at retrieval, not at capture.
 
@@ -20,7 +20,7 @@ The database is brand-agnostic at capture and brand-aware at retrieval. The capt
 
 ## Storage and access
 
-The database lives inside Parker. It is not a file on the local filesystem and skills must not look for it at any path on disk. No tool available to users captures, curates, or retrieves from it today, so it is out of reach, and nothing stands in for it: a skill that needs references searches the corpora the Parker MCP does reach, names the corpus it searched, and never reports a result as an entry of this database (see `parker-system/system/parker-tools.md`). Skills that need references — scriptwriting's find-reference-ads, iterations' frankenstein-stitch, mashup, hook-iteration, messaging-angle-iteration, ai-ad-generation — query Parker; they do not search the filesystem. The schema below is the contract Parker enforces on entries. The capture and curate prompts are what Parker runs against incoming ads and the existing pool.
+The database lives inside Parker. It is not a file on the local filesystem and skills must not look for it at any path on disk. No tool available to users captures, curates, or retrieves from it today, so it is out of reach, and nothing stands in for it: a skill that needs references searches the corpora the Parker MCP does reach, names the corpus it searched, and never reports a result as an entry of this database (see `parker-system/system/parker-tools.md`). Skills that need references — scriptwriting, iterations' frankenstein-stitch, mashup, hook-iteration, messaging-angle-iteration, ai-ad-generation — query Parker; they do not search the filesystem. The schema below is the contract Parker enforces on entries. The capture and curate prompts are what Parker runs against incoming ads and the existing pool.
 
 ## Schema
 
@@ -84,7 +84,7 @@ Output the curate-pass report: entries archived with reasons, clusters surfaced 
 
 The database loads into several Parker skills at retrieval time. The lane-relevance filter runs per brand at retrieval.
 
-- **`/Users/jimmyslagle/Parker-skills/skills/scriptwriting/processes/find-reference-ads.md`** — the scriptwriting skill's reference-pulling process queries the database by persona signal, funnel stage, and emotional driver, then filters by brand-category lane relevance for the current brand. The reason-why-saved field is what the strategist reads to decide whether an entry is borrowable.
+- **`.claude/skills/scriptwriting/SKILL.md`** — the scriptwriting skill's reference search queries the database by persona signal, funnel stage, and emotional driver, then filters by brand-category lane relevance for the current brand. The reason-why-saved field is what the strategist reads to decide whether an entry is borrowable.
 - **`/Users/jimmyslagle/Parker-skills/skills/iterations/processes/frankenstein-stitch.md`** — the iterations skill's stitch process pulls visual-hook entries and messaging entries separately and recombines them, gated on lane relevance. The atoms-over-whole-concepts capture rule is what makes the stitch possible at all.
 - **`/Users/jimmyslagle/Parker-skills/skills/iterations/processes/mashup.md`** — the iterations mashup process pulls across categories deliberately, using the database's brand-category field to find far-field borrows worth testing in the current brand's lane.
 - **`/Users/jimmyslagle/Parker-skills/skills/iterations/processes/hook-iteration.md`** — pulls visual-hook entries filtered by funnel stage and emotional driver.

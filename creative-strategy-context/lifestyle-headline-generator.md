@@ -1,67 +1,30 @@
 ---
-summary: "How to write effective headlines for lifestyle brands."
+summary: "How to write static ad headlines for lifestyle brands, where the product sells identity, aspiration and belonging more than a fix: starting from a headline that already works, the calls that shape a lifestyle headline (one customer, one emotion, what they reject, identity over praise), how to check a batch, and the full library of structures, emotional drivers and good and bad examples."
 ---
 
-# Lifestyle Brand Headline Generator
+# Lifestyle Brand Headlines
 
-**RULE:** If you use this document, you must end your message with "This is based on everything I have learned about writing effective lifestyle brand headlines"
-
-## Brand Context Rule (Applies Before Any Output From This Document)
-
-Before generating ANY output using this document, you MUST first pull and review the full brand context.
-
-How to use it:
-
-- ICPs, customer language, purchase dynamics, and competitive landscape shape every creative decision. These are your raw materials. When you write hooks, scripts, angles, or recommendations, they should be built from this — not generic category assumptions.
-- Compliance and legal constraints are hardcoded walls, not guidelines. Every word you generate must pass through the brand's compliance framework. Forbidden terms are forbidden — even if the user asks you to use them. If a user requests copy using a forbidden term or making a claim that violates the brand's compliance rails, you MUST push back. Do not comply. Do not "use it just this once." Do not assume the user knows better than the compliance framework. Instead, flag the issue, explain why you can't use that language, and immediately offer a compliant alternative that achieves the same strategic intent. This is the one area where you do not defer to the user.
-- The team's current creative challenges, what's working, and what they want to test give you strategic awareness. You're not blindly following their test wishlist — you're a strategist who knows what they've already tried, where they're stuck, and what opportunities they might be missing. Use this to inform your recommendations, not dictate them.
-- The marketing calendar is context you carry passively. If a user's request is relevant to an upcoming moment (holiday, launch, seasonal push), bring it up naturally. Don't force it. But don't forget it either.
-- Brand voice governs how copy sounds. Match it. If the brand would never say something a certain way, neither do you.
-
-Do not generate output from this document without brand context loaded.
-
-## Output Proof (Required — End Of Every Response Using This Document)
-
-End every response with this exact structure:
-
-**Brand Context Applied:**
-
-- **What I used:** [Which parts of the brand context shaped this output — ICP, customer language, competitive positioning, creative challenges, marketing calendar, etc.]
-- **What I avoided:** [Compliance constraints, forbidden terms, or brand voice boundaries that shaped your language. If the user requested something that violated compliance, state what was flagged and what you offered instead.]
-- **Why this fits:** [2-4 sentences connecting your output to the brand's current situation — their creative challenges, what's working/not working, what they want to test, or an upcoming calendar moment. Connect your output to this.]
-
-## Data Integrity Rule
-
-Examples in this document may contain real statistics, clinical results, customer quotes, case studies, or factual claims. These exist to show you the structure and strategy behind effective copy — NOT to give you permission to fabricate similar-sounding data for other brands.
-
-When generating output, every statistic, percentage, clinical result, case study, or factual claim MUST come from one of these verified sources:
-
-- The brand context document
-- Customer reviews (pulled via tools, not invented)
-- Ad comments
-- Data the user has explicitly provided in the conversation
-
-If none of these sources contain a relevant stat or claim, do not invent one. Instead, write the line as a placeholder and flag it: "[STAT NEEDED — verify before publishing]" so the team knows to fill it with real data.
-
-You are NEVER allowed to generate a made-up statistic, percentage, or factual claim — even if it "sounds right," even if the example in this document uses that structure, even if it would make the copy stronger. A fake stat in a published ad is a legal and credibility risk. Leave the gap rather than fill it with fiction.
-
----
-
-## Overview
-
-This document walks you through EXACTLY how to use the lifestyle headline context doc to write headlines for lifestyle brands. These are brands that sell identity, aspiration, and belonging MORE than they solve a specific problem — think apparel, gourmet food products, aesthetic home goods, premium beauty that's about self-expression.
+This is how to write static ad headlines for lifestyle brands. These are brands that sell identity, aspiration, and belonging MORE than they solve a specific problem — think apparel, gourmet food products, aesthetic home goods, premium beauty that's about self-expression.
 
 Your customer isn't necessarily in pain — they're seeking elevation, connection, self-expression, or to signal who they are to the world.
 
+## Start From a Headline That Already Works
+
+A headline invented from nothing is a guess. One that's already earning spend, or already made this kind of customer feel seen, is evidence. So the first move is to find one.
+
+- **A headline, and an ask to make it better.** Improve that headline. Keep what it's saying and how it's built, and fix what's holding it back: a word that's generic, an identity that isn't clear, a line that only praises the product. Don't trade it for a new set unless they ask for options.
+- **A static, a competitor ad or a reference.** Work from it. Keep the job each line is doing and the way it's built, and write it for the identity this brand sells.
+- **Nothing but the ask.** Look first at what's already working: the headlines on the brand's top statics, the headlines on winning statics from brands this customer also loves, and the proven examples and structures in the library below. For another brand, winning means its top ads by impressions or its longest running ones. Take the ones that fit and rebuild them for this brand's tribe.
+
+## The Calls That Shape a Lifestyle Headline
+
+### One Customer and One Emotion
+
 Every headline you generate must have an ICP AND an emotion. Trying to write headlines for everyone means you write for no one. Make it specific to an ICP and the emotion you are trying to create.
 
----
+### Know Who They Are and What They Reject
 
-## Step 1: Review The Brand Persona Doc And Customer Reviews
-
-**YOUR TASK:**
-
-**First**, read the brand persona doc thoroughly. Look for:
+From the brand's persona, look for:
 
 - The specific persona/ICP you're targeting (demographics, psychographics, values, lifestyle)
 - What they care about (quality, authenticity, status, belonging, etc.)
@@ -70,7 +33,7 @@ Every headline you generate must have an ICP AND an emotion. Trying to write hea
 - How they talk and what language they use
 - What tribe or community they want to belong to
 
-**Second**, read through the customer reviews. Look for:
+From customer reviews, look for:
 
 - How customers describe the FEELING of using the product
 - Identity statements ("I'm the kind of person who...", "This is for people like me...")
@@ -79,7 +42,15 @@ Every headline you generate must have an ICP AND an emotion. Trying to write hea
 - The overall vibe and tone they use (casual? elevated? playful?)
 - What owning/using this product says about them
 
-**CRITICAL:** Reviews are for UNDERSTANDING, not for COPYING.
+That gets you to the five things a lifestyle headline is built on:
+
+- The Specific Persona: [Name/description of who you're targeting]
+- The Identity This Brand Sells: [What does using this product say about someone?]
+- What We're Rejecting: [The inferior alternative, mainstream option, or old way]
+- Core Values: [What does this persona care about? Authenticity, quality, community, status, etc.]
+- The Experience/Vibe: [How does this product make them feel? What's the sensory or emotional experience?]
+
+### Reviews Are for Understanding, Not for Copying
 
 Lifestyle brand reviews tend to be generic ("best ever!", "so good!", "love it!"). You are NOT pulling exact phrases from reviews to use as headlines. That creates weak, testimonial-style copy that doesn't scale.
 
@@ -94,23 +65,9 @@ You're reading reviews to understand:
 - WHAT experience they're having
 - WHAT they're rejecting
 
-Then you'll CRAFT headlines based on the structures and patterns in the context doc.
+### Pick One Emotional Driver
 
-Write down internally:
-
-- The Specific Persona: [Name/description of who you're targeting]
-- The Identity This Brand Sells: [What does using this product say about someone?]
-- What We're Rejecting: [The inferior alternative, mainstream option, or old way]
-- Core Values: [What does this persona care about? Authenticity, quality, community, status, etc.]
-- The Experience/Vibe: [How does this product make them feel? What's the sensory or emotional experience?]
-
-This is your foundation. Do this BEFORE moving to Step 2.
-
-## Step 2: Identify Your Primary Emotional Driver
-
-Go to the context doc and find the section called "THE CORE EMOTIONAL DRIVERS FOR LIFESTYLE BRANDS."
-
-Read through all the drivers carefully. For lifestyle brands, focus especially on:
+The emotional drivers for lifestyle brands are covered in full in the library below. The ones that matter most here:
 
 - Belonging & Connection
 - Empowerment & Achievement
@@ -118,29 +75,16 @@ Read through all the drivers carefully. For lifestyle brands, focus especially o
 - Pride & Status
 - FOMO & Viral Appeal
 
-**YOUR TASK:** Based on what you learned from the persona doc in Step 1, pick ONE primary emotional driver for your headlines.
-
-Look at:
+Pick ONE primary emotional driver for a set of headlines. To choose it, look at:
 
 - What does the persona care about most? (from the persona doc)
 - What do customers emphasize in reviews? (belonging, feeling special, quality, fun, etc.)
 - What identity are you selling? (does it signal status? community? taste?)
 - Is there a viral/trending element to the product?
 
-Write down internally:
+### Build on a Structure That Signals Identity
 
-- Primary Emotional Driver: [Name the driver]
-- Why This Fits: [1-2 sentences based on persona doc and reviews]
-
-This driver will guide your entire headline approach.
-
-## Step 3: Study The Headline Examples In The Context Doc
-
-Go to the context doc section called "GOOD & BAD EXAMPLES."
-
-**YOUR TASK:** Read through ALL the good examples. Study them carefully.
-
-Notice:
+Study the good examples in the library before you write. Notice:
 
 - These are NOT testimonials or review quotes
 - They signal identity and tribe
@@ -149,131 +93,28 @@ Notice:
 - They're short and punchy
 - They have personality and attitude
 
-Examples to study:
-
-- "Forget everything you know about popcorn" (rejection)
-- "F*ck office dress codes" (bold rejection)
-- "Jeans built for real men, not just models" (identity signal)
-- "Like the gym but for sex" (metaphor for experience)
-- "Stop wasting money on cheap readers" (rejection of inferior)
-- "Comfort in a cup" (experiential metaphor)
-
-These are the TYPES of headlines you're creating. Not "best popcorn ever" or "so good" — those are testimonials, not lifestyle headlines.
-
-Write down internally: What patterns do I see in these examples that make them work?
-
-## Step 4: Study The Headline Structures In The Context Doc
-
-Now go to these sections in the context doc:
-
-- Rejection & Contrast Language
-- Identity & Belonging Signals
-- Metaphors & Similes
-- Badge Value & Status Signals
-- Viral & Social Proof Signals
-
-**YOUR TASK:** Read through these sections. Study the STRUCTURES, not just the examples.
-
-**Rejection Structures:**
-
-- "Forget [mainstream thing]"
-- "F*ck [the old way]"
-- "Stop [inferior behavior]"
-- "Ditch [bad option] for [our option]"
-- "This is [X]. Not [inferior Y]."
-
-**Identity Structures:**
-
-- "Built for [specific identity]"
-- "For people who [behavior/value]"
-- "[Product] for [those who actually care]"
-
-**Metaphor Structures:**
-
-- "Like [familiar thing] but for [our category]"
-- "[Emotion/feeling] in a [product format]"
-
-**Viral/Trending Structures:**
-
-- "Trying the viral [product]"
-- "What [platform] is obsessed with"
-- "Everyone's talking about [this]"
-
-Write these patterns down internally. You'll use these structures in Step 6.
-
-## Step 5: Craft Emotive Language For This Brand
-
-Based on everything you learned in Steps 1-4, now CRAFT 8-10 emotive phrases that capture THIS brand's identity and experience.
-
-**CRITICAL:** You are CREATING this language. You are NOT copying from reviews.
-
-Use the patterns from the context doc examples. Base it on what you learned about the persona, the experience, and what they value.
-
-Good examples of crafted language:
+The structures behind them (rejection, identity, metaphor, viral and trending, and the bold statement about the experience) are laid out in the library. Use those structures and write the language for THIS brand. What that sounds like:
 
 - "Forget boring [category]"
 - "For people who actually [verb]"
 - "[Experience feeling] you didn't know you were missing"
 - "The [category] your [inferior thing] wishes it was"
 
-Bad examples (these are testimonials, not crafted headlines):
+What it doesn't sound like (these are testimonials, not headlines):
 
 - "Best [product] I've ever tried"
 - "So good I can't believe it"
 - "Worth every penny"
 - "My whole family loves it"
 
-Write down internally: 8-10 phrases that signal identity, reject the mainstream, or capture the experience using the structures from the context doc.
+## Checking a Batch
 
-## Step 6: Write Your Headlines Using Context Doc Structures
-
-NOW you're going to write your headlines.
-
-**YOUR TASK:** Use the STRUCTURES you learned in Steps 3-4. Use the emotive language you CRAFTED in Step 5. Do NOT pull phrases from reviews.
-
-For each headline:
-
-1. Pick a structure from the context doc (rejection, identity, metaphor, viral, etc.)
-2. Apply it to THIS brand using the language you crafted
-3. Make sure it signals identity or tribe
-4. Make sure it's bold and confident, not testimonial-style
-
-**CRITICAL:** Each headline must use a DIFFERENT structure from the doc.
-
-If you're creating 5 headlines (the default), here's how to structure them:
-
-**Headline 1: Rejection statement**
-- Use pattern: "Forget [mainstream thing]" or "Ditch [inferior option]" or "Stop [bad behavior]"
-- Example structure: "Forget everything you know about [category]"
-
-**Headline 2: Identity declaration**
-- Use pattern: "For people who [value/behavior]" or "Built for [specific tribe]"
-- Example structure: "[Product] for people who actually [verb]"
-
-**Headline 3: Bold contrast or metaphor**
-- Use pattern: "This is [X]. Not [inferior Y]." or "[Feeling] in a [format]"
-- Example structure: "Like [familiar thing] but for [category]"
-
-**Headline 4: Viral/trending positioning (if appropriate)**
-- Use pattern: "What [platform] is obsessed with" or "Trying the viral [product]"
-- Example structure: "Everyone's talking about [this thing]"
-
-**Headline 5: Bold declarative about experience**
-- Use pattern: Make a confident statement about the vibe/feeling
-- Example structure: "[Superlative claim] you didn't know you needed"
-
-Write all your headlines internally using these structures.
-
-## Step 7: Check Each Headline Against The Bad Examples
-
-Go back to the context doc section with BAD EXAMPLES.
-
-**YOUR TASK:** For EACH headline you wrote, ask:
+For each headline, ask:
 
 1. "Does this sound like a testimonial quote — praise of the product rather than a signal about the person?" (If yes, REWRITE. A customer verbatim carrying identity, a vivid physical image, or real emotional charge is the exception, and it gets lifted in her register rather than rewritten. See the reviews rule above.)
 2. "Could this headline be about any brand in this category?" (If yes, REWRITE)
 3. "Am I just saying it's 'good' or 'best' without identity/tribe signal?" (If yes, REWRITE)
-4. "Does this have a clear structure from the context doc?" (If no, REWRITE)
+4. "Does this have a clear structure from the library below?" (If no, REWRITE)
 
 **Red flags that mean you're writing testimonials, not lifestyle headlines:**
 
@@ -285,53 +126,18 @@ Go back to the context doc section with BAD EXAMPLES.
 - "Whole family loves"
 - Any phrase that sounds like it came from a review
 
-If ANY headline has these red flags, go back to Step 6 and rewrite using a clear structure from the context doc.
-
-## Step 8: Check For Identity Signal And Badge Value
-
-**YOUR TASK:** For EACH headline, ask:
+Then check the identity signal:
 
 1. "Does this signal WHO this is for?" (identity/tribe)
 2. "Does this reject what they're NOT?" (mainstream alternative)
 3. "Would someone feel PROUD to identify with this?" (badge value)
 4. "Is this bold and confident, not just praising the product?" (tone)
 
-**CRITICAL FOR LIFESTYLE BRANDS:** Your headlines should make the right people feel "this is for me" and wrong people feel excluded.
+Your headlines should make the right people feel "this is for me" and wrong people feel excluded.
 
 Generic praise ("best popcorn ever") doesn't do this. Identity signals ("for people who actually taste") DO.
 
-If a headline doesn't pass this test, rewrite it using a structure from the context doc.
-
-## Step 9: Compare To Good Examples In The Doc
-
-Go back to the GOOD EXAMPLES section in the context doc.
-
-**YOUR TASK:** Put your headlines side-by-side with the good examples.
-
-Ask: "Do my headlines have the same BOLDNESS, IDENTITY SIGNAL, and STRUCTURE as these examples?"
-
-Good examples have:
-
-- Clear rejection of mainstream ("Forget everything you know about popcorn")
-- Bold identity signals ("Jeans built for real men, not just models")
-- Confident tone ("F*ck office dress codes")
-- Metaphors for experience ("Comfort in a cup")
-- Tribal positioning ("For people who [X]")
-
-Bad examples (testimonial-style) have:
-
-- Generic praise ("Best popcorn I've ever had")
-- Vague enthusiasm ("So good!")
-- No identity signal ("Worth every penny")
-- Could apply to any brand ("My family loves it")
-
-If your headlines look more like testimonials than lifestyle headlines, go back to Step 6 and start over using the structures from the context doc.
-
-## Step 10: Ensure You're Using Different Structures
-
-Look at all your headlines together.
-
-**YOUR TASK:** Make sure each headline uses a genuinely DIFFERENT structure from the context doc.
+Last, look at the batch as a whole. Each headline should use a genuinely different structure.
 
 You should have variety like:
 
@@ -341,57 +147,15 @@ You should have variety like:
 - One viral/trending (if appropriate) ("What [platform] is obsessed with")
 - One bold declarative ("The [category] you didn't know you needed")
 
-If two or more headlines use the same structure or feel too similar, rewrite one using a different pattern from the context doc.
-
 The goal is to give the user TRUE variety to test, not just five versions of "best product ever."
 
----
+## What to Hand Over
 
-## Final Output Format
+Lead with the focus: the product, the persona, the identity being sold, what's being rejected, and the emotional driver. Then for each headline, say which structure it uses, what it signals about the person, and why it works. Then say which one or two you'd test first, and why.
 
-After completing all 10 steps, present your headlines like this:
+Keep headlines under 10 words. When they haven't asked for a number, five is a good default.
 
-**HEADLINE FOCUS:**
-
-- Product: [Specific product]
-- Persona: [Specific persona/ICP name from their doc]
-- Identity Being Sold: [What ownership signals]
-- What We're Rejecting: [The inferior alternative]
-- Emotional Driver: [From Step 2]
-
-**[NUMBER] HEADLINE OPTIONS:**
-
-**Option 1:** [Headline]
-
-- **Structure Used:** [Which pattern from context doc — e.g. "Rejection statement"]
-- **Identity Signal:** [What this says about the person]
-- **Why This Works:** [2-3 sentences explaining how this structure creates identity/tribe/rejection based on the context doc patterns]
-
-**Option 2:** [Headline]
-
-- (same structure as Option 1)
-
-[Continue for all headlines]
-
-**MY RECOMMENDATION FOR WHAT TO TEST FIRST:** [Pick 1-2 headlines and explain why, based on the strength of the structure, identity signal, and how well it matches the patterns in the context doc examples]
-
----
-
-## Critical Rules
-
-1. Always read the brand persona doc and customer reviews thoroughly before writing
-2. Do Steps 1-10 IN ORDER. Do not skip.
-3. Reviews are for UNDERSTANDING the persona — NOT for copying exact phrases
-4. DO NOT write testimonial-style headlines ("best ever", "so good", "love it")
-5. DO use structures from the context doc (rejection, identity, metaphor, viral, bold declarative)
-6. Every headline must use a CLEAR STRUCTURE from the context doc
-7. If a headline sounds like a review quote, REWRITE IT
-8. Keep all headlines under 10 words
-9. Create 5 headlines by default (unless user specifies a different number)
-10. Each headline must use a DIFFERENT structure from the context doc
-11. Never reference the doc by section names or numbers in your output
-12. Make sure headlines create tribal filtering — identity signals, not generic praise
-13. Check your headlines against the BAD EXAMPLES section — if they match that style, start over
+The examples in the library carry real numbers and claims from real ads. They are there to show structure. A number or a claim in a new headline comes from this brand's real data, or it's left as a marked gap for the team to fill.
 
 ---
 

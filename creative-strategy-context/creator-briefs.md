@@ -71,5 +71,3 @@ The freestyle end of this doc only works if the roster has people who can yap. T
 - `killer-performance-ads.md` — the Ugly Ads section: first-frame believability and the barbell rule the loose brief exists to serve.
 
 *Sources for the 2025-2026 additions: Adcrate ugly-ads masterclass (2026-03-05), Barry Hott interview (2026-04-07), Harry Delmege interview (2026-03-27), what's-working conversation with Lucas Hamby and Ollie Hudson (2025-08-14) — all Alex Cooper's YouTube channel. Operator practice; performance figures stated, not independently verified.*
-
-This is everything I know about writing creator briefs.

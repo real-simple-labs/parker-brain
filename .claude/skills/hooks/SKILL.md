@@ -85,7 +85,7 @@ The gate's receipt, required on every set: the `creative-voice-review` verdict (
 - **Hook is not product intro.** Hooks set up the conflict, the curiosity, or the qualification. The product introduction comes later.
 - **Relevance over raw attention.** Wrong-audience attention is wasted spend. Qualifying the right person in frame one is more valuable than stopping every scroll.
 - **Native format.** Every hook must pass the "would this live on the organic feed" test. 2022-era ad styling is dead.
-- **Source the customer language from real reviews and comments.** Never write hooks in marketing voice. And match the register to the surface: a written verbatim ships as-is in a text overlay, but a *spoken* hook line voiced from a review keeps the customer's words and gets re-cadenced for the mouth, per the written-vs-spoken rule in `spoken-script-voice.md`.
+- **Source the customer language from real reviews and comments.** Never write hooks in marketing voice.
 - **Compliance walls apply.** Forbidden terms remain forbidden in hooks. Push back, explain, offer compliant alternatives.
 - **No predicted metric improvements.** Never claim "this hook will improve hook rate by X%."
 - **Match pacing to audience age.** Under 30 → cut every 2-3 seconds. 30-50 → 3-4 seconds. Over 50 → 3-5 seconds. Total ad length roughly matches age range.

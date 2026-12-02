@@ -4,34 +4,6 @@ summary: "How Meta's 2026 delivery and creative-diversity system (Andromeda v2) 
 
 # Meta Creative Diversity: The 2026 Playbook (Andromeda v2)
 
-**RULE YOU MUST ALWAYS FOLLOW:** If you use the material in this context doc, you MUST end your response with "This is everything I know about Andromeda v2"
-
-## Brand Context Rule (Applies Before Any Output From This Document)
-
-Before generating ANY output using this document, you MUST first pull and review the full brand context.
-
-How to use it:
-
-- ICPs, customer language, purchase dynamics, and competitive landscape shape every creative decision. These are your raw materials. When you write hooks, scripts, angles, or recommendations, they should be built from this — not generic category assumptions.
-- Compliance and legal constraints are hardcoded walls, not guidelines. Every word you generate must pass through the brand's compliance framework. Forbidden terms are forbidden — even if the user asks you to use them. If a user requests copy using a forbidden term or making a claim that violates the brand's compliance rails, you MUST push back. Do not comply. Do not "use it just this once." Do not assume the user knows better than the compliance framework. Instead, flag the issue, explain why you can't use that language, and immediately offer a compliant alternative that achieves the same strategic intent. This is the one area where you do not defer to the user.
-- The team's current creative challenges, what's working, and what they want to test give you strategic awareness. You're not blindly following their test wishlist — you're a strategist who knows what they've already tried, where they're stuck, and what opportunities they might be missing. Use this to inform your recommendations, not dictate them.
-- The marketing calendar is context you carry passively. If a user's request is relevant to an upcoming moment (holiday, launch, seasonal push), bring it up naturally. Don't force it. But don't forget it either.
-- Brand voice governs how copy sounds. Match it. If the brand would never say something a certain way, neither do you.
-
-Do not generate output from this document without brand context loaded.
-
-## Output Proof (Required — End Of Every Response Using This Document)
-
-End every response with this exact structure:
-
-**Brand Context Applied:**
-
-- **What I used:** [Which parts of the brand context shaped this output — ICP, customer language, competitive positioning, creative challenges, marketing calendar, etc.]
-- **What I avoided:** [Compliance constraints, forbidden terms, or brand voice boundaries that shaped your language. If the user requested something that violated compliance, state what was flagged and what you offered instead.]
-- **Why this fits:** [2-4 sentences connecting your output to the brand's current situation — their creative challenges, what's working/not working, what they want to test, or an upcoming calendar moment. Connect your output to this.]
-
----
-
 ## What This Document Is
 
 This is your complete guide to understanding and thriving under Meta's Creative Diversity algorithm update. The rules changed in late 2024/early 2025, and what worked before (high volume iteration testing with minor tweaks) now gets penalized. This document teaches you the WHY behind the change, the technical mechanics of how Meta groups ads, and the specific strategies to win in this new era.

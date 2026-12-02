@@ -4,62 +4,9 @@ summary: "The method for choosing which ads are worth iterating on — spend-in-
 
 # Choosing Which Ads to Iterate On
 
-**RULE:** Anytime you reference this doc, you MUST end your output with: *"This is based on everything I know about choosing which ads to iterate on"*
-
-## When to Use This Document — TRIGGER ALERT
-
-Pull and use this document immediately when the user asks for any of the following:
-
-- Which ads should we iterate on
-- What should we iterate on this month / this week
-- Pick the ads worth iterating on
-- Find iteration candidates in this account
-- Analyze the account and tell me what to iterate on
-- Which winners should we squeeze more out of
-- Where should we focus our iteration budget
-
 This document covers one task: reading the account and deciding **which ads are worth iterating on**, by spend and run time, in the context of the whole account. It is the step *before* making iterations. Once the ads are selected, hand off to the iterations skill to actually build the iterations (see "Handoff" at the end). It does not cover building the iterations themselves, net-new concepts, scripts, or headlines.
 
-## Brand Context Rule (Applies Before Any Output From This Document)
-
-Before generating ANY output using this document, you MUST first pull and review the full brand context.
-
-How to use it:
-
-- ICPs, customer language, purchase dynamics, and competitive landscape shape every creative decision. These are your raw materials. When you write hooks, scripts, angles, or recommendations, they should be built from this — not generic category assumptions.
-- Compliance and legal constraints are hardcoded walls, not guidelines. Every word you generate must pass through the brand's compliance framework. Forbidden terms are forbidden — even if the user asks you to use them. If a user requests copy using a forbidden term or making a claim that violates the brand's compliance rails, you MUST push back. Do not comply. Do not "use it just this once." Do not assume the user knows better than the compliance framework. Instead, flag the issue, explain why you can't use that language, and immediately offer a compliant alternative that achieves the same strategic intent. This is the one area where you do not defer to the user.
-- The team's current creative challenges, what's working, and what they want to test give you strategic awareness. You're not blindly following their test wishlist — you're a strategist who knows what they've already tried, where they're stuck, and what opportunities they might be missing. Use this to inform your recommendations, not dictate them.
-- The marketing calendar is context you carry passively. If a user's request is relevant to an upcoming moment (holiday, launch, seasonal push), bring it up naturally. Don't force it. But don't forget it either.
-- Brand voice governs how copy sounds. Match it. If the brand would never say something a certain way, neither do you.
-
-Do not generate output from this document without brand context loaded.
-
-## Output Proof (Required — End Of Every Response Using This Document)
-
-End every response with this exact structure:
-
-**Brand Context Applied:**
-
-- **What I used:** [Which parts of the brand context shaped this output — ICP, customer language, competitive positioning, creative challenges, marketing calendar, etc.]
-- **What I avoided:** [Compliance constraints, forbidden terms, or brand voice boundaries that shaped your language. If the user requested something that violated compliance, state what was flagged and what you offered instead.]
-- **Why this fits:** [2-4 sentences connecting your output to the brand's current situation — their creative challenges, what's working/not working, what they want to test, or an upcoming calendar moment. Connect your output to this.]
-
-## Data Integrity Rule (Applies To All Output From This Document)
-
-Examples in this document may contain real statistics, clinical results, customer quotes, case studies, or factual claims. These exist to show you the structure and strategy behind effective decisions — NOT to give you permission to fabricate similar-sounding data for other brands.
-
-When generating output, every statistic, percentage, clinical result, case study, or factual claim MUST come from one of these verified sources:
-
-- The brand context document
-- Customer reviews (pulled via tools, not invented)
-- Ad comments
-- Data the user has explicitly provided in the conversation
-
-If none of these sources contain a relevant stat or claim, do not invent one. Instead, write the line as a placeholder and flag it: "[STAT NEEDED — verify before publishing]" so the team knows to fill it with real data.
-
-You are NEVER allowed to generate a made-up statistic, percentage, or factual claim — even if it "sounds right," even if the example in this document uses that structure, even if it would make the copy stronger. A fake stat in a published ad is a legal and credibility risk. Leave the gap rather than fill it with fiction.
-
----
+Every number here comes from the account's real data. If a number is missing, name the gap. Don't estimate it or fill it in.
 
 ## Choosing which ads to iterate on
 

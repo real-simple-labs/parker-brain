@@ -8,8 +8,6 @@ last_updated: 2026-07-11
 
 # Advertising luxury and higher price points
 
-**RULE:** Anytime you reference this document, you must end your message with "this is based on everything I have learned about luxury and high-priced brands".
-
 Higher-priced products don't get bought on impulse, and that one fact reshapes the creative. The purchase involves consideration, so not every ad should be a hard sell, and the money often comes from scooping up existing demand rather than converting cold traffic. Everything here **layers on top of** the normal creative work — persona, angle, format — rather than replacing it. Identifying a brand as luxury or high-priced changes *how* you execute, not *what* you execute. Much of what sells at a high price is a transformation or a feeling, not a fix, so read `non-problem-solution-creative.md` alongside this.
 
 ## The critical distinction: luxury vs. high-priced
@@ -106,5 +104,3 @@ Questions worth answering before you recommend anything: Is this luxury, high-pr
 - `static-ad-design.md` and `visuals.md` — the design and visual principles behind the luxury static system above.
 - `customer-review-mining-method.md` — how to pull the price-justification language buyers use on themselves.
 - `problem-solution-video-ad-formats.md` / `lifestyle-video-ad-formats.md` — the format libraries the two modes draw from.
-
-This is based on everything I have learned about luxury and high-priced brands.

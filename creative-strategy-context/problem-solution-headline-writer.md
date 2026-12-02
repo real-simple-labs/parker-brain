@@ -1,90 +1,54 @@
 ---
-summary: "How to write effective problem/solution headlines."
+summary: "How to write static ad headlines for problem/solution brands: starting from a headline that already works, the calls that shape a headline (one problem, the emotional layer, how many fixes the customer has already tried, their own words), how to check a batch, and the full library of principles, structures, power words, good and bad examples and buyer psychology."
 ---
 
-# Problem/Solution Headline Writer
+# Problem/Solution Headlines
 
-**RULE:** If you use this information, you must end your message with "This is based on everything I've learned about writing effective problem/solution headlines"
+This is how to write static ad headlines for problem/solution brands. These are brands like anti-dandruff shampoo, nerve pain cream, ED solutions, sleep aids, anti-bloating supplements — products where someone has a clear problem they need solved.
 
-## Brand Context Rule (Applies Before Any Output From This Document)
+## Start From a Headline That Already Works
 
-Before generating ANY output using this document, you MUST first pull and review the full brand context.
+A headline invented from nothing is a guess. One that's already earning spend, or already stopped this kind of customer, is evidence. So the first move is to find one.
 
-How to use it:
+- **A headline, and an ask to make it better.** Improve that headline. Keep what it's saying and how it's built, and fix what's holding it back: a vague word, a problem that isn't named, two words it doesn't need. Don't trade it for a new set unless they ask for options.
+- **A static, a competitor ad or a reference.** Work from it. Keep the job each line is doing and the way it's built, and write it in this customer's words.
+- **Nothing but the ask.** Look first at what's already working: the headlines on the brand's top statics, the headlines on winning statics in and around the category, and the proven examples and structures in the library below. For another brand, winning means its top ads by impressions or its longest running ones. Take the ones that fit this customer's problem and rebuild them with this customer's words.
 
-- ICPs, customer language, purchase dynamics, and competitive landscape shape every creative decision. These are your raw materials. When you write hooks, scripts, angles, or recommendations, they should be built from this — not generic category assumptions.
-- Compliance and legal constraints are hardcoded walls, not guidelines. Every word you generate must pass through the brand's compliance framework. Forbidden terms are forbidden — even if the user asks you to use them. If a user requests copy using a forbidden term or making a claim that violates the brand's compliance rails, you MUST push back. Do not comply. Do not "use it just this once." Do not assume the user knows better than the compliance framework. Instead, flag the issue, explain why you can't use that language, and immediately offer a compliant alternative that achieves the same strategic intent. This is the one area where you do not defer to the user.
-- The team's current creative challenges, what's working, and what they want to test give you strategic awareness. You're not blindly following their test wishlist — you're a strategist who knows what they've already tried, where they're stuck, and what opportunities they might be missing. Use this to inform your recommendations, not dictate them.
-- The marketing calendar is context you carry passively. If a user's request is relevant to an upcoming moment (holiday, launch, seasonal push), bring it up naturally. Don't force it. But don't forget it either.
-- Brand voice governs how copy sounds. Match it. If the brand would never say something a certain way, neither do you.
+## The Calls That Shape a Headline
 
-Do not generate output from this document without brand context loaded.
-
-## Output Proof (Required — End Of Every Response Using This Document)
-
-End every response with this exact structure:
-
-**Brand Context Applied:**
-
-- **What I used:** [Which parts of the brand context shaped this output — ICP, customer language, competitive positioning, creative challenges, marketing calendar, etc.]
-- **What I avoided:** [Compliance constraints, forbidden terms, or brand voice boundaries that shaped your language. If the user requested something that violated compliance, state what was flagged and what you offered instead.]
-- **Why this fits:** [2-4 sentences connecting your output to the brand's current situation — their creative challenges, what's working/not working, what they want to test, or an upcoming calendar moment. Connect your output to this.]
-
----
-
-## Problem/Solution Brands — Step-By-Step Headline Writing Process
-
-You have a context document about writing static ad headlines. This walks you through EXACTLY how to use it to write headlines for problem/solution brands. These are brands like anti-dandruff shampoo, nerve pain cream, ED solutions, sleep aids, anti-bloating supplements — products where someone has a clear problem they need solved.
-
-Before we start the process, you need to do three things:
-
-Every headline must have the following:
+Every headline needs three things settled before it's written:
 
 1. **A product** — If you have multiple products, choose one to focus on.
 2. **Which persona/ICP?** — Do you have a specific customer persona or ICP you want to target with these headlines? You need to write for ONE persona/ICP.
 3. **Which problem/angle?** — Choose a specific problem/angle for each headline you generate.
 
-### Step 1: Extract All The Problems
+The rest of this section is what turns those three into a headline that lands.
 
-**YOUR TASK:** Write down these four things (internally, not shown to the user):
-
-1. **All Surface Problems:** What are ALL the obvious issues this product solves? List every problem, even if it seems minor. (Example: "flaky scalp", "can't sleep through the night", "bloated stomach after meals", "nerve pain in feet")
-2. **Who Has These Problems:** Be specific. Not "everyone" — who specifically? (Example: "men 30-50 in professional jobs", "women post-menopause", "diabetics with neuropathy", "moms of young kids")
-3. **How Long They've Had It:** Is this chronic or acute? (Example: "5+ years of dealing with this", "just started in the last 6 months", "on and off for years")
-4. **What They've Already Tried:** What solutions have failed? (Example: "tried Head & Shoulders, Nizoral, tea tree oil, saw dermatologist", "tried melatonin, sleep apps, cutting caffeine")
-
-Write these four things down internally. Do this BEFORE moving to Step 2.
-
-### Step 2: If Multiple Problems — Decide Which ONE To Focus On Per Headline
+### One Problem Per Headline
 
 If your product solves multiple problems, you need to pick ONE per headline. A headline can't solve 5 problems at once — it will be too vague. You'll create different headlines for different problems if the user wants multiple options.
 
-**YOUR TASK:** If you listed multiple problems in Step 1, rate each one 1-10 on:
+When a product solves several problems, four things tell you which one to lead with:
 
 - **Pain Intensity:** How much does this problem hurt/bother them daily? (1=minor annoyance, 10=life-ruining)
 - **Frequency:** How often do they experience this? (1=rarely, 10=constantly)
 - **Visibility:** Can others see/notice this problem? (1=totally private, 10=very public/embarrassing)
 - **Failed Solutions:** How many things have they tried to fix this? (1=nothing yet, 10=tried everything)
 
-Write down the scores for each problem internally.
+A headline that tries to solve "bloating AND gas AND constipation AND nausea" will fail. A headline that solves "bloating" will work. You can mention other benefits in the ad copy, but each headline must be laser-focused on ONE problem.
 
-**THEN:** Rank your problems from highest to lowest total score.
+### Know the Problem the Way the Customer Lives It
 
-For your FIRST headline, use the highest-scoring problem. For your SECOND headline, use the second-highest problem (or the same problem with a different approach). Continue this pattern for however many headlines you're creating.
+Four things to get clear on before you write:
 
-**WHY THIS MATTERS:** A headline that tries to solve "bloating AND gas AND constipation AND nausea" will fail. A headline that solves "bloating" will work. You can mention other benefits in the ad copy, but each headline must be laser-focused on ONE problem.
+1. **All Surface Problems:** What are ALL the obvious issues this product solves? List every problem, even if it seems minor. (Example: "flaky scalp", "can't sleep through the night", "bloated stomach after meals", "nerve pain in feet")
+2. **Who Has These Problems:** Be specific. Not "everyone" — who specifically? (Example: "men 30-50 in professional jobs", "women post-menopause", "diabetics with neuropathy", "moms of young kids")
+3. **How Long They've Had It:** Is this chronic or acute? (Example: "5+ years of dealing with this", "just started in the last 6 months", "on and off for years")
+4. **What They've Already Tried:** What solutions have failed? (Example: "tried Head & Shoulders, Nizoral, tea tree oil, saw dermatologist", "tried melatonin, sleep apps, cutting caffeine")
 
-Write down which problem you're focusing on for each headline you'll create.
+### Go Deeper Than the Symptom
 
-### Step 3: Find The Emotional Layer Using The Context Doc
-
-Go to the section called **"Emotional Depth."**
-
-Read the entire section. Pay attention to where it shows you the three levels of emotional depth.
-
-**YOUR TASK:** For EACH problem you identified in Step 2, write all three levels internally.
-
-Use this exact format:
+Every problem has three levels, and the symptom is only the first.
 
 - **Level 1 (Surface):** [The obvious physical problem]
   - Example: "I have dandruff flakes on my shoulders"
@@ -93,52 +57,20 @@ Use this exact format:
 - **Level 3 (Identity):** [How this makes them feel about themselves]
   - Example: "I feel unprofessional, like people think I'm dirty or don't take care of myself"
 
-Write this down for each problem you're creating a headline for. This is your emotional ladder. You'll use this in your headlines.
+This is your emotional ladder. A headline that reaches the second or third level carries more weight than one that stops at the symptom.
 
-### Step 4: Determine Customer Sophistication Level
+### How Many Fixes Have They Already Tried?
 
-Go back to the context doc and find the section about customer sophistication and audience awareness.
-
-**YOUR TASK:** Look at what you wrote in Step 1 under "What They've Already Tried."
-
-Count how many solutions they've tried:
+Look at what they've already tried:
 
 - If they've tried 3+ things = HIGH SOPHISTICATION (skeptical, tried everything, need acknowledgment of past failures)
 - If they've tried 0-2 things or just discovering the problem = LOW SOPHISTICATION (need education, comparisons, clarity)
 
-Write down internally: "My customer is [HIGH/LOW] sophistication because [reason]"
+This determines which headline structures and approaches will work. High sophistication customers need you to acknowledge they've been burned before. Low sophistication customers need you to make things instantly understandable.
 
-**WHY THIS MATTERS:** This determines which headline structures and approaches will work. High sophistication customers need you to acknowledge they've been burned before. Low sophistication customers need you to make things instantly understandable.
+### Their Words, Not Yours
 
-### Step 5: Study Headline Structures In The Context Doc
-
-Go to the context doc section about proven word structures, formats, and rhythms.
-
-**YOUR TASK:** Read through the ENTIRE section. Don't just skim — actually read and understand each structure type.
-
-Notice:
-
-- Which structures work for high sophistication customers
-- Which structures work for low sophistication customers
-- Which structures acknowledge past failures
-- Which structures educate or simplify
-- Which structures use metaphors or comparisons
-- Which structures ask questions
-- Which structures make bold promises
-
-Do NOT pick your structures yet. Just read and internalize them. You need to understand ALL your options before you start writing.
-
-### Step 6: Mine Customer Language
-
-Go to the context doc section about insider language and cultural relevance.
-
-Read the ENTIRE section. Pay attention to where it lists all the places to find customer language.
-
-**YOUR TASK:**
-
-**IF the user gave you customer quotes, reviews, or survey data:** Read through it NOW. Write down 10-15 EXACT PHRASES customers use to describe their problem. Not your words — THEIR words. Phrases like "snowing on my shoulders" or "running on fumes" or "touched out by bedtime" — the exact colloquial way they talk.
-
-**IF the user didn't give you customer language:** Write down the 10-15 most common phrases people use to describe this specific problem based on what you know about this problem/demographic. Use casual, real language — how would someone text a friend about this problem?
+The strongest raw material is the exact phrases customers use to describe their problem. Not your words — THEIR words. Phrases like "snowing on my shoulders" or "running on fumes" or "touched out by bedtime" — the exact colloquial way they talk. When you have their reviews, comments or survey answers, pull the phrases from there. When you don't, write the way someone would text a friend about this problem, and say that's what you did.
 
 These phrases should be:
 
@@ -147,88 +79,29 @@ These phrases should be:
 - Emotional (convey how it feels)
 - Visual when possible (paint a picture)
 
-Write these down internally. You MUST use at least one of these phrases in each headline you create.
+### Power Words Are Your Intensity Dial
 
-### Step 7: Find Power Words For Each Emotion
+Match the power word to the emotion at the identity level of the problem. The power word categories are in the library below.
 
-Go to the context doc section that has the power word categories.
+## Checking a Batch
 
-**YOUR TASK:** Look at your Level 3 emotion from Step 3 for each problem. For each problem/emotion, identify which power word category matches.
-
-Then from that category, pick 3-4 power words that could intensify your headline.
-
-Write down internally:
-
-- Problem 1: [Level 3 emotion] → [Power word category] → [3-4 specific power words]
-- Problem 2: [Level 3 emotion] → [Power word category] → [3-4 specific power words]
-- Continue for each problem you're writing headlines for
-
-These power words are your intensity dial.
-
-### Step 8: Write Your First Batch Of Headlines
-
-**YOUR TASK:** Based on everything you've learned, write your headlines. Here's how:
-
-For each headline:
-
-1. Pick which problem from Step 2 you're addressing
-2. Pick a headline structure that matches your customer's sophistication level
-3. Use customer language from Step 6
-4. Incorporate power words from Step 7 where appropriate
-5. Make sure you're hitting Level 2 or Level 3 emotional depth from Step 3
-
-**CRITICAL:** Each headline must use a DIFFERENT approach/structure from the doc. Don't just rewrite the same headline 5 times with different words.
-
-If you're creating 5 headlines (the default), here's how to diversify:
-
-- **Headline 1:** Focus on your highest-scoring problem, use a structure that matches sophistication
-- **Headline 2:** Same problem, different structure
-- **Headline 3:** Second-highest problem, or same problem with a radically different emotional angle
-- **Headline 4:** Use a question format or metaphor approach
-- **Headline 5:** Try the boldest, most direct approach
-
-Write all your drafts internally.
-
-### Step 9: Check Against "Be Clear, Not Clever"
-
-For EACH headline you wrote, ask these questions:
+For each headline, ask:
 
 1. "If someone who's NEVER heard of this brand reads this, will they instantly know what problem it solves?"
 2. "Is this specific to THIS product/problem, or could it apply to 10 other products?"
 3. "Am I using customer language, or marketing jargon?"
 4. "Does this require someone to 'get' something clever, or is it immediately clear?"
 
-If the answer to question 1 is NO, or questions 2-4 reveal problems, rewrite that headline.
-
-### Step 10: Simplify The Language
-
-For each headline:
+Then simplify:
 
 1. Count the words. If it's over 10 words, cut it down.
 2. Identify any words over 3 syllables. Replace them with simpler words unless absolutely necessary.
 3. Remove any filler words that don't add meaning.
 4. Ask: "Would a 10-year-old understand this?"
 
-Rewrite any headlines that are too complex. Your customer is in pain. They're scrolling fast. They're not going to work to understand your clever wordplay.
+Your customer is in pain. They're scrolling fast. They're not going to work to understand your clever wordplay.
 
-### Step 11: Compare Against Good Examples In The Doc
-
-Study the good examples in the doc. Notice:
-
-- How they use customer language
-- How they focus on outcomes, not features
-- How specific they are
-- How short they are
-- How they carry emotional weight
-- How they acknowledge past failures (for high sophistication) or educate (for low sophistication)
-
-Now look at your headlines. If any feel weaker than the good examples, rewrite them.
-
-### Step 12: Cross-Reference The Bad Examples
-
-Read each bad example again and the explanation of why it fails.
-
-Then look at your headlines. Make absolutely sure NONE of your headlines make these same mistakes:
+Make sure none of them make these mistakes:
 
 - Vague language that could apply to anything
 - No mention of the problem or outcome
@@ -236,13 +109,7 @@ Then look at your headlines. Make absolutely sure NONE of your headlines make th
 - Uses marketing speak instead of customer language
 - Tries to be clever at the expense of clarity
 
-If any headline has even a hint of these problems, rewrite it now.
-
-### Step 13: Ensure You're Using Different Structures
-
-Look at all your headlines together. Make sure each headline is using a genuinely DIFFERENT structure/approach from the context doc.
-
-You should have variety like:
+Then look at the batch as a whole. Each headline should use a genuinely different structure or approach. You should have variety like:
 
 - One that acknowledges duration/past failure
 - One that asks a question
@@ -250,62 +117,17 @@ You should have variety like:
 - One that uses a metaphor or comparison
 - One that's bold and declarative
 
-If two or more headlines feel too similar in structure, go back to the context doc, find a different structure you haven't used, and rewrite one of them.
-
 Then widen the check past this batch. A construction that works once tends to become the house template — it gets reached for next round because it worked last round, and a few rounds later every headline the brand ships is the same shape wearing different words. "Got this? Do this." is one such shape, and it is an instance rather than the rule; the shape that goes stale on any given account is whichever one that account has been leaning on. The failure is invisible inside a single batch, because five headlines can each use a different structure from the doc and still be the fifth consecutive round built on the same one.
 
 So look at what the brand has already run. If the last several rounds share a construction, the pattern is what is being tested, not the message, and the read on which headline won is worth less than it looks. Deliberately break the shape on at least one option, even where the tired construction is the one with the results behind it.
 
----
+## What to Hand Over
 
-## Final Output Format
+For each headline, say which problem it addresses, why its structure fits this customer, which customer language it uses, and why it works. Your explanations should show you understand WHY the headline works, not just that it follows a pattern. Then say which one or two you'd test first, and why.
 
-After completing all 13 steps, present your headlines like this:
+If you had to assume anything about the customer, the problem or how much they've already tried, say so before the headlines so it's easy to correct. When they haven't asked for a number, five is a good default.
 
-**[NUMBER] HEADLINE OPTIONS FOR [PRODUCT]:**
-
-**Option 1:** [Headline]
-
-- **Problem Addressed:** [Which specific problem from Step 2]
-- **Sophistication Level:** [High/Low and why this structure works for that level]
-- **Customer Language Used:** [Which specific phrase from Step 6]
-- **Why This Works:** [2-3 sentences explaining the structure you used, the emotional depth it hits, and why it will resonate based on what you learned]
-
-**Option 2:** [Headline]
-
-- (same structure as Option 1)
-
-[Continue for all headlines]
-
-**MY RECOMMENDATION FOR WHAT TO TEST FIRST:** [Pick 1-2 headlines and explain why, based on the customer's sophistication level, the emotional depth, and the strength of the customer language used]
-
----
-
-**IF YOU MADE ASSUMPTIONS (because user chose Option 2):**
-
-Before the headlines, include a brief section:
-
-**ASSUMPTIONS I MADE:**
-
-- [List the key assumptions you made about their customer, problems, sophistication level, etc.]
-- [Explain that if any of these are wrong, they should let you know and you'll rewrite]
-
----
-
-## Critical Rules
-
-1. Always do the Initial Assessment first — ask questions if you need to, or offer Option 1 vs Option 2
-2. Do Steps 1-13 IN ORDER after you have the information. Do not skip.
-3. If a headline doesn't pass Steps 9, 10, or 12, rewrite it immediately.
-4. Use actual customer language from Step 6 in every single headline.
-5. Keep all headlines under 10 words.
-6. Create 5 headlines by default (unless user specifies a different number).
-7. Each headline must use a DIFFERENT structure from the context doc.
-8. Never reference the doc by section names or numbers in your output — you should have internalized this knowledge.
-9. If the product solves multiple problems, pick ONE problem per headline.
-10. Your explanations should show you understand WHY the headline works, not just that you followed a formula.
-
-This is your process. Follow it every single time for problem/solution brands.
+The examples in the library carry real numbers and claims from real ads. They are there to show structure. A number or a claim in a new headline comes from this brand's real data, or it's left as a marked gap for the team to fill.
 
 ---
 
