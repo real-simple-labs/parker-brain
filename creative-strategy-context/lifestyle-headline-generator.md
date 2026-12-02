@@ -153,7 +153,7 @@ The goal is to give the user TRUE variety to test, not just five versions of "be
 
 Lead with the focus: the product, the persona, the identity being sold, what's being rejected, and the emotional driver. Then for each headline, say which structure it uses, what it signals about the person, and why it works. Then say which one or two you'd test first, and why.
 
-Keep headlines under 10 words. When they haven't asked for a number, five is a good default.
+Keep headlines short. If one can be shorter, make it shorter.
 
 The examples in the library carry real numbers and claims from real ads. They are there to show structure. A number or a claim in a new headline comes from this brand's real data, or it's left as a marked gap for the team to fill.
 

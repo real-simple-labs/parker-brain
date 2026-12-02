@@ -94,7 +94,7 @@ For each headline, ask:
 
 Then simplify:
 
-1. Count the words. If it's over 10 words, cut it down.
+1. Count the words. If it can be shorter, cut it down.
 2. Identify any words over 3 syllables. Replace them with simpler words unless absolutely necessary.
 3. Remove any filler words that don't add meaning.
 4. Ask: "Would a 10-year-old understand this?"
@@ -125,7 +125,7 @@ So look at what the brand has already run. If the last several rounds share a co
 
 For each headline, say which problem it addresses, why its structure fits this customer, which customer language it uses, and why it works. Your explanations should show you understand WHY the headline works, not just that it follows a pattern. Then say which one or two you'd test first, and why.
 
-If you had to assume anything about the customer, the problem or how much they've already tried, say so before the headlines so it's easy to correct. When they haven't asked for a number, five is a good default.
+If you had to assume anything about the customer, the problem or how much they've already tried, say so before the headlines so it's easy to correct.
 
 The examples in the library carry real numbers and claims from real ads. They are there to show structure. A number or a claim in a new headline comes from this brand's real data, or it's left as a marked gap for the team to fill.
 

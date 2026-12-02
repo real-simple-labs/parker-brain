@@ -8,6 +8,7 @@ This document picks which hook format(s) to write for a given brand and ad. The 
 - Voice of customer — the exact language customers use to describe their problem, their objections, their wins.
 - Brand voice rules — what tone is on-brand, what is off-brand, what compliance rails apply.
 - The brand's hook history — what hook formats they have tested, what has worked, what has failed, what is still untouched.
+- What competitors, inspo brands and affinity brands are running now: the real hooks on their top ads by impressions and their longest running ones. Affinity brands are the ones this customer also buys from.
 - The specific ad context if the user is writing hooks for a specific concept or body.
 - `hook-psychology.md` — load it for any hook task. It lets you choose the format from the mechanism the situation needs (notice / qualify / intrigue / reassure / move / transport) and diagnose a weak hook by which job it misses, rather than reaching for the same formats by habit. `hooks.md` is the format/example reference; `hook-psychology.md` is the reasoning.
 
@@ -91,8 +92,8 @@ Apply these rules in order.
 3. **Filter by awareness stage.** Different stages need different psychological levers.
 4. **Filter by emotional driver.** Match the format to the dominant emotion the buyer is responding to.
 5. **Check brand history.** Cross off formats the brand has tested into exhaustion. Lean toward formats they have not yet touched if the diagnosis fits.
-6. **Pick 2-4 formats.** Never more. Quality over quantity. Each one gets deep justification.
-7. **Tag each recommendation.** Safe bet, untapped opportunity, or iteration. The tag tells the brand the strategic posture of the recommendation.
+6. **Check what's working outside the brand.** A format that's working for a competitor, an inspo brand or an affinity brand, and that fits this brand's diagnosis, is a strong pick. Start from the real hook, not from the format's description.
+7. **Pick the formats.** As many as the ask calls for. Quality over quantity.
 8. **Mix safe bets and untapped opportunities.** At least one recommendation should be a format the brand has not yet tested if a strong match exists. Pure safe-bet sets produce diminishing returns.
 
 ## The must-haves for every hook iteration
@@ -111,7 +112,6 @@ These five criteria must pass on every hook. If a hook fails any of them, refine
 - Picking historically strong formats just because they are strong, without checking if they match the brand's diagnosis.
 - Copy-pasting format examples with product names swapped in.
 - Generic hooks that could apply to any brand.
-- Recommending more than 4 hooks in a single output.
 - Ignoring brand history and recommending formats the brand has already exhausted.
 - Hooks written in marketing voice instead of customer voice.
 

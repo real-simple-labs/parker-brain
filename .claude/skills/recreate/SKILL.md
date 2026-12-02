@@ -69,7 +69,6 @@ Follow the chosen method from start to finish. A few rules from both methods are
 
 1. The original ad's link (or "No link given"), and the one-line format call.
 2. The method's own output, in exactly its format (video: Overview, Script, Script with Storyboard, Fidelity Summary; static: The Story This Ad Is Telling, Recreation Brief, compliance flags).
-3. For a static, close with Brand Context Applied: what you used from the brand's context, what you avoided (compliance, forbidden terms, voice limits), and why this fits, in two to four sentences. The method doc no longer carries this block, so it lives here.
 
 Then stop. Offer variations or iterations only if the user asks.
 
