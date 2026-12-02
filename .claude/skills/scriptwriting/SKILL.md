@@ -1,6 +1,6 @@
 ---
 name: scriptwriting
-description: Write ad scripts that sound spoken, not written, by adapting proven reference ads into the brand's own voice fingerprint. AI cannot write good scripts cold — a real script is always the input (the reference the user gave, their own script to improve, or a few real scripts found first) and the brand script-voice profile is the sound. The writer reads every script aloud against the spoken-script-voice doctrine; no review agents run. Nothing is written cold.
+description: Write ad scripts that sound spoken, not written, by adapting proven reference ads into the brand's own voice fingerprint. AI cannot write good scripts cold — a real script is always the input (the inspo the user gave, their own script to improve, or inspo and the brand's own ads found first) and the brand script-voice profile is the sound. The writer reads every script aloud against the spoken-script-voice doctrine; no review agents run. Nothing is written cold.
 triggers:
   - write me a script
   - write a script for this ad
@@ -37,23 +37,23 @@ Scriptwriting runs on the canonical methods, routed by `parker-system/creative-s
 Adaptation is the default because AI cannot write good net-new scripts cold. Left to invent from scratch, AI produces clean, written-sounding, AI-tell-ridden copy that dies when read aloud. Proven references supply the structural skeleton; the brand's own voice fingerprint supplies the sound. So nothing is written cold. Start from what the user gave you:
 
 - **Their own script, with an ask to make it better.** Improve that script. Keep its idea, its structure and most of its words, and fix what's holding it back. If it needs a bigger change, say so in a line and let them choose. Don't hand back a different script.
-- **A reference, an ad they like, or an idea.** Adapt from it. An idea with no script behind it still starts from a real one: find a script whose structure can carry the idea.
+- **Inspo, an ad they like, or an idea.** Adapt from it. An idea with no script behind it still starts from a real one: find inspo whose structure can carry the idea.
 - **A framework.** A VSL, a story arc, a problem-solution script, an awareness stage, a sophistication level, a named style, an emotional depth: `scriptwriting.md` describes each. A framework is found, not filled in. Find an existing script that's built on it and adapt that one.
-- **Nothing but the ask.** Find a few real scripts first, use them as the baseline, and adapt one.
+- **Nothing but the ask.** When all they say is "write me a script," don't ask which kind they want. Write two: one adapted from inspo, and one adapted from one of the brand's own ads that has performed well. Hand back both, each in the output structure below and labeled with what it was adapted from. If the brand has no ad of its own that has performed well yet, say so and write both from inspo.
 
 A script goes out with no reference behind it only when the user asks for that in so many words, or when a real search of every source finds nothing that fits. Then say so, show the closest candidates, and label the script as written without a reference.
 
 ## Finding the reference
 
-When the user gave a reference, use it. Don't swap it for one you like more.
+When the user gave inspo or a reference, use it. Don't swap it for one you like more.
 
-When they didn't, look for one. Pull a handful of relevant reference ads via Parker MCP, in source order: the brand's own account scripts first, then the competitor and inspo scripts already captured in the brand's vault, then the niche's top organic library, then the public ad library (`search_competitor_facebook_ads`) and the team's swipe file (`search_swipe_file`); the global AI-tagged DB has no tool available to users. Filter by the AI tags that match the user's request — format, angle, awareness stage, persona, hook type, brand type. No tag carries a framework, so when the request calls for one, read the candidates' scripts and match their beats to it. Name the source each candidate came from.
+When they didn't, lean toward inspo. It's what people most often want a script built from. Pull a handful of candidates via Parker MCP, in this order: the team's swipe file (`search_swipe_file`) and the competitor and inspo scripts already captured in the brand's vault, then the niche's top organic library, then the public ad library (`search_competitor_facebook_ads`); the global AI-tagged DB has no tool available to users. The script that comes from the brand's own ads pulls from the brand's own account. Filter by the AI tags that match the user's request — format, angle, awareness stage, persona, hook type, brand type. No tag carries a framework, so when the request calls for one, read the candidates' scripts and match their beats to it. Name the source each candidate came from.
 
-A reference is worth adapting when it's winning. For the brand's own ads, that's the account's numbers. For another brand's ads, winning means its top ads by impressions or its longest running ones, which is what the public ad library shows. That is reach and run time, not spend. An organic video has no spend to read. Weigh views and engagement against post date. High views on an old post is signal; low views on a fresh post is just young. When the breakout works because of a hack or trick, run it honestly — show what the product actually does — then retire it.
+Look for a sign that the inspo is working. For another brand's ad, that's being among its top ads by impressions or its longest running ones, which is what the public ad library shows. That is reach and run time, not spend. An organic video has no spend to read. Weigh views and engagement against post date. High views on an old post is signal; low views on a fresh post is just young. When the breakout works because of a hack or trick, run it honestly — show what the product actually does — then retire it. For the brand's own ads, performed well means the account's numbers.
 
 `adapting-scripts.md` has the checks for choosing between candidates, under "Choosing What to Adapt": why it took off, and whether the brand's product slots into it cleanly. Run them on anything you found yourself. Two more are easy to miss. The brand needs a credible substitute for every claim and proof type in the reference. And the reference should already run about as long as the script that was asked for, because the method keeps its beats one for one.
 
-Pick one. Explain why this reference is the strongest choice over the others. Adaptation is 1:1 against the one reference, not blended across multiple.
+Pick one for each script, and say why it's the strongest choice over the others. Adaptation is 1:1 against the one reference, not blended across multiple.
 
 ## What to load before writing
 
@@ -135,7 +135,7 @@ What those reviews guarded is still the job, and it's yours: the facts are real,
 
 ## Hard rules
 
-- **Never write a script cold.** Scripts are adaptations because AI cannot write good net-new — left to invent cold, it produces clean, written-sounding, AI-tell-ridden copy that dies when read aloud. With no reference given, find a few real scripts first and adapt one. A script goes out with no reference only in the two cases named above, and then it is labeled.
+- **Never write a script cold.** Scripts are adaptations because AI cannot write good net-new — left to invent cold, it produces clean, written-sounding, AI-tell-ridden copy that dies when read aloud. With nothing but the ask, write two: one adapted from inspo, and one from the brand's own ad that has performed well. A script goes out with no reference only in the two cases named above, and then it is labeled.
 - **Their script, made better.** When the user hands over their own script and asks to improve it, improve that script. Don't hand back a different one.
 - **Read it aloud before output.** Every script gets the spoken-script-voice.md AI-tells check and the read-aloud test before it ships, and you run both yourself as you write. No em-dash cadence, no smooth triplets, no "it's not just X it's Y," no signposted transitions, no over-clean grammar, no abstractions where a body part or named thing belongs. Read it out loud — if it sounds like an ad, it has a tell; cut it to plain speech.
 - **Check facts, not flavor.** Numbers, sizes, specs, prices, named results, product and health claims must be real and trace. You don't have to hunt the exact source of every customer-voice line; a review-, comment-, or thread-sounding line that reads authentic and fits the brand's register is fine unpulled, labeled illustrative in one line so no one runs a made-up quote as a real testimonial. An untraceable voice line is fine. A wrong fact is not.

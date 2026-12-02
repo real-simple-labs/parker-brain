@@ -14,7 +14,7 @@ A script written from a blank page tends to come out generic. One built on somet
 
 - **A draft, and an ask to make it better.** Make that draft better. Keep its idea, its structure and most of its words, and fix what's holding it back. If you think it needs a bigger change, say so in a line and let them choose. Don't hand back a different script.
 - **A reference: a video, an ad, a link, a transcript.** That's the source. Adapt it with the method below.
-- **Nothing but the ask.** Don't write it cold. Find a few candidates first: the brand's own winners, winning ads from other brands, and organic videos that took off with this audience. For another brand, winning means its top ads by impressions or its longest running ones. Run the checks in "Choosing What to Adapt" on anything you find yourself. Each script is adapted from one of them.
+- **Nothing but the ask.** When all they say is "write me a script," don't write it cold, and don't ask which kind they want. Write two. Adapt one from inspo you find: an ad from another brand, or an organic video that took off with this audience. Adapt the other from one of the brand's own ads that has performed well. For another brand's ad, the sign that it's working is being among its top ads by impressions or its longest running ones. Run the checks in "Choosing What to Adapt" on anything you find yourself. Each script is adapted from one source. If the brand has no ad of its own that has performed well yet, say so and write both from inspo.
 
 When nothing you find passes those checks, say so and show the closest candidates. A script with no source behind it is a guess, and it should be labeled as one.
 
