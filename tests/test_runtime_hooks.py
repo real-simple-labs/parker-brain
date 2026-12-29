@@ -587,6 +587,24 @@ class RuntimeHooks(unittest.TestCase):
         self.assertIn("Before you save private information", worst)
         self.assertIn("at most 4,000 characters", worst)
         self.assertLessEqual(printed[-1], 10000)
+        # Every line at once: the method folder is empty and build-data/ is
+        # old too. The memories give way, never the rules before them.
+        mount, spare = brain / "parker-system", brain / "parker-system-spare"
+        mount.rename(spare)
+        mount.mkdir()
+        data = brain / "build-data"
+        data.mkdir()
+        old = time.time() - 45 * 86400
+        os.utime(data, (old, old))
+        stacked = context(brain, b'{"source": "compact"}')
+        self.assertIn("EMPTY", stacked)
+        self.assertIn("----- .parker/access.md -----", stacked)
+        self.assertIn("Before you save private information", stacked)
+        self.assertIn("memories/", stacked)
+        self.assertLessEqual(printed[-1], 10000)
+        data.rmdir()
+        mount.rmdir()
+        spare.rename(mount)
         for i in range(40):
             (own / f"short-rule-{i:02d}.md").unlink()
         (brain / "BUILD-STATUS.md").unlink()

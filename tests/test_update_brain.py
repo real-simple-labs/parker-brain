@@ -307,6 +307,7 @@ class MigrationMarkers(unittest.TestCase):
         anchor = "If there's reason to think this folder is **not** syncing"
         self.assertIn(rule + "\n\n" + anchor, template)
         self.assertIn(f"starts `{anchor}`", migration)
+        self.assertIn("at the very end of `CLAUDE.md`", migration)  # where the team rewrote it
         old = 'Who sees a folder changes only in Parker Desktop ("Who can see this folder").'
         new = 'Who sees a folder changes only in Parker Desktop ("Who has access").'
         self.assertIn(old, blocks)
@@ -314,6 +315,23 @@ class MigrationMarkers(unittest.TestCase):
         self.assertIn(new, template)
         self.assertNotIn(old, template)
         self.assertIn(old, (FACTORY / "migrations/v44.md").read_text(encoding="utf-8"))
+
+    def test_the_private_information_rule_is_the_same_everywhere(self):
+        def flat(path):
+            return " ".join((FACTORY / path).read_text(encoding="utf-8").split())
+
+        brand = "templates/brand-routines"
+        hook = flat(f"{brand}/claude/hooks/session-start.py").replace('" "', "")
+        for text in (flat("templates/brand-brain-CLAUDE-template.md"), flat(f"{brand}/AGENTS.md"), hook):
+            self.assertIn("Never save a password, API key or access code", text)
+            self.assertIn("Save it only on a clear yes", text)
+            self.assertIn("Social Security, ID, bank or card numbers", text)
+        # The dream run quotes people: each place that says so has the exception.
+        dream = flat(f"{brand}/claude/skills/dream/SKILL.md")
+        self.assertIn("passwords, API keys and access codes", dream)
+        self.assertIn("full verbatim moment that showed it, minus the private things above", dream)
+        self.assertIn("capture verbatim, leave private things out", flat(f"{brand}/schedules/dream.md"))
+        self.assertIn("minus those private things", flat("self-improvement/dreaming-system.md"))
 
 
 if __name__ == "__main__":
