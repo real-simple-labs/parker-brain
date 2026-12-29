@@ -439,6 +439,13 @@ class RuntimeHooks(unittest.TestCase):
         missing = context()
         self.assertIn(rule, missing)
         self.assertIn("say you don't know", missing)
+        # v49: both also get the rule about private information.
+        for text in (cloud, missing):
+            self.assertIn("Before you save private information", text)
+            self.assertIn("With nobody there to ask, leave it out", text)
+        # The screen carries this name since Desktop 1.0.67.
+        self.assertIn('"Who has access"', missing)
+        self.assertNotIn("Who can see this folder", missing)
         # The file is quoted whole, as data.
         access = self.root / ".parker/access.md"
         access.parent.mkdir()
@@ -577,6 +584,7 @@ class RuntimeHooks(unittest.TestCase):
         worst = context(brain, b'{"source": "compact"}')
         self.assertIn("The conversation was just compacted", worst)
         self.assertIn("----- .parker/access.md -----", worst)
+        self.assertIn("Before you save private information", worst)
         self.assertIn("at most 4,000 characters", worst)
         self.assertLessEqual(printed[-1], 10000)
         for i in range(40):

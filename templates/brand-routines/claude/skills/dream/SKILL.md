@@ -19,6 +19,8 @@ Dreaming is how Parker stays *living*. It is the offline cycle where Parker thin
 
 **Capture verbatim — this is the hard rule.** Record what was *actually said*: the exact words, the exact ask, the exact idea, quoted. Generalizing is the failure mode — a flattened "the user wanted stronger hooks" is something the executing arm can't build from; the real line is. An LLM's instinct is to summarize; resist it. Quote more, not less, and carry that source language intact into every proposal.
 
+**Private things stay out of the run.** Nobody is there to ask while this runs, and everything it writes is shared with the team. So whatever the brand's `CLAUDE.md` says to ask about before saving is left out here: someone's pay, performance, hiring, firing or health, a conflict between people, personal data (ID, bank or card numbers, home addresses, a customer's private details), legal matters, company plans that aren't public, passwords and keys. This wins over verbatim capture: don't quote it, sum it up or hint at it, in the run notes, a proposal, a profile or the morning summary. A private channel, a direct message, an email or a call can still hold real brand work: take that part and leave the rest where it is. In the run notes say only that something private was left out and which tool it came from. When you can't tell, leave it out.
+
 ## What it produces — proposals only
 
 Write each as a file in `dreaming/proposals/pending/[YYYY-MM-DD]-[id].md`, and log the run's raw observations under `dreaming/runs/[YYYY-MM-DD]/`. Each proposal carries its reasoning so a *rejected* dream teaches Parker what doesn't land, exactly as a rejected idea or open loop does.
@@ -37,6 +39,7 @@ Six buckets of proposal:
 - **Capture verbatim, never generalize.** Record exactly what was said — quoted — in the run notes and carry that source language into every proposal. A paraphrase has already lost the signal. Quote more, not less.
 - **Proposes, never applies.** Every output is a proposal in `dreaming/proposals/pending/`. No context doc, skill, schedule, idea, or loop is promoted without going through `self-improve` and the human.
 - **Preserve the reasoning** behind every proposal, accepted or dismissed.
+- **Private things stay out**, as above, in every file the run writes.
 - **Never quote a person where the pattern would do.** Brand dreaming stays inside the brand; still, surface the pattern, not the raw private message.
 - **Honor the brand hard rules** on any drafted idea or copy (see `CLAUDE.md` and `running-notes/brand-notes-from-org.md`).
 - **Ground in the vault.** A dream that could have been written without this repo is a failed dream. Load the `parker-system/creative-strategy-context/` docs per the `CLAUDE.md` routing table before proposing anything creative.

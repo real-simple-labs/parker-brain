@@ -204,17 +204,31 @@ ACCESS_INLINE_MAX = 6000
 # routine's owner may see.
 ACCESS_RULE = (
     " Some folders in a brain can be restricted: only the people the team "
-    "picked see them (set in Parker Desktop, \"Who can see this folder\"), and "
+    "picked see them (set in Parker Desktop, \"Who has access\"), and "
     "nothing in the files shows which. Content from a restricted folder stays "
     "in it: don't copy, quote or sum it up in a folder more people see (an open "
     "folder, a README, an index or overview, a report) unless the person asks "
     "for that after you tell them who will then see it."
 )
 
+# Every session gets this one too (v49): in October 2026 a daily routine saved
+# private Slack messages into two brains, and taking them out of the history
+# was hand work. Short on purpose, since it counts against HOOK_OUTPUT_MAX; the
+# brain's CLAUDE.md and AGENTS.md carry the full rule.
+PRIVATE_RULE = (
+    " Before you save private information in this brain (someone's pay, "
+    "performance, hiring, firing or health; ID, bank or card numbers; legal "
+    "matters; company plans that aren't public), ask the person: name the "
+    "folder, say who can see it, and offer a restricted folder, their own "
+    "personal folder or not saving it. With nobody there to ask, leave it out "
+    "and say only that you did. Never save a password or key. Normal brand "
+    "work (ads, reviews, creative, results, customers) needs no question."
+)
+
 NO_ACCESS_FILE_LINE = (
     " There is no .parker/access.md here, so you can't tell which folders are "
     "restricted. When someone asks who can see a folder, say you don't know and "
-    "point them at \"Who can see this folder\" in Parker Desktop; never say "
+    "point them at \"Who has access\" in Parker Desktop; never say "
     "everyone can."
 )
 
@@ -522,7 +536,7 @@ elif Path(".scaffolded").exists():
     context += SCAFFOLD_LINE
 context += build_data_line(underway)
 
-context += access_text()
+context += access_text() + PRIVATE_RULE
 try:
     context += memories_text(out_bytes(context))
 except Exception:

@@ -296,6 +296,25 @@ class MigrationMarkers(unittest.TestCase):
         self.assertTrue(auto_apply(SAFE.format(v="v9")))
         self.assertFalse(auto_apply(NEEDS_PERSON.format(v="v9")))
 
+    def test_v49_private_information_steps_match_the_template(self):
+        # The migration's paragraph is the template's, word for word, and its
+        # anchor and swapped sentence are what standing brains (v44) hold.
+        template = (FACTORY / "templates/brand-brain-CLAUDE-template.md").read_text(encoding="utf-8")
+        migration = (FACTORY / "migrations/v49.md").read_text(encoding="utf-8")
+        blocks = re.findall(r"^```\n(.*?)\n```$", migration, re.S | re.M)
+        rule = next(b for b in blocks if b.startswith("**Ask before you save private information.**"))
+        self.assertNotIn("\n", rule)
+        anchor = "If there's reason to think this folder is **not** syncing"
+        self.assertIn(rule + "\n\n" + anchor, template)
+        self.assertIn(f"starts `{anchor}`", migration)
+        old = 'Who sees a folder changes only in Parker Desktop ("Who can see this folder").'
+        new = 'Who sees a folder changes only in Parker Desktop ("Who has access").'
+        self.assertIn(old, blocks)
+        self.assertIn(new, blocks)
+        self.assertIn(new, template)
+        self.assertNotIn(old, template)
+        self.assertIn(old, (FACTORY / "migrations/v44.md").read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()
