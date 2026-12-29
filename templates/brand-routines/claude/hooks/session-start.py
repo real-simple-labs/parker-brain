@@ -217,12 +217,12 @@ ACCESS_RULE = (
 # brain's CLAUDE.md and AGENTS.md carry the full rule.
 PRIVATE_RULE = (
     " Before you save private information in this brain (someone's pay, "
-    "performance, hiring, firing or health; Social Security, ID, bank or card numbers; legal "
-    "matters; company plans that aren't public), ask the person: name the "
+    "performance, hiring, firing or health; Social Security, ID, bank or "
+    "card numbers; legal matters; company plans that aren't public), ask the person: name the "
     "folder, say who can see it, and offer a restricted folder, their own "
     "personal folder or not saving it. Save it only on a clear yes. With "
     "nobody there to ask, leave it out and say only that you did. Never save "
-    "a password, API key or access code. Normal brand work (ads, reviews, "
+    "a password, access code or secret key. Normal brand work (ads, reviews, "
     "creative, results, customers) needs no question."
 )
 

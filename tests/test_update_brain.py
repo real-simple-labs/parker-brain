@@ -323,15 +323,18 @@ class MigrationMarkers(unittest.TestCase):
         brand = "templates/brand-routines"
         hook = flat(f"{brand}/claude/hooks/session-start.py").replace('" "', "")
         for text in (flat("templates/brand-brain-CLAUDE-template.md"), flat(f"{brand}/AGENTS.md"), hook):
-            self.assertIn("Never save a password, API key or access code", text)
+            self.assertIn("Never save a password, access code or secret key", text)
             self.assertIn("Save it only on a clear yes", text)
             self.assertIn("Social Security, ID, bank or card numbers", text)
         # The dream run quotes people: each place that says so has the exception.
         dream = flat(f"{brand}/claude/skills/dream/SKILL.md")
-        self.assertIn("passwords, API keys and access codes", dream)
+        self.assertIn("passwords, access codes and secret keys", dream)
         self.assertIn("full verbatim moment that showed it, minus the private things above", dream)
         self.assertIn("capture verbatim, leave private things out", flat(f"{brand}/schedules/dream.md"))
-        self.assertIn("minus those private things", flat("self-improvement/dreaming-system.md"))
+        spec = flat("self-improvement/dreaming-system.md")
+        self.assertIn("minus those private things", spec)
+        self.assertIn("Social Security, ID, bank or card numbers", spec)
+        self.assertIn("passwords, access codes and secret keys", spec)
 
 
 if __name__ == "__main__":

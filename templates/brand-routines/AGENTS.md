@@ -63,15 +63,16 @@ file wins wherever this summary is thinner.
   the history. Before you save any of this, stop and ask the person: someone's
   pay, performance, hiring, firing or health, or a conflict between people;
   personal data (Social Security, ID, bank or card numbers, home addresses, a
-  customer's private details); legal matters; and company plans that aren't
-  public (a sale, funding, layoffs, an acquisition). Say what it is, which
-  folder it would go in and who can see that folder (`.parker/access.md`; with
-  no file, say you can't tell), and offer three choices: a folder only the
+  customer's email or other private details); legal matters; and company plans
+  that aren't public (a sale, funding, layoffs, an acquisition). Say what it is,
+  which folder it would go in and who can see that folder (`.parker/access.md`;
+  with no file, say you can't tell), and offer three choices: a folder only the
   right people can see, the person's own `personal/` folder in Parker Desktop,
   or not saving it. Save it only on a clear yes, where they said; one yes
   covers that one thing. When the person asked for it in a folder that is
-  already restricted, save it there without asking. Never save a password, API
-  key or access code: say it belongs in a password manager. With nobody there
+  already restricted, save it there without asking. Never save a password,
+  access code or secret key (API, SSH or any other): say it belongs in a
+  password manager. With nobody there
   to ask (a scheduled routine, a cloud run), leave it out, and say only that
   something private was left out and which source it came from, never what it
   said. If you find private information in a folder more people see, tell the
