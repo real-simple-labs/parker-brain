@@ -439,6 +439,13 @@ class RuntimeHooks(unittest.TestCase):
         missing = context()
         self.assertIn(rule, missing)
         self.assertIn("say you don't know", missing)
+        # v49: both also get the rule about private information.
+        for text in (cloud, missing):
+            self.assertIn("Before you save private information", text)
+            self.assertIn("With nobody there to ask, leave it out", text)
+        # The screen carries this name since Desktop 1.0.67.
+        self.assertIn('"Who has access"', missing)
+        self.assertNotIn("Who can see this folder", missing)
         # The file is quoted whole, as data.
         access = self.root / ".parker/access.md"
         access.parent.mkdir()
@@ -577,8 +584,27 @@ class RuntimeHooks(unittest.TestCase):
         worst = context(brain, b'{"source": "compact"}')
         self.assertIn("The conversation was just compacted", worst)
         self.assertIn("----- .parker/access.md -----", worst)
+        self.assertIn("Before you save private information", worst)
         self.assertIn("at most 4,000 characters", worst)
         self.assertLessEqual(printed[-1], 10000)
+        # Every line at once: the method folder is empty and build-data/ is
+        # old too. The memories give way, never the rules before them.
+        mount, spare = brain / "parker-system", brain / "parker-system-spare"
+        mount.rename(spare)
+        mount.mkdir()
+        data = brain / "build-data"
+        data.mkdir()
+        old = time.time() - 45 * 86400
+        os.utime(data, (old, old))
+        stacked = context(brain, b'{"source": "compact"}')
+        self.assertIn("EMPTY", stacked)
+        self.assertIn("----- .parker/access.md -----", stacked)
+        self.assertIn("Before you save private information", stacked)
+        self.assertIn("memories/", stacked)
+        self.assertLessEqual(printed[-1], 10000)
+        data.rmdir()
+        mount.rmdir()
+        spare.rename(mount)
         for i in range(40):
             (own / f"short-rule-{i:02d}.md").unlink()
         (brain / "BUILD-STATUS.md").unlink()
