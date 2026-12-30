@@ -58,7 +58,7 @@ Within each category are multiple specific formats (Format 1, Format 3, etc. in 
 ## What never to do
 
 - Pick a format whose bracketed fields the brand cannot fill with verified data. Picking a testimonial format and then inventing the testimonial defeats the entire process.
-- Use marketing voice in headlines or quotes. Customer language only.
+- Use marketing voice in headlines or quotes.
 - Fabricate press logos, stats, ratings, or member counts.
 - Generate a prompt that ignores the brand's actual visual identity. Reference images are not optional when they exist.
 - Use a forbidden term in any visible copy.

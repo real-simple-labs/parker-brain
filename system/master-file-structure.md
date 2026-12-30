@@ -83,6 +83,7 @@ parker/
 │       │   ├── refresh-schedule.md                 ← aggregated freshness view (see loading sequence above)
 │       │   ├── success-definition.md
 │       │   ├── brand-rules.md
+│       │   ├── weekly-report-setup.md          ← written by the weekly-creative-report skill on its first run
 │       │   └── recent-validations.md
 │       │
 │       ├── strategy/                               ← PHASE 2 — who to target + what to lead with, for approval
@@ -129,14 +130,17 @@ parker/
 │       │   ├── hooks/mount-guard.py                 ← Codex patch/direct-shell guard; native filesystem permissions provide the isolation layer
 │       │   ├── hooks/git-guard.py                   ← PreToolUse guard on Bash: on `parker-brain` org repos blocks the git commands that move history/network/working tree (push, pull, fetch, commit, rebase, merge, reset, restore, checkout, switch, clean, stash, set-url, submodule deinit, submodule update --remote, rm except --cached), clones and submodule adds of a managed parker-brain/ URL (the public factory still clones), and gh aimed at the brand repo — Parker Desktop owns the sync, per save-brain; mount ops and read-only git pass
 │       │   ├── README.md
-│       │   └── skills/{dream,self-improve,research-loops,update-brain,harvest-ideas,evaluate-ideas,refresh-context,save-brain,disconnect-factory,setup-routines,get-started}/SKILL.md  ← the routine bundle + the on-demand get-started walkthrough (self-contained at runtime, with one exception: update-brain runs the mount's scripts/sync-executable-layer.py on a pin bump to re-sync the copied executable layer deterministically)
+│       │   └── skills/{dream,self-improve,research-loops,update-brain,harvest-ideas,evaluate-ideas,refresh-context,save-brain,disconnect-factory,setup-routines,get-started}/SKILL.md  ← the routine bundle + the on-demand get-started walkthrough (self-contained at runtime, with one exception: update-brain runs the mount's scripts/update-brain.py to decide what installs on its own and to record each step, and scripts/sync-executable-layer.py on a pin bump to re-sync the copied executable layer deterministically)
 │       │
 │       ├── .codex/                                 ← The OpenAI Codex twin of .claude/'s guardrails; COPIED from templates/brand-routines/codex/ by the scaffold (system/codex-support.md is the contract)
 │       │   ├── config.toml                          ← wires shared root-resolving hooks + mount-guard, and the parker-brain filesystem profile
 │       │   └── README.md
 │       ├── .agents/skills                          ← symlink → .claude/skills — how Codex discovers the same skills (created by the scaffold; can't travel through the sync)
 │       ├── AGENTS.md                               ← Codex's entry point: routes to CLAUDE.md, carries the Parker voice (no output-style layer in Codex); synced from templates/brand-routines/AGENTS.md
-│       ├── .scaffolded                             ← Marker: set up, nothing built yet. Written by scripts/scaffold-brain.py; the pull-log hook deletes it when the build reports its first finished phase after Phase 0 (closeout, if still there); apps read its presence as "not built" (system/brain-scaffold.md)
+│       ├── .scaffolded                             ← Marker: set up, nothing built yet. Written by scripts/scaffold-brain.py; the pull-log hook deletes it when the build reports its first finished phase after Phase 0 (closeout, if still there); `init --undo-build` puts it back when the team cancels a build; apps read its presence as "not built" (system/brain-scaffold.md)
+│       ├── .gitignore                              ← Seeded by the scaffold (the brain's own file after that). Its parker-context/ line is left from v25; nothing uses that folder since v29. Since v46 it also ignores installed packages, build output and caches (node_modules/, source maps and the like)
+│       ├── build-data/                             ← Since v47: only during a build. The brand's data pulled once (the hook's `pulls/` and `pulls.md`, the build's `INDEX.md`, `web/`), kept out of the sync by its own `.gitignore` (`*`), and deleted at closeout
+│       ├── brand-context/                          ← Since v29: the brand context Parker's chat reads (brand-one-pager.md; brand-context.md until v31), the brand's own context docs (<doc name>.md, one per doc), and any other file Parker or the team puts there (its README.md, for example), which the brain treats as brand context too. A tracked folder; Parker syncs it both ways with its database (a cron commits Parker's changes, a push webhook brings edits back). Never counts toward a built brain. Not in the scaffold: Parker's first sync writes it
 │       │
 │       ├── personas/                               ← First-class, brand-id level
 │       │   ├── personas-profile.md                 ← MAIN — identity-first persona synthesis
@@ -347,6 +351,8 @@ parker/
 │   │   ├── scriptwriting/
 │   │   ├── hooks/
 │   │   ├── headlines/
+│   │   ├── recreate/
+│   │   ├── weekly-creative-report/             ← shareable weekly report: SKILL.md, render_report.py, report-schema.md, setup-template.md
 │   │   ├── brief/
 │   │   └── analyze-ads/
 │   ├── performance/
@@ -406,13 +412,15 @@ parker/
 ├── .codex/config.toml                            ← factory opt-in usage hooks; no brand workflow guards
 ├── .usage/                                       ← created only when enabled; committed exports and ignored .local checkpoints
 ├── scripts/usage-log.py                           ← shared metadata-only token collector and report CLI
+├── scripts/update-brain.py                        ← run by a brand brain's /update-brain through the mount: `plan` says which release the brain may install with nobody asked (every migration on the way a no-op or marked `**Auto-apply:** yes`), `record-migration` / `record-pin` keep the update ledger honest, `auto-update on|off` (v40)
 ├── scripts/scaffold-brain.py                      ← builds an empty brand brain with no AI: `init` in a brand folder, `manifest` for a release, `push` to test the backend path (system/brain-scaffold.md)
 ├── system/brain-scaffold.md                       ← what a new brain starts with (the bundle map + SEEDS), the .scaffolded marker, the release manifest, and the backend's three calls
-├── templates/brand-scaffold/                      ← brand-owned seed files the scaffold writes once: the brain's starter README.md and the six living-layer folder READMEs
+├── templates/brand-scaffold/                      ← brand-owned seed files the scaffold writes once: the brain's starter README.md, the six living-layer folder READMEs, and (since v32) a README for each folder the build and the team fill
 ├── system/usage-logging.md                        ← opt-in, cache accounting, build labels, and coverage contract
 ├── tests/                                         ← standard-library hook and release-sync regressions; optional installed-runtime probe
 ├── .github/workflows/runtime-checks.yml             ← runs the regression suite on Linux, macOS, and Windows
 ├── .github/workflows/release-scaffold.yml           ← on every published release, attaches brain-scaffold.json (the empty brain as GitHub tree entries) for Parker's backend
+├── .gitattributes                                  ← LF line endings on every checkout, Windows included (since v37); the scaffold, the bundle sync, and their tests compare bytes against git's LF copies
 ├── .agents/skills                                  ← symlink → .claude/skills, so OpenAI Codex discovers the factory's skills too (AGENTS.md carries the Codex entry; system/codex-support.md is the contract)
 ├── .claude/output-styles/                          ← The chat-voice layer (not an agent, not a skill)
 │   └── parker.md                                   ← Parker's voice as a Claude Code output style, injected into the system prompt itself (keep-coding-instructions: true keeps the engineering discipline). Hand-mirrored from prompts/_parker-voice-block.md — voice edits land in the block first. Ships to every brand brain via the scaffold (and the propagate script for legacy copy-based brains).
@@ -716,7 +724,7 @@ parker/
 
 ## What changed on 2026-09-25 — v23
 
-- A new brand brain starts as a scaffold built by `scripts/scaffold-brain.py`, with no AI: the bundle-map copies plus the brand-owned seeds (brand `CLAUDE.md` in its not-built-yet form, `README.md`, the living-layer folder READMEs from `templates/brand-scaffold/`, `brand-lens.md`, the running notes, `parker_config.json`), the `.agents/skills` symlink, and a `.scaffolded` marker that the `pull-log` hook deletes in code once the build reports its first finished phase after Phase 0 (closeout deletes it if it's still there). The runner's Phase 0 runs it instead of copying by hand; CI attaches the same scaffold to every release as `brain-scaffold.json` so Parker's backend can create a scaffolded repo with three write calls, plus preflight reads. Method files are never de-genericized any more (a changed copy stops updating). Contract: `system/brain-scaffold.md`. See `release-notes/2026-09-25-v23-brain-scaffold.md`.
+- A new brand brain starts as a scaffold built by `scripts/scaffold-brain.py`, with no AI: the bundle-map copies plus the brand-owned seeds (brand `CLAUDE.md` in its not-built-yet form, `README.md`, the living-layer folder READMEs from `templates/brand-scaffold/`, the `.gitignore` for `parker-context/` and, since v46, installed packages and build output, `brand-lens.md`, the running notes, `parker_config.json`), the `.agents/skills` symlink, and a `.scaffolded` marker that the `pull-log` hook deletes in code once the build reports its first finished phase after Phase 0 (closeout deletes it if it's still there). The runner's Phase 0 runs it instead of copying by hand; CI attaches the same scaffold to every release as `brain-scaffold.json` so Parker's backend can create a scaffolded repo with three write calls, plus preflight reads. Method files are never de-genericized any more (a changed copy stops updating). Contract: `system/brain-scaffold.md`. See `release-notes/2026-09-25-v23-brain-scaffold.md`.
 
 ## What changed on 2026-09-15 — v21
 

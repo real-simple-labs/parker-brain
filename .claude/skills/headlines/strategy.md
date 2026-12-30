@@ -6,6 +6,7 @@ This document picks which headline structure to write for a given brand and requ
 
 - **The running headline corpus.** This loads first, before anything else. Pull the ad_title, headline, and text_hook fields from the account's top spenders and top performers. What already wins here is the baseline. The strongest headline you can write is usually an adaptation of a structure this account has already proven, not a new structure. Run `build-headline-baseline.md` to group the corpus into families and read performance against it.
 - **The rival headlines captured in the vault.** The claim a competitor cannot make is an angle. A competitor's own framing is something to counter with a spec they lack.
+- **What competitors, inspo brands and affinity brands are running now.** Their headlines on their top ads by impressions and their longest running ones. Affinity brands are the ones this customer also buys from. A structure that works for one of them is worth adapting.
 - Brand profile and ICP.
 - Voice of customer — exact phrases from reviews, comments, Reddit, TikTok, forums.
 - Brand voice rules — what tone is on-brand, what is off-brand, what compliance rails apply.
@@ -99,7 +100,7 @@ Apply these rules in order.
 3. **Filter by sophistication if problem/solution.** High-sophistication audiences need different patterns than low.
 4. **Check current emotional depth.** If the existing headline is at Level 1, push to Level 2 or 3.
 5. **Check the customer language available.** If no verified customer quotes support a testimonial-style structure, drop that pattern.
-6. **Pick 2-5 structurally different headlines.** Never recommend 5 versions of the same structure. The point of multiple recommendations is testing different approaches.
+6. **Pick structurally different headlines.** Never recommend several versions of the same structure. The point of multiple recommendations is testing different approaches.
 7. **At least one structure should be different from what the brand is currently running.** If iterating on an existing headline.
 
 ## The quality checklist
@@ -110,7 +111,7 @@ Every headline must pass these before output.
 - Does it carry an AI-tell — colon-summary cadence, "Discover/Unlock/Elevate" opener, invented triad, or a hedge phrase the brand never uses?
 - Is it immediately clear what the product is or what problem it solves?
 - Does it have a specific ICP and a specific emotion?
-- Is it under 10 words?
+- Is it as short as it can be?
 - Does it use customer language, not marketing voice?
 - Does it use a clear identifiable structural pattern?
 - Is the structure different from the current ad's structure (if iterating)?
@@ -133,7 +134,7 @@ If any fails, rewrite or drop.
 - Testimonial-trap phrasing ("Best ever," "So good," "Worth it").
 - Generic headlines that could apply to any brand.
 - Fabricated stats or claims.
-- Headlines over 10 words.
+- Headlines longer than they need to be.
 
 ## Reasoning log
 

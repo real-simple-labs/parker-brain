@@ -4,12 +4,16 @@
 Three commands:
 
   init      Run inside a brand folder whose parker-system/ mount is attached.
-            Writes every scaffold file that is missing and never overwrites one.
+            Writes every scaffold file that is missing and never overwrites one
+            (an existing parker_config.json and .gitignore only gain what they lack).
               python3 parker-system/scripts/scaffold-brain.py init \\
                   --brand-name "Acme" --brand-id 123
             With --restore-copies it instead puts back the pinned release's
             version of every method copy that is missing or was edited, on any
             brain, and touches nothing else (the build verification's repair).
+            With --undo-build it takes a brain whose build was stopped back to the
+            scaffolded state: it removes BUILD-STATUS.md, prompts-run-log/ and the
+            run_id, then puts back the marker and every scaffold file that is missing.
 
   manifest  Run in a factory checkout. Writes the scaffold for one release as
             GitHub tree entries (brain-scaffold.json), so a backend can create a
@@ -44,6 +48,7 @@ import os
 from pathlib import Path
 import re
 import runpy
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -60,13 +65,27 @@ SKILLS_LINK_TARGET = "../.claude/skills"
 MANIFEST_FORMAT = 1
 
 # The only placeholders a scaffold carries. The backend substitutes them in every
-# file of the manifest; bundle files are checked to contain none of them.
+# file of the manifest; bundle files are checked to contain none of them, except
+# the verbatim-placeholder bundles below.
 TOKENS = {
     "{{BRAND_NAME}}": "the brand's display name",
     "{{BRAND_ID}}": "the Parker brand id",
     "{{GITHUB_REPO_URL}}": "the brand repo's URL, e.g. https://github.com/parker-brain/acme",
     "{{CREATED_AT}}": "the scaffold date, YYYY-MM-DD",
 }
+# A few bundle files use a `{{...}}` of their own — a slot the skill fills when it
+# runs, not a scaffold token. Those ship byte-for-byte verbatim: the scaffold neither
+# rejects the placeholder (plan's guard) nor substitutes it (render), so the literal
+# token survives into the brain for the skill to fill at runtime. Keyed by path prefix.
+VERBATIM_PLACEHOLDER_BUNDLES = (
+    ".claude/skills/collaborative-brief-artifact/",
+)
+
+
+def ships_placeholder_verbatim(path: str) -> bool:
+    return path.startswith(VERBATIM_PLACEHOLDER_BUNDLES)
+
+
 # Files whose placeholder values must be JSON-string-escaped before substitution.
 JSON_PATHS = ("parker_config.json",)
 
@@ -143,12 +162,23 @@ SEEDS = (
         (r"\{\{BUILD_STATUS\b[^{}]*\}\}", CLAUDE_BUILD_STATUS),
     )),
     Seed("README.md", "templates/brand-scaffold/README.md"),
+    Seed(".gitignore", "templates/brand-scaffold/gitignore"),
     Seed("open-loops/README.md", "templates/brand-scaffold/open-loops/README.md"),
     Seed("hypotheses/README.md", "templates/brand-scaffold/hypotheses/README.md"),
     Seed("validations/README.md", "templates/brand-scaffold/validations/README.md"),
     Seed("re-validations/README.md", "templates/brand-scaffold/re-validations/README.md"),
     Seed("dreaming/README.md", "templates/brand-scaffold/dreaming/README.md"),
     Seed("workflows/README.md", "templates/brand-scaffold/workflows/README.md"),
+    Seed("sub-context-docs/README.md", "templates/brand-scaffold/sub-context-docs/README.md"),
+    Seed("personas/README.md", "templates/brand-scaffold/personas/README.md"),
+    Seed("source-pulls/README.md", "templates/brand-scaffold/source-pulls/README.md"),
+    Seed("competitors/README.md", "templates/brand-scaffold/competitors/README.md"),
+    Seed("audits/README.md", "templates/brand-scaffold/audits/README.md"),
+    Seed("strategy/README.md", "templates/brand-scaffold/strategy/README.md"),
+    Seed("idea-bank/README.md", "templates/brand-scaffold/idea-bank/README.md"),
+    Seed("sprints/README.md", "templates/brand-scaffold/sprints/README.md"),
+    Seed("briefs/README.md", "templates/brand-scaffold/briefs/README.md"),
+    Seed("expert-insights/README.md", "templates/brand-scaffold/expert-insights/README.md"),
     Seed("brand-lens.md", "templates/brand-lens-template.md", "rule", blank_slots=True),
     Seed("running-notes/standard-sync.md", "templates/standard-sync-template.md", "blockquote", (
         (r"\{\{FACTORY_REMOTE\b[^{}]*\}\}", FACTORY_REMOTE),
@@ -313,7 +343,7 @@ def plan(factory: Factory, tag: str) -> list[Entry]:
             raise ScaffoldError(f"{src} has git mode {mode}; the bundle only carries regular files")
         text = factory.text(src)
         found = [token for token in TOKENS if token in text]
-        if found:
+        if found and not ships_placeholder_verbatim(dest):
             raise ScaffoldError(f"{src} contains {found[0]}; bundle files are copied verbatim and "
                                 "must not carry scaffold placeholders")
         add(Entry(dest, "file", text, executable=wants_exec(dest), origin="bundle"))
@@ -342,6 +372,8 @@ TOKEN_PATTERN = re.compile(r"\{\{(?:BRAND_NAME|BRAND_ID|GITHUB_REPO_URL|CREATED_
 
 def render(text: str, values: dict[str, str], path: str) -> str:
     """One pass over the text, so a value can never smuggle in another placeholder."""
+    if ships_placeholder_verbatim(path):
+        return text  # the skill owns its {{...}} slot; ship it verbatim
     if path in JSON_PATHS:
         values = {token: json.dumps(value, ensure_ascii=False)[1:-1] for token, value in values.items()}
     return TOKEN_PATTERN.sub(lambda match: values[match.group(0)], text)
@@ -437,6 +469,48 @@ def replace_atomically(path: Path, data: bytes, executable: bool = False, sync_d
         raise
 
 
+def merge_gitignore(path: Path, rendered: str, dry_run: bool) -> tuple[str, bool]:
+    """Add the seed's ignore rules an existing .gitignore lacks, each group under
+    its own comment from the seed; keep every line it has. A folder the brain
+    already had keeps its .gitignore, but it still needs the seed's rules: this
+    run stamps the ledger through the mount's release, so the migrations that
+    add them (v25, v46) never run there. Returns (what happened, whether it
+    needs attention)."""
+    try:
+        current = path.read_text(encoding="utf-8")
+    except (OSError, ValueError) as error:
+        return (f"isn't readable ({error}); add the lines of "
+                "parker-system/templates/brand-scaffold/gitignore to it by hand"), True
+    # git drops trailing spaces but keeps leading ones: " node_modules/" is another name
+    have = {line.rstrip() for line in current.splitlines()}
+
+    def covered(rule: str) -> bool:
+        # The same line, or a folder rule without its "/" (`node_modules` covers
+        # `node_modules/`). Not a leading "/": `/node_modules` covers only the
+        # top folder, and a nested project's packages would still be saved.
+        return rule in have or (rule.endswith("/") and rule[:-1] in have)
+
+    groups, missing = [], []
+    for group in re.split(r"\n\s*\n", rendered.strip()):
+        lines = group.splitlines()
+        lacks = [line for line in lines
+                 if line.strip() and not line.startswith("#") and not covered(line.strip())]
+        if lacks:
+            groups.append("\n".join([line for line in lines if line.startswith("#")] + lacks))
+            missing += lacks
+    if not missing:
+        return "kept", False
+    if dry_run:
+        return "would add " + ", ".join(missing), False
+    head = current if not current or current.endswith("\n") else current + "\n"
+    block = "\n\n".join(groups) + "\n"
+    try:
+        replace_atomically(path, (head + ("\n" if head else "") + block).encode("utf-8"))
+    except OSError as error:
+        raise ScaffoldError(f"couldn't update .gitignore: {error}")
+    return "added " + ", ".join(missing), False
+
+
 def merge_config(path: Path, rendered: str) -> tuple[str, bool]:
     """Add the scaffold's keys an existing parker_config.json lacks; change nothing else.
     Returns (what happened, whether it needs attention)."""
@@ -514,6 +588,8 @@ def write_file(entry: Entry, data: bytes):
 def cmd_init(args) -> int:
     if args.only and not args.restore_copies:
         raise ScaffoldError("--only works with --restore-copies")
+    if args.undo_build and args.restore_copies:
+        raise ScaffoldError("--undo-build and --restore-copies are two different jobs; run one")
     target = Path(args.target).resolve()
     os.chdir(target)
     mount = Path(MOUNT)
@@ -524,7 +600,12 @@ def cmd_init(args) -> int:
         return restore_copies(factory, tag, args)
 
     scaffolded = Path(MARKER).exists()
-    if not scaffolded:
+    if args.undo_build:
+        if Path("prompts-run-log/BUILD-STATUS.md").exists():
+            raise ScaffoldError(
+                "there is no stopped build here to undo: prompts-run-log/BUILD-STATUS.md is "
+                "the record of a finished build, archived at its closeout.")
+    elif not scaffolded:
         started = [p for p in ("CLAUDE.md", "BUILD-STATUS.md", "prompts-run-log") if Path(p).exists()]
         if started:
             raise ScaffoldError(
@@ -542,6 +623,8 @@ def cmd_init(args) -> int:
                           args.created_at or date.today().isoformat())
 
     written, kept, notes, problems = [], [], [], []
+    if args.undo_build:
+        notes.extend(undo_build(args.dry_run))
     recorded = recorded_release()
     if recorded and recorded != tag:
         problems.append(
@@ -565,6 +648,9 @@ def cmd_init(args) -> int:
             if entry.path == "parker_config.json" and not args.dry_run:
                 outcome, broken = merge_config(path, text)
                 (problems if broken else notes).append(f"parker_config.json: {outcome}")
+            elif entry.path == ".gitignore" and path.is_file() and not path.is_symlink():
+                outcome, broken = merge_gitignore(path, text, args.dry_run)
+                (problems if broken else notes).append(f".gitignore: {outcome}")
             else:
                 kept.append(entry.path)
             continue
@@ -589,6 +675,34 @@ def cmd_init(args) -> int:
     for problem in problems:
         print(f"  needs attention: {problem}")
     return 1 if problems else 0
+
+
+def undo_build(dry_run: bool) -> list[str]:
+    """Take away what says a build ran here: the status file, the build log, and the
+    run_id that would make the next build resume this run. The build's docs are the
+    caller's to remove first; init then puts the marker and the scaffold back."""
+    removed = []
+    for name in ("BUILD-STATUS.md", "prompts-run-log"):
+        path = Path(name)
+        if path.is_dir() and not path.is_symlink():
+            removed.append(name + "/")
+            if not dry_run:
+                shutil.rmtree(path)
+        elif path.exists() or path.is_symlink():
+            removed.append(name)
+            if not dry_run:
+                path.unlink()
+    config = Path("parker_config.json")
+    try:
+        current = json.loads(config.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        current = None
+    if isinstance(current, dict) and "run_id" in current:
+        removed.append("the run_id in parker_config.json")
+        if not dry_run:
+            del current["run_id"]
+            replace_atomically(config, (json.dumps(current, indent=2) + "\n").encode("utf-8"))
+    return [f"{'would remove' if dry_run else 'removed'} {', '.join(removed)}"] if removed else []
 
 
 def restore_copies(factory: Factory, tag: str, args) -> int:
@@ -732,8 +846,8 @@ def apply_manifest(manifest: dict, repo: str, values: dict[str, str], api) -> st
         if "content" in item:
             item["content"] = render(item["content"], values, item["path"])
         entries.append(item)
-    # base_tree keeps a LICENSE or .gitignore the repo was created with; the
-    # manifest's README.md replaces GitHub's starter one.
+    # base_tree keeps a LICENSE the repo was created with; the manifest's own
+    # README.md and .gitignore replace GitHub's starter ones.
     status, new_tree = api("POST", f"/repos/{repo}/git/trees",
                            {"base_tree": commit["tree"]["sha"], "tree": entries})
     if status != 201:
@@ -790,6 +904,9 @@ def main(argv=None) -> int:
     init.add_argument("--only", action="append", metavar="PATH",
                       help="with --restore-copies: restore just this copy (repeatable), so a "
                            "copy the team edited on purpose stays as it is")
+    init.add_argument("--undo-build", action="store_true",
+                      help="take a brain whose build was stopped back to the scaffolded state: "
+                           "remove BUILD-STATUS.md, prompts-run-log/ and the run_id, then scaffold")
     init.set_defaults(run=cmd_init)
 
     manifest = sub.add_parser("manifest", help="write the scaffold as GitHub tree entries")

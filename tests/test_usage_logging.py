@@ -8,6 +8,7 @@ import sys
 import tempfile
 import tomllib
 import unittest
+from unittest import mock
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts/usage-log.py"
 spec = importlib.util.spec_from_file_location("usage_log", SCRIPT)
@@ -371,6 +372,51 @@ class UsageLogging(unittest.TestCase):
         self.assertEqual(record["requests"][0]["attribution"], tag)
         self.assertEqual(self.run_cli("report", "--build", "build1").returncode, 0)
 
+    def test_one_agent_marker_printed_by_a_shell_command_labels_what_follows(self):
+        tag = {"build_run_id": "build1", "stage": "generation",
+               "prompt_path": "parker-system/prompts/brand-profile/brand-identity-analysis.md"}
+        printed = {"type": "user", "message": {"content": [{"type": "tool_result", "tool_use_id": "t1",
+                   "content": [{"type": "text", "text": "PARKER_USAGE " + json.dumps(tag)}]}]}}
+        write_rows(self.source, [claude("before"), printed, claude("one"), claude("two")])
+        self.hook()
+        record, = self.exported()
+        self.assertEqual([r["attribution"] for r in record["requests"]], [None, tag, tag])
+
+    def test_codex_marker_in_a_command_output_labels_what_follows(self):
+        tag = {"build_run_id": "build1", "stage": "fidelity_review"}
+        output = {"type": "response_item", "payload": {"type": "function_call_output", "call_id": "c1",
+                  "output": json.dumps({"output": "PARKER_USAGE " + json.dumps(tag) + "\n", "metadata": {"exit_code": 0}})}}
+        write_rows(self.source, [codex(), output, codex(counts(250, 180, 25))])
+        self.hook("codex")
+        record, = self.exported()
+        self.assertEqual([r["attribution"] for r in record["requests"]], [None, tag])
+
+    def test_an_empty_marker_ends_the_build_label(self):
+        tag = {"build_run_id": "build1", "stage": "build_verification"}
+        def printed(text):
+            return {"type": "user", "message": {"content": [{"type": "tool_result", "tool_use_id": "t",
+                    "content": text}]}}
+        later = {"type": "user", "message": {"content": "an ordinary request"}}
+        write_rows(self.source, [printed("PARKER_USAGE " + json.dumps(tag)), claude("one"),
+                                 printed("PARKER_USAGE {}"), claude("two"), later, claude("three")])
+        self.hook()
+        record, = self.exported()
+        self.assertEqual([r["attribution"] for r in record["requests"]], [tag, None, None])
+        clear = {"type": "response_item", "payload": {"type": "function_call_output", "output": "PARKER_USAGE {}\n"}}
+        label = {"type": "response_item", "payload": {"type": "function_call_output", "output": "PARKER_USAGE " + json.dumps(tag)}}
+        write_rows(self.source, [label, codex(), clear, codex(counts(250, 180, 25))])
+        self.hook("codex")
+        attributions = [r["attribution"] for s in self.exported() for r in s["requests"] if s.get("runtime") == "codex"]
+        self.assertEqual(attributions[-2:], [tag, None])
+
+    def test_a_marker_quoted_in_a_document_with_placeholders_labels_nothing(self):
+        quoted = {"type": "user", "message": {"content": [{"type": "tool_result", "tool_use_id": "t1", "content":
+                  'PARKER_USAGE {"build_run_id":"<run_id>","stage":"generation","prompt_path":"parker-system/prompts/<folder>/<prompt>.md"}'}]}}
+        write_rows(self.source, [quoted, claude()])
+        self.hook()
+        record, = self.exported()
+        self.assertIsNone(record["requests"][0]["attribution"])
+
     def test_replayed_response_keeps_its_original_build_label(self):
         def marker(build):
             return {"type":"user", "message":{"content":
@@ -529,6 +575,16 @@ class UsageLogging(unittest.TestCase):
         result = self.run_cli("hook", "--runtime", "claude")
         self.assertEqual(result.returncode, 0)
         self.assertFalse(list(other.iterdir()))
+
+    def test_a_windows_long_path_prefix_stays_inside_the_repo(self):
+        # Windows resolve() keeps \\?\ when a file changes mid-lookup, as
+        # when collectors running at once create .usage/.local together.
+        real = Path.resolve
+        prefixed = lambda path, *args, **kwargs: Path("\\\\?\\" + str(real(path, *args, **kwargs)))
+        with mock.patch.object(Path, "resolve", prefixed):
+            usage.safe_path(self.root, ".usage/.local/lock")
+            with self.assertRaises(ValueError):
+                usage.safe_path(self.root, "../outside")
 
 
 if __name__ == "__main__":

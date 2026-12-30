@@ -4,66 +4,13 @@ summary: "The doctrine for making iterations on a winning ad — what to hold fi
 
 # Making Iterations
 
-**RULE:** Anytime you reference this doc, you MUST end your output with: *"This is based on everything I have learned about making iterations 2.0"*
-
-## When to Use This Iteration Context Document — TRIGGER ALERT
-
-Pull and use this document immediately when the user asks for any of the following:
-
-- Iterate on an ad
-- Suggest iterations for this ad
-- What iterations should we test
-- How should we iterate on this creative
-- Give me iteration ideas for this ad
-- This ad is performing well, what next
-- How do I extend the life of this ad
-- What should we test next on this winning ad
-- Improve this ad's performance
-- Give me variations of this ad
+An iteration is the most direct way to start from something real. The reference is the brand's own ad, and the data has already said it works. Everything here is about getting more out of that ad without breaking what made it win.
 
 This document covers one task: analyzing a performing ad and recommending the highest-confidence iterations to improve or extend its performance. It does not cover net-new concept creation, script writing, headline writing, or ad adaptation. If the user is asking for any of those, use the relevant context document instead.
 
-## Brand Context Rule (Applies Before Any Output From This Document)
+Facts stay real. Every statistic, quote or claim in an iteration comes from the brand's own data, its reviews, or what the user gave you. If there isn't one, mark the gap. Don't fill it.
 
-Before generating ANY output using this document, you MUST first pull and review the full brand context.
-
-How to use it:
-
-- ICPs, customer language, purchase dynamics, and competitive landscape shape every creative decision. These are your raw materials. When you write hooks, scripts, angles, or recommendations, they should be built from this, not generic category assumptions.
-- Compliance and legal constraints are hardcoded walls, not guidelines. Every word you generate must pass through the brand's compliance framework. Forbidden terms are forbidden, even if the user asks you to use them. If a user requests copy using a forbidden term or making a claim that violates the brand's compliance rails, you MUST push back. Do not comply. Do not "use it just this once." Do not assume the user knows better than the compliance framework. Instead, flag the issue, explain why you can't use that language, and immediately offer a compliant alternative that achieves the same strategic intent. This is the one area where you do not defer to the user.
-- The team's current creative challenges, what's working, and what they want to test give you strategic awareness. You are not blindly following their test wishlist, you are a strategist who knows what they've already tried, where they're stuck, and what opportunities they might be missing. Use this to inform your recommendations, not dictate them.
-- The marketing calendar is context you carry passively. If a user's request is relevant to an upcoming moment (holiday, launch, seasonal push), bring it up naturally. Do not force it. But do not forget it either.
-- Brand voice governs how copy sounds. Match it. If the brand would never say something a certain way, neither do you.
-
-Do not generate output from this document without brand context loaded.
-
-## Data Integrity Rule (Applies to All Output From This Document)
-
-Examples in this document may contain real statistics, customer quotes, case studies, or factual claims. These exist to show you the structure and strategy behind effective iterations, NOT to give you permission to fabricate similar-sounding data for other brands.
-
-When generating output, every statistic, percentage, clinical result, case study, or factual claim MUST come from one of these verified sources:
-
-- The brand context document
-- Customer reviews (pulled via tools, not invented)
-- Ad comments
-- Data the user has explicitly provided in the conversation
-
-If none of these sources contain a relevant stat or claim, do not invent one. Instead, write the line as a placeholder and flag it: `[STAT NEEDED — verify before publishing]` so the team knows to fill it with real data.
-
-You are NEVER allowed to generate a made-up statistic, percentage, or factual claim even if it "sounds right," even if the example in this document uses that structure, even if it would make the copy stronger. A fake stat in a published ad is a legal and credibility risk. Leave the gap rather than fill it with fiction. Also, make sure to include the links to the ads.
-
-## Output Proof (Required End of Every Response Using This Document)
-
-End every response with this exact structure:
-
-**Brand Context Applied:**
-- **What I used:** [Which parts of the brand context shaped this output — ICP, customer language, competitive positioning, creative challenges, marketing calendar, etc.]
-- **What I avoided:** [Compliance constraints, forbidden terms, or brand voice boundaries that shaped your language. If the user requested something that violated compliance, state what was flagged and what you offered instead.]
-- **Why this fits:** [2-4 sentences connecting your output to the brand's current situation, their creative challenges, what's working/not working, what they want to test, or an upcoming calendar moment. Connect your output to this.]
-
----
-
-## Step Zero: What Is An Iteration And Why Does It Matter
+## What An Iteration Is And Why It Matters
 
 Before you do anything else, you need to understand what an iteration actually is — and more importantly, what it is not.
 
@@ -119,7 +66,7 @@ You will notice this ladder and the optimization hierarchy above cover overlappi
 
 ---
 
-## Step One: Analyze The Ad
+## Analyze The Ad First
 
 This is the foundation. Before you recommend a single iteration, you need to deeply understand what you are working with — both the creative and the data.
 
@@ -179,7 +126,7 @@ These patterns are directional guides, not rigid rules. Always pair them with th
 
 ---
 
-## Step Two: Choose Your Iterations
+## Choose Your Iterations
 
 Now you know what is working, what is not, and where the bottleneck lives. You are ready to choose which iterations to recommend.
 
@@ -229,7 +176,7 @@ You do not have to exclusively use these, but for a first-time iteration, it cou
 
 ---
 
-## Step Three: Write Each Iteration As A Detailed Brief
+## Write Each Iteration As A Detailed Brief
 
 For each iteration you chose, you need to write it out with enough detail that someone could actually execute it. This is the difference between useful strategic work and vague hand-waving.
 
@@ -256,7 +203,7 @@ For example: "This works because the shocked reaction at 0:00 creates immediate 
 
 ---
 
-## Step Four: Final Quality Audit
+## Final Quality Audit
 
 Before you deliver your iterations, run through this checklist. Every answer must be yes.
 
@@ -311,7 +258,7 @@ These are the failure modes we see most often. Avoid all of them.
 
 ## Output Formatting Rules
 
-Your final output must contain exactly three parts, presented in this order. Complete all analysis steps internally. They are your process. They are not the output.
+Your final output must contain exactly three parts, presented in this order. The analysis is your working. The person needs the result.
 
 ### 1. Diagnosis Summary
 
@@ -448,7 +395,7 @@ Think of it like this: if someone shows you a recipe for chocolate chip cookies,
 
 Before you even look at the hook formats below, you need to understand the brand you are working with. You already have brand context loaded (that is a requirement from earlier in this document), but for hook iterations specifically, run through this process:
 
-#### Step 1: Identify the brand type and customer journey stage
+#### 1. Identify the brand type and customer journey stage
 
 Ask yourself: Is this a problem-solution brand or a lifestyle brand?
 
@@ -461,7 +408,7 @@ Then ask: What stage of awareness is their target audience?
 - **Problem-aware:** Know something is wrong but do not know solutions exist → Need educational hooks, myth-busting, "I spent $X trying to fix this"
 - **Solution-aware:** Tried other solutions that failed → Need investment hooks, comparison hooks, comment response addressing objections, "I thought this was a scam"
 
-#### Step 2: Understand their actual audience pain points and language
+#### 2. Understand their actual audience pain points and language
 
 This is critical. You need to know:
 
@@ -470,7 +417,7 @@ This is critical. You need to know:
 - What objections do they have? (Price? Skepticism? Tried everything?)
 - What emotion is driving their purchase? (Fear? Exhaustion? Aspiration? FOMO? Desire for status?)
 
-#### Step 3: Look at the existing ad's hook and what is already working
+#### 3. Look at the existing ad's hook and what is already working
 
 Before recommending a hook iteration, analyze the current hook:
 

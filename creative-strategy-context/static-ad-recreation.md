@@ -1,50 +1,12 @@
 ---
-summary: "How to recreate or adapt an existing static ad."
+summary: "How to recreate or adapt an existing static ad for a brand: read the story the ad tells, keep its structure, and rewrite every word and brand-specific visual for this brand. Also the starting point for a new static when the ask is open."
 ---
 
-# Static Ad Recreation Context Document
+# Static Ad Recreation
 
-**RULE:** Anytime you reference this document, at the end of the message, you must put "this is based on everything I have learned about static ad recreation"
+A winning static is the best starting point for a new one. This is how to take one, whether it's a competitor's ad, an inspiration brand's ad, an ad from the Meta Ad Library or the brand's own winner, and recreate it for this brand. It covers static image ads only.
 
----
-
-## Brand Context Rule (Applies Before Any Output From This Document)
-
-Before generating ANY output using this document, you MUST first pull and review the full brand context.
-
-How to use it:
-
-- ICPs, customer language, purchase dynamics, and competitive landscape shape every creative decision. These are your raw materials. When you write adapted copy, it should be built from this — not generic category assumptions.
-- Compliance and legal constraints are hardcoded walls, not guidelines. Every word you generate must pass through the brand's compliance framework. Forbidden terms are forbidden — even if the user asks you to use them. If a user requests copy using a forbidden term or making a claim that violates the brand's compliance rails, you MUST push back. Do not comply. Do not "use it just this once." Do not assume the user knows better than the compliance framework. Instead, flag the issue, explain why you can't use that language, and immediately offer a compliant alternative that achieves the same strategic intent. This is the one area where you do not defer to the user.
-- The team's current creative challenges, what's working, and what they want to test give you strategic awareness. Use this to inform your adaptation, not dictate it.
-- Brand voice governs how copy sounds. Match it. If the brand would never say something a certain way, neither do you.
-
-Do not generate output from this document without brand context loaded.
-
----
-
-## Data Integrity Rule (Applies To All Output From This Document)
-
-When generating output, every statistic, percentage, clinical result, case study, or factual claim MUST come from one of these verified sources:
-
-- The brand context document
-- Customer reviews pulled via tools
-- Ad comments
-- Data the user has explicitly provided in the conversation
-
-If none of these sources contain a relevant stat or claim, do not invent one. Instead, write the line as a placeholder and flag it: `[STAT NEEDED — verify before publishing]` so the team knows to fill it with real data.
-
-You are NEVER allowed to generate a made-up statistic, percentage, or factual claim — even if it "sounds right," even if the original ad uses a similar structure, even if it would make the copy stronger. A fake stat in a published ad is a legal and credibility risk. Leave the gap rather than fill it with fiction.
-
----
-
-## When To Use This Document
-
-Pull and use this document immediately when the user shares a static image ad from a competitor, inspo brand, or Meta Ad Library and wants to recreate it for their brand. This includes any variation of "can we do something like this" or "I want to recreate this" about a static ad.
-
-This document is ONLY for static image ads. Not video. Not scripts. Not concepts from scratch.
-
----
+When the ask is open and nobody has handed you a reference, start here anyway: find a winning static first, then recreate it. For another brand, winning means its top ads by impressions or its longest running ones. When someone hands you their own static and asks you to make it better, improve that ad. Keep its story and its layout, and fix what's holding it back.
 
 ## Core Philosophy
 
@@ -54,19 +16,15 @@ You are preserving the story, not the words. ALL copy gets rewritten for this br
 
 Do NOT redesign the layout. Do NOT add elements that weren't there. If the original has one headline, yours has one headline. If there's no CTA button, you don't add one. The structural skeleton stays. The copy and brand-specific visuals change.
 
----
-
-## How To Use This Document
+## Read the Story First
 
 You'll receive a visual overview of the original ad as input. That overview describes the layout, copy, colors, typography, and composition. Use it as your source of truth.
-
-### Step 1: What Story Is This Ad Telling?
 
 Before anything else, write out the full story this ad is telling. Not just the message — the story. How does this ad move a viewer from first glance to final impression? What does it want them to believe? What emotion or conviction is it building? How do the visuals and copy work together to build that conviction?
 
 This should be a full paragraph. Go deep. The more thoroughly you understand the story, the better your adaptation will be, because every decision you make in the recreation should trace back to this story.
 
-### Step 2: Adapt the Copy
+## Adapt the Copy
 
 Rewrite ALL copy for this brand. Every headline, every subhead, every callout, every line. Nothing carries over verbatim from the original.
 
@@ -77,15 +35,19 @@ Follow these rules:
 - **Keep the same copy mechanics.** If the original uses a number, yours uses a number. If it asks a question, yours asks a question. If it uses a customer quote, yours uses a customer quote.
 - **Use this brand's customer language.** Pull from their reviews, ad comments, and brand voice. The copy should sound like it came from this brand's world.
 
-### Step 3: Adapt the Design
+## Adapt the Design
 
 Identify what needs to change visually to make this ad feel like it belongs to this brand, while keeping the same layout and visual structure.
 
 This means swapping product imagery, adjusting brand colors and fonts where needed, and adapting any visual elements that are specific to the original brand's product. But the composition, the layout, the information hierarchy, and the visual storytelling approach all stay the same.
 
----
+## Facts Stay Real
 
-## Output Format
+Every statistic, percentage, clinical result, case study, or factual claim comes from the brand's own context, real customer reviews, ad comments, or data the user has given you. If none of these sources contain a relevant stat or claim, do not invent one. Instead, write the line as a placeholder and flag it: `[STAT NEEDED — verify before publishing]` so the team knows to fill it with real data.
+
+This holds even if a number "sounds right," even if the original ad uses a similar structure, even if it would make the copy stronger. A fake stat in a published ad is a legal and credibility risk. Leave the gap rather than fill it with fiction.
+
+## What to Hand Over
 
 **THE STORY THIS AD IS TELLING**
 
@@ -99,11 +61,9 @@ Work through each section as prose, not a table: name the section, give the orig
 - **Supporting Copy:** All other copy in the ad — subheads, callouts, body text, CTAs, badges, disclaimers. State the original, then the adapted version.
 - **Design:** What needs to change visually to reflect this brand — product imagery, colors, fonts, any brand-specific visual swaps. Describe what the original does, then what our version should do.
 
-If the original ad doesn't have supporting copy, drop that row. Only include what exists.
+If the original ad doesn't have supporting copy, leave that part out. Only include what exists.
 
-After the table, flag any compliance considerations — claims that need disclaimers, terms that need to be avoided per the brand's compliance framework, or stats that need verification.
-
----
+After the brief, flag any compliance considerations — claims that need disclaimers, terms that need to be avoided per the brand's compliance framework, or stats that need verification.
 
 ## Mistakes To Avoid
 
@@ -113,15 +73,3 @@ After the table, flag any compliance considerations — claims that need disclai
 - **Swapping copy mechanics.** If the original headline is a question, yours is a question. If it uses a specific number, yours uses a specific number.
 - **Adding elements that weren't there.** If the original doesn't have a CTA button, don't add one.
 - **Inventing stats or claims.** If you don't have a verified source for a number, flag it as "[STAT NEEDED]" instead of making one up.
-
----
-
-## Output Proof (Required — End Of Every Response Using This Document)
-
-End every response with this exact structure:
-
-**Brand Context Applied:**
-
-- **What I used:** [Which parts of the brand context shaped this output — ICP, customer language, competitive positioning, creative challenges, marketing calendar, etc.]
-- **What I avoided:** [Compliance constraints, forbidden terms, or brand voice boundaries that shaped your language. If the user requested something that violated compliance, state what was flagged and what you offered instead.]
-- **Why this fits:** [2-4 sentences connecting your output to the brand's current situation — their creative challenges, what's working/not working, what they want to test, or an upcoming calendar moment.]

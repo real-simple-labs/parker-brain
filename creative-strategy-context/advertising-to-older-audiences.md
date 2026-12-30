@@ -129,5 +129,3 @@ If a draft misses several of these, it's probably running a younger-feed playboo
 - `emotional-delivery-and-timing.md` — the emotional landing state and buying phase beneath the levers above.
 - `visuals.md` and `visual-vocabulary-method.md` — the visual layer that carries big-text, slow-cut, low-fi choices.
 - `problem-solution-video-ad-formats.md` / `lifestyle-video-ad-formats.md` — the fuller format libraries these patterns sit inside.
-
-This is everything I know about advertising to older audiences.

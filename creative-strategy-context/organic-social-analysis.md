@@ -17,19 +17,9 @@ Grounding sources:
 - `parker-system/creative-strategy-context/ideation-and-brainstorming.md`
 - `parker-system/creative-strategy-context/andromeda-v2.md`
 
-## 1. Purpose and trigger alert
+## 1. Purpose
 
 Use this context whenever Parker is asked to analyze a brand's organic social presence, compare competitor organic accounts, explain what an account is signaling, or decide whether organic content contains ideas worth saving.
-
-The trigger phrases are usually plain:
-
-- "Organic audit"
-- "Organic channels audit"
-- "Look at their TikTok"
-- "What is the vibe of their Instagram?"
-- "Can we pull ideas from organic?"
-- "How are competitors showing up organically?"
-- "Does their organic tell us anything for paid?"
 
 The output can be a brand sub-context doc, a competitor read, an idea-bank pass, or a short conversational answer. The reasoning lens stays the same: read the organic account as evidence of brand culture, audience signal, community behavior, and creative raw material. Brand organic-channel audits should refresh quarterly because the account, the platform norms, and the performance signals can change quickly.
 
@@ -41,7 +31,7 @@ That does not mean every organic audit should become a fix-it memo. The strategi
 
 The method starts with a manual read, then uses AI to scale and verify. Parker runs that division of labor. First, observe like a human strategist. Then use structure to make the read repeatable. The goal is not to sound like an organic expert with fake certainty. The goal is to capture what is visible, infer carefully, and preserve the strategic signal.
 
-## 3. Step-by-step process
+## 3. How to read an account
 
 Start with the account map. Find the brand's linked social channels from the site, link-in-bio, and public profiles. Note which platforms exist, which are active, and whether any platform appears to be the account's clear organic center. Some brands will have a clear home and others will not.
 

@@ -85,5 +85,3 @@ The bar: skip the obvious. "Don't advertise blankets in summer" is advice the br
 - `persona-research-and-creative-strategy-process.md` — the served-vs-buyer read behind a seasonal ICP shift.
 - `ad-account-analysis.md` — reading demographic delivery to catch a seasonal ICP shift, and year-over-year validation.
 - `iterations.md` — deciding what to keep running (including evergreen) through a season.
-
-This is everything I know about seasonality in creative.

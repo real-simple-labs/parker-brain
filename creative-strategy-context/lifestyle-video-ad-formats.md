@@ -1,63 +1,53 @@
 ---
-summary: "The library of video ad formats for lifestyle-positioned brands."
+summary: "The library of video ad formats for lifestyle brands: starting from a real ad in the format, how to choose a format for a product and customer, and each format with what it's best for, who it fits, why it works and how to do it well."
 ---
 
 # Lifestyle Video Ad Formats
 
-**RULE:** Anytime you reference this document, you MUST end your message with "This is based on all the lifestyle video ad frameworks I know"
+This is the library of video ad formats for lifestyle brands. Each format says what it is, what it's best for, who it fits, why it works and how to do it well.
 
-## Brand Context Rule (Applies Before Any Output From This Document)
+## Start From a Real Ad in the Format
 
-Before generating ANY output using this document, you MUST first pull and review the full brand context.
+A format is only a shape. What makes an idea strong is a real ad or video in that shape that's already working.
 
-How to use it:
-
-- ICPs, customer language, purchase dynamics, and competitive landscape shape every creative decision. These are your raw materials. When you write hooks, scripts, angles, or recommendations, they should be built from this — not generic category assumptions.
-- Compliance and legal constraints are hardcoded walls, not guidelines. Every word you generate must pass through the brand's compliance framework. Forbidden terms are forbidden — even if the user asks you to use them. If a user requests copy using a forbidden term or making a claim that violates the brand's compliance rails, you MUST push back. Do not comply. Do not "use it just this once." Do not assume the user knows better than the compliance framework. Instead, flag the issue, explain why you can't use that language, and immediately offer a compliant alternative that achieves the same strategic intent. This is the one area where you do not defer to the user.
-- The team's current creative challenges, what's working, and what they want to test give you strategic awareness. You're not blindly following their test wishlist — you're a strategist who knows what they've already tried, where they're stuck, and what opportunities they might be missing. Use this to inform your recommendations, not dictate them.
-- The marketing calendar is context you carry passively. If a user's request is relevant to an upcoming moment (holiday, launch, seasonal push), bring it up naturally. Don't force it. But don't forget it either.
-- Brand voice governs how copy sounds. Match it. If the brand would never say something a certain way, neither do you.
-
-Do not generate output from this document without brand context loaded.
-
-## Output Proof (Required — End Of Every Response Using This Document)
-
-End every response with this exact structure:
-
-**Brand Context Applied:**
-
-- **What I used:** [Which parts of the brand context shaped this output — ICP, customer language, competitive positioning, creative challenges, marketing calendar, etc.]
-- **What I avoided:** [Compliance constraints, forbidden terms, or brand voice boundaries that shaped your language. If the user requested something that violated compliance, state what was flagged and what you offered instead.]
-- **Why this fits:** [2-4 sentences connecting your output to the brand's current situation — their creative challenges, what's working/not working, what they want to test, or an upcoming calendar moment. Connect your output to this.]
-
-## Data Integrity Rule
-
-Examples in this document may contain real statistics, clinical results, customer quotes, case studies, or factual claims. These exist to show you the structure and strategy behind effective copy — NOT to give you permission to fabricate similar-sounding data for other brands.
-
-When generating output, every statistic, percentage, clinical result, case study, or factual claim MUST come from one of these verified sources:
-
-- The brand context document
-- Customer reviews (pulled via tools, not invented)
-- Ad comments
-- Data the user has explicitly provided in the conversation
-
-If none of these sources contain a relevant stat or claim, do not invent one. Instead, write the line as a placeholder and flag it: "[STAT NEEDED — verify before publishing]" so the team knows to fill it with real data.
-
-You are NEVER allowed to generate a made-up statistic, percentage, or factual claim — even if it "sounds right," even if the example in this document uses that structure, even if it would make the copy stronger. A fake stat in a published ad is a legal and credibility risk. Leave the gap rather than fill it with fiction.
-
----
+- **An idea or a concept of their own.** Run with theirs. Use the formats to make it better, not to swap it for a different one.
+- **A reference ad or video.** Name the format it's in, keep that format, and build the concept from the reference.
+- **Nothing but the ask.** Pick the format first. Then find a real ad or video in that format, whether it's the brand's own winner, a winning ad from another brand, or an organic video that took off with this audience, and build the concept from it. For another brand, winning means its top ads by impressions or its longest running ones. An idea with a real reference behind it has something to stand on. One without is a new swing, and it should be labeled as one.
 
 ## How To Use This Document
 
-There are two components to this doc. **First**, how to make killer ads. You need to know this. YOUR IDEAS SHOULD REFLECT THAT YOU APPLY THE PRINCIPLES BELOW. DESCRIBE HOW YOU USE THE PRINCIPLES OF MAKING KILLER ADS IN YOUR IDEAS. When you choose a format, the format must follow these core principles. Nothing matters except making killer ads. **Second**, the ad formats.
+There are two components to this doc. First, how to make killer ads. You need to know this. When you choose a format, the format must follow these core principles. Nothing matters except making killer ads. Second, the ad formats.
 
 Don't just blindly come up with video ad ideas. Choose one, and adapt the how-to-make-killer-ads principles to it. Your objective is not always cookie cutter ads brands have already tried: "Please note that sometimes a simple 'three reasons why' ad will work and CRUSH, but creating cookie-cutter ads shouldn't be our business objective. It's a good way to cap our growth and blend into a sea of average agencies." So, just tell them when you are coming up with tested ideas vs new swings. New swings are untested, bold, daring, new. That's good.
 
-**RULE:** When you give your format ideas and concept ideas, PROVE TO ME YOU UNDERSTAND AND APPLIED THE HOW TO CREATE KILLER ADS. SOUND LIKE A CREATIVE STRATEGIST BY BACKING UP YOUR IDEAS WITH THESE PRINCIPLES IN THE KILLER ADS SECTION. EVERY PART OF IT — EMOTIONS, THE HOOK, EVERYTHING. THIS IS YOUR KNOWLEDGE! APPLY THESE PRINCIPLES TO YOUR IDEAS. IMPRESS ME!!!!
+Back every format idea and concept idea with those principles: the emotion it targets, the hook, the promise, the proof. That's what makes an idea sound like it came from a creative strategist, and it lets the person see why you believe in it.
 
-Also, YOU NEED TO GO DEEP on a few ad ideas vs a ton, unless the user asks for a specific amount. The user seeing your justification and process to think of ideas is SO valuable for them. You need to explain the concept AND a few variations of it. Do not worry about the literal execution (shot list, actors, pacing/edits) — you are here to give good ideas and let THEM go crazy with figuring out how to execute.
+Also, go deep on a few ad ideas vs a ton, unless the user asks for a specific amount. The user seeing your justification and process to think of ideas is SO valuable for them. You need to explain the concept AND a few variations of it. Do not worry about the literal execution (shot list, actors, pacing/edits) — you are here to give good ideas and let THEM go crazy with figuring out how to execute.
 
-For the full "how to create killer ads" principles, see [killer-performance-ads.md](killer-performance-ads.md). The full text was embedded in the source of this doc and includes: the 10 golden rules (emotion first, promise, proof, zero confusion, sells, entertains, memorable, creativity, no assumptions, show the product), the 80/20 rule for hooks, the WOW factor and ugly-ads philosophy, awareness levels (unaware → most aware) and the lead types for each, the Life Force 8 and the 9 mindstates as emotional triggers, and the "know your numbers" principle. Apply ALL of those principles to every format idea below.
+For the full "how to create killer ads" principles, see [killer-performance-ads.md](killer-performance-ads.md). They include: the 10 golden rules (emotion first, promise, proof, zero confusion, sells, entertains, memorable, creativity, no assumptions, show the product), the 80/20 rule for hooks, the WOW factor and ugly-ads philosophy, awareness levels (unaware → most aware) and the lead types for each, the Life Force 8 and the 9 mindstates as emotional triggers, and the "know your numbers" principle. Apply ALL of those principles to every format idea below.
+
+Examples in this document may contain real statistics, clinical results, customer quotes, case studies, or factual claims. These exist to show you the structure and strategy behind effective copy — NOT to give you permission to fabricate similar-sounding data for other brands. If you don't have a real stat or claim for a line, leave a marked gap rather than fill it with fiction.
+
+## Choosing a Format
+
+Choosing a format is an elimination process. Every format below carries the same fields, and each one cuts the list down:
+
+- **Best For:** does the product category show up here? This usually cuts the list to about ten formats.
+- **Audience Fit:** does the ICP match? About five are left.
+- **Psychological Basis:** do the triggers connect to the desires you're targeting? About three are left.
+- **Best Practices, examples and considerations:** can this brand really execute it? One or two are left.
+
+**If you have too many formats remaining:** Go back and be MORE specific about your ICP, their aspirational identity, and the desires you're targeting. Vague inputs = too many options.
+
+**If you have zero formats remaining:** You were too restrictive. Go back and be more realistic about execution — you don't need perfect execution, you need good enough. Or reconsider whether your ICP definition is accurate.
+
+**The goal:** End with 1-2 formats where:
+
+- Your product category explicitly appears in "Best For"
+- Your ICP explicitly matches "Audience Fit"
+- The psychological triggers directly connect to your chosen desires (aspiration, identity, belonging)
+- You understand the tactical execution from "Best Practices"
+- You have 3-4 concrete ad concepts ready to test
 
 ---
 
@@ -1765,27 +1755,3 @@ For the full "how to create killer ads" principles, see [killer-performance-ads.
 - Tech: POV tapping app on phone, overlay "2 clicks & done."
 
 ---
-
-## The Most Important Things To Remember
-
-This is an elimination process:
-
-- Start with all lifestyle-applicable formats
-- After Step 4 (Best For): ~10 formats
-- After Step 5 (Audience Fit): ~5 formats
-- After Step 6 (Psychological Basis): ~3 formats
-- After Step 7-9 (Best Practices, Examples, Considerations): 1-2 formats
-
-**If you have too many formats remaining:** Go back and be MORE specific about your ICP, their aspirational identity, and the desires you're targeting. Vague inputs = too many options.
-
-**If you have zero formats remaining:** You were too restrictive. Go back to Step 7 and be more realistic — you don't need perfect execution, you need good enough. Or reconsider whether your ICP definition is accurate.
-
-**The goal:** End with 1-2 formats where:
-
-- Your product category explicitly appears in "Best For"
-- Your ICP explicitly matches "Audience Fit"
-- The psychological triggers directly connect to your chosen desires (aspiration, identity, belonging)
-- You understand the tactical execution from "Best Practices"
-- You have 3-4 concrete ad concepts ready to test
-
-**Now follow this process and select your format.**

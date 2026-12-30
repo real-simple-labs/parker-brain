@@ -15,11 +15,11 @@ import tempfile
 import unittest
 from unittest import mock
 
-from test_runtime_hooks import FACTORY
+from test_runtime_hooks import FACTORY, local_env
 
 SCRIPT = FACTORY / "scripts/scaffold-brain.py"
 SYNC = FACTORY / "scripts/sync-executable-layer.py"
-ENV = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_NOSYSTEM": "1"}
+ENV = local_env(GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1")
 GIT_ID = ["-c", "user.name=Scaffold Test", "-c", "user.email=scaffold@example.invalid",
           "-c", "core.autocrlf=false", "-c", "commit.gpgsign=false",
           "-c", "protocol.file.allow=always"]
@@ -113,6 +113,12 @@ class Scaffold(unittest.TestCase):
                      "AGENTS.md", ".codex/config.toml", "scripts/voice-lint.py"):
             self.assertIn(path, tree)
         self.assertEqual(tree["scripts/voice-lint.py"]["mode"], "100755")
+        # Parker Desktop writes parker-context/ from the database; git must never pick it up.
+        self.assertEqual(tree[".gitignore"]["mode"], "100644")
+        self.assertIn("parker-context/", tree[".gitignore"]["content"].splitlines())
+        # installed packages and build output never go into the brain (v46)
+        for rule in ("node_modules/", ".next/", "__pycache__/", ".venv/", "*.js.map", "*.css.map"):
+            self.assertIn(rule, tree[".gitignore"]["content"].splitlines())
         self.assertEqual(tree["CLAUDE.md"]["mode"], "100644")
         self.assertNotIn("BUILD-STATUS.md", tree)
         self.assertNotIn("running-notes/refresh-schedule.md", tree)
@@ -124,8 +130,22 @@ class Scaffold(unittest.TestCase):
         tree = {item["path"]: item for item in self.manifest["tree"]}
         for src, dest in self.bundle.items():
             self.assertEqual(tree[dest]["content"].encode("utf-8"), (FACTORY / src).read_bytes(), dest)
+            if scaffold.ships_placeholder_verbatim(dest):
+                continue  # a skill that owns its {{...}} slot ships the token verbatim
             for token in scaffold.TOKENS:
                 self.assertNotIn(token, tree[dest]["content"], dest)
+
+    def test_a_skill_can_ship_its_own_placeholder_verbatim(self):
+        tree = {item["path"]: item for item in self.manifest["tree"]}
+        dest = ".claude/skills/collaborative-brief-artifact/template.html"
+        self.assertIn(dest, tree)
+        self.assertTrue(scaffold.ships_placeholder_verbatim(dest))
+        # the skill's own {{BRAND_NAME}} slot survives into the manifest content...
+        self.assertIn("{{BRAND_NAME}}", tree[dest]["content"])
+        # ...and render leaves it untouched, so the brain gets the literal slot to fill.
+        self.assertEqual(scaffold.render(tree[dest]["content"], values(), dest), tree[dest]["content"])
+        # a normal bundle file gets no such exemption.
+        self.assertFalse(scaffold.ships_placeholder_verbatim(".claude/skills/dream/SKILL.md"))
 
     def test_seeds_are_clean(self):
         tree = {item["path"]: item["content"] for item in self.manifest["tree"] if "content" in item}
@@ -143,7 +163,7 @@ class Scaffold(unittest.TestCase):
             self.assertNotIn("> Status", rendered[path], path)
             self.assertNotIn("> Template for", rendered[path], path)
         sync = rendered["running-notes/standard-sync.md"]
-        self.assertIn("- **Posture:** `follow`\n", sync)
+        self.assertIn("- **Posture:** `follow`\n- **Auto-update:** on\n", sync)
         self.assertIn("- **Pinned release:** v99\n", sync)
         self.assertIn("- **Migrations applied through:** v99\n", sync)
         self.assertIn(f"- **Factory remote:** {scaffold.FACTORY_REMOTE}\n", sync)
@@ -162,6 +182,18 @@ class Scaffold(unittest.TestCase):
             "github_repo_url": IDENTITY["repo_url"], "parker_brain_version": "v99",
             "created_at": "2026-09-25", "usage_logging": {"enabled": False}})
         self.assertIn("release v99", rendered[".scaffolded"])
+
+    def test_the_folders_the_build_fills_start_with_a_readme_that_is_not_a_doc(self):
+        tree = {item["path"]: item for item in self.manifest["tree"]}
+        for folder in ("sub-context-docs", "personas", "source-pulls", "competitors", "audits",
+                       "strategy", "idea-bank", "sprints", "briefs", "expert-insights"):
+            readme = tree[f"{folder}/README.md"]
+            self.assertEqual(readme["mode"], "100644", folder)
+            self.assertIn("It is not one of the folder's docs", readme["content"], folder)
+            self.assertIn("parker-system/", readme["content"], folder)
+            for token in scaffold.TOKENS:
+                self.assertNotIn(token, readme["content"], folder)
+        self.assertIn("A README is never one of the folder's docs", tree["CLAUDE.md"]["content"])
 
     def test_render_is_one_pass(self):
         sneaky = scaffold.token_values("{{BRAND_ID}}", "7", "", "2026-01-01")
@@ -229,6 +261,46 @@ class Scaffold(unittest.TestCase):
         self.assertEqual(config["usage_logging"], {"enabled": True})
         self.assertEqual(config["parker_brain_version"], "v99")
 
+    def test_init_adds_parker_context_to_an_existing_gitignore(self):
+        brand = self.brand("ignore brand")
+        (brand / ".gitignore").write_text("node_modules/\n.env")  # no final newline
+        result = self.init(brand)
+        self.assert_init_ok(result)
+        self.assertIn(".gitignore: added parker-context/", result.stdout)
+        lines = (brand / ".gitignore").read_text(encoding="utf-8").splitlines()
+        self.assertEqual(lines[:2], ["node_modules/", ".env"])
+        self.assertEqual(lines.count("parker-context/"), 1)
+        self.assertEqual(lines.count("node_modules/"), 1)
+        self.assertIn("*.css.map", lines)
+        # each rule lands under its own comment from the seed
+        build = next(i for i, line in enumerate(lines) if line.startswith("# Installed packages"))
+        self.assertLess(lines.index("parker-context/"), build)
+        self.assertLess(build, lines.index(".next/"))
+        again = self.init(brand)
+        self.assert_init_ok(again)
+        self.assertIn(".gitignore: kept", again.stdout)
+        self.assertEqual((brand / ".gitignore").read_text(encoding="utf-8").splitlines(), lines)
+
+    def test_init_keeps_a_gitignore_that_already_ignores_the_folder(self):
+        brand = self.brand("ignored brand")
+        mine = "parker-context\n/node_modules\n.next \n*.js.map/\n .nuxt/\n"
+        (brand / ".gitignore").write_text(mine)
+        self.assert_init_ok(self.init(brand))
+        text = (brand / ".gitignore").read_text(encoding="utf-8")
+        lines = text.splitlines()
+        # parker-context is covered, so only the build group comes in, with its own comment
+        self.assertTrue(text.startswith(mine + "\n# Installed packages"), text)
+        self.assertNotIn("parker-context/", lines)
+        self.assertNotIn("brand-context", text)
+        # `.next` covers `.next/` (git drops the trailing space); `/node_modules` covers
+        # only the top folder, a folder-only `*.js.map/` misses the files, and
+        # ` .nuxt/` names a folder with a leading space, so their rules come in
+        self.assertNotIn(".next/", lines)
+        self.assertIn("node_modules/", lines)
+        self.assertIn(".nuxt/", lines)
+        self.assertIn("*.js.map", lines)
+        self.assertTrue(text.endswith("*.css.map\n"), text)
+
     def test_init_refuses_a_built_brain_and_a_missing_mount(self):
         built = self.brand("built brand")
         (built / "CLAUDE.md").write_text("# Parker — a built brain\n")
@@ -253,6 +325,76 @@ class Scaffold(unittest.TestCase):
         self.assert_init_ok(result)
         self.assertIn("wrote 1 files", result.stdout)
         self.assertEqual((brand / "running-notes/brand-rules.md").read_text(), "team notes\n")
+
+    def test_undo_build_goes_back_to_the_scaffold_not_an_empty_folder(self):
+        # A build got past its first real phase (the marker is off), then was stopped and
+        # its docs taken away. What says a build ran goes; the scaffold and the team's stay.
+        brand = self.brand("stopped brand")
+        self.assert_init_ok(self.init(brand))
+        (brand / ".scaffolded").unlink()
+        (brand / "BUILD-STATUS.md").write_text("# Build status\n")
+        (brand / "prompts-run-log").mkdir()
+        (brand / "prompts-run-log/2026-10-06-full-buildout.md").write_text("log\n")
+        config = json.loads((brand / "parker_config.json").read_text(encoding="utf-8"))
+        config.update(run_id="run-1", usage_logging={"enabled": True})
+        (brand / "parker_config.json").write_text(json.dumps(config))
+        (brand / "running-notes/brand-rules.md").write_text("intake answers\n")
+        (brand / "brand-context").mkdir()
+        (brand / "brand-context/brand.md").write_text("from Parker's sync\n")
+        (brand / ".claude/skills/hooks/SKILL.md").unlink()
+        self.assertEqual(self.init(brand).returncode, 2)  # a plain init still refuses
+
+        dry = self.init(brand, "--undo-build", "--dry-run")
+        self.assert_init_ok(dry)
+        self.assertIn("would remove BUILD-STATUS.md, prompts-run-log/, the run_id", dry.stdout)
+        self.assertTrue((brand / "BUILD-STATUS.md").exists())
+
+        result = self.init(brand, "--undo-build")
+        self.assert_init_ok(result)
+        self.assertIn("removed BUILD-STATUS.md, prompts-run-log/, the run_id", result.stdout)
+        # Parker Desktop's "not built yet" state: the marker, and no status file.
+        self.assertTrue((brand / ".scaffolded").is_file())
+        self.assertFalse((brand / "BUILD-STATUS.md").exists())
+        self.assertFalse((brand / "prompts-run-log").exists())
+        self.assertTrue((brand / ".claude/skills/hooks/SKILL.md").is_file())
+        config = json.loads((brand / "parker_config.json").read_text(encoding="utf-8"))
+        self.assertNotIn("run_id", config)
+        self.assertEqual(config["usage_logging"], {"enabled": True})
+        self.assertEqual((brand / "running-notes/brand-rules.md").read_text(), "intake answers\n")
+        self.assertEqual((brand / "brand-context/brand.md").read_text(), "from Parker's sync\n")
+
+        # A cancel that deleted the status file but left the build log is still undone.
+        (brand / ".scaffolded").unlink()
+        (brand / "prompts-run-log").mkdir()
+        (brand / "prompts-run-log/2026-10-06-full-buildout.md").write_text("log\n")
+        self.assert_init_ok(self.init(brand, "--undo-build"))
+        self.assertTrue((brand / ".scaffolded").is_file())
+        self.assertFalse((brand / "prompts-run-log").exists())
+
+        # A stop that already wiped everything the build added, the scaffold its own
+        # Phase 0 laid down included, gets the whole scaffold back.
+        for path in brand.iterdir():
+            if path.name in (".git", ".gitmodules", "parker-system", "brand-context"):
+                continue
+            if path.is_dir() and not path.is_symlink():
+                shutil.rmtree(path)
+            else:
+                path.unlink()
+        self.assert_init_ok(self.init(brand, "--undo-build"))
+        self.assertIn("wrote 0 files", self.init(brand).stdout)
+        self.assertTrue((brand / ".scaffolded").is_file())
+        self.assertIn("Not built yet", (brand / "CLAUDE.md").read_text(encoding="utf-8"))
+
+    def test_undo_build_refuses_a_finished_build(self):
+        built = self.brand("finished brand")
+        (built / "CLAUDE.md").write_text("# Parker — a built brain\n")
+        (built / "prompts-run-log").mkdir()
+        (built / "prompts-run-log/BUILD-STATUS.md").write_text("complete\n")
+        result = self.init(built, "--undo-build")
+        self.assertEqual(result.returncode, 2)
+        self.assertIn("no stopped build", result.stderr)
+        self.assertFalse((built / ".scaffolded").exists())
+        self.assertTrue((built / "prompts-run-log/BUILD-STATUS.md").exists())
 
     def test_restore_copies_repairs_edited_method_files_only(self):
         brand = self.brand("restore brand")
@@ -540,7 +682,7 @@ class Scaffold(unittest.TestCase):
         writes = [(m, p) for m, p, _ in calls if m != "GET"]
         self.assertEqual(writes, [("POST", "/repos/o/r/git/trees"), ("POST", "/repos/o/r/git/commits"),
                                   ("PATCH", "/repos/o/r/git/refs/heads/main")])
-        self.assertEqual(calls[4][2]["base_tree"], "tree0")  # keeps a LICENSE or .gitignore
+        self.assertEqual(calls[4][2]["base_tree"], "tree0")  # keeps a LICENSE
         tree = {item["path"]: item for item in calls[4][2]["tree"]}
         self.assertEqual(json.loads(tree["parker_config.json"]["content"])["brand_name"], IDENTITY["brand_name"])
         self.assertNotIn("{{BRAND_NAME}}", tree["CLAUDE.md"]["content"])

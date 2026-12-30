@@ -1,12 +1,22 @@
 ---
-summary: "The reference taxonomy of hook formats with real examples — the named formats and what each one is."
+summary: "The reference for hooks: starting from a hook that already works, what the first seconds have to do, the named hook formats with real examples of each, platform and audience differences, and the must-haves for every hook."
 ---
 
-# Hooks Context Document
+# Hooks
 
 This is the **reference taxonomy** for hooks — the proven formats and real examples. It is deliberately not a how-to. The *why* behind hooks (the cognitive mechanisms) lives in `hook-psychology.md`; the *how* — analyze the brand, pick the format, write to a specific ICP and emotion, and the compliance and output rules — is the **hooks skill** at `skills/hooks/`. Read this to know what the formats are and to see them done well; generate through the skill.
 
 Examples below include real stats, quotes, and results from real ads. They are here to show structure and strategy — not numbers to reuse, and not lines to paste to a user. Never fabricate a stat to match one; that discipline, and how to source real ones, lives in the hooks skill.
+
+## Start From a Hook That Already Works
+
+A hook invented from nothing is a guess. A hook that already stopped real people is evidence. So the first move is to find one, not to write one.
+
+- **A hook, and an ask to make it better.** Improve that hook. Keep its idea and its shape, and tighten what's loose: the first word, the length, the promise, the visual it sits on. Don't swap it for a different one.
+- **A script, an ad or a reference.** The hook comes from there. Keep the type of hook the source uses, and write it for this brand's customer.
+- **Nothing but the ask.** Look first at what's already working: the hooks on the brand's top ads, the hooks on winning ads in and around the category, and organic videos that took off with this audience. For another brand, winning means its top ads by impressions or its longest running ones. Take the one that fits and rebuild it for the brand. The formats below help you name what you're looking at and find more like it.
+
+When you adapt a hook, translate the mechanism, not the surface. What made it work is the tension it opens, the person it calls out, or the promise it makes. Keep that, and change the words to this brand's customer and this brand's product.
 
 ## Hook Philosophy & Foundation
 

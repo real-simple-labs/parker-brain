@@ -182,5 +182,3 @@ Two commitments have to be made earlier than feels necessary, because both are s
 - `creator-briefs.md` — briefing the creators whose openers get banked ahead of the offer.
 - `killer-performance-ads.md` — the bar the emotional-payoff creative is graded against.
 - `new-product-launches.md` — launches that ride a gifting window inherit both methods.
-
-This is everything I know about gifting and Q4 creative

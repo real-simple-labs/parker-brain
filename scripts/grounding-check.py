@@ -20,7 +20,7 @@ Three checks, all cold:
    decorative citation.
 
 3. RECEIPT PRESENCE — the output contracts require visible receipts
-   (Brand Context Applied, Voice Review, the sign-off stamps). Reports
+   (Brand Context Applied, Voice Review). Reports
    which are present and which are absent; the reviewer knows which the
    deliverable type requires.
 
@@ -41,8 +41,6 @@ import time
 RECEIPTS = [
     "Brand Context Applied",
     "Voice Review",
-    "This is everything I know about",
-    "This is based on everything",
 ]
 
 # Layout prefixes a cited path may resolve under: factory and brand-brain shapes.

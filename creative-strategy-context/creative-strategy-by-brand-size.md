@@ -51,5 +51,3 @@ A second axis that moves with spend: whose hands are on the creative. The guidan
 - `ad-account-analysis.md` — how to read new-audience reach (CPMR, frequency) and top spenders.
 - `advertising-to-older-audiences.md` — the new-persona unlock example in depth.
 - `customer-review-mining-method.md` — how to actually index reviews and comments to find the real customer.
-
-This is everything I know about tailoring creative strategy to brand size.
