@@ -9,7 +9,7 @@ Parker Desktop is going to keep a short part of its own in a brain's `CLAUDE.md`
 - **When the tags don't pair up**, or there are two parts, nothing is taken out: an update leaves the file alone as the team's, and `--restore-copies` puts the released file back, as it does with every edited copy.
 - **A file that holds only the part** is not a copy of ours. A team that deleted `AGENTS.md` doesn't get it back from an update. `init --restore-copies` puts back missing files, this one too, and keeps the part.
 
-The brain's `CLAUDE.md` needs nothing: no script writes it after the build, and migrations change exact sentences or add a paragraph at the end.
+The brain's `CLAUDE.md` needs nothing. No script compares it with a release. `propagate-to-brand-brains.sh` refreshes its own marked block there and, in a flat brain, the `parker-system/` paths; the part has neither. Migrations change exact sentences or add a paragraph at the end.
 
 ## Migration
 
