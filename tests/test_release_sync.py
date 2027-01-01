@@ -235,6 +235,77 @@ class ReleaseSync(unittest.TestCase):
             self.assertIn(".claude/skills/mine/SKILL.md", out)
             self.assertEqual((root / ".claude/skills/mine/SKILL.md").read_text(encoding="utf-8"), "Fixture team edit\n")
 
+    def test_parker_desktop_part_of_agents_md_is_kept(self):
+        helpers = runpy.run_path(str(SYNC))
+        split, join = helpers["split_desktop_part"], helpers["with_desktop_part"]
+        part = (b"<!-- parker-desktop:start v1 (Write your own text outside it.) -->\n"
+                b"## Parker Desktop\n\nRead `.parker/status.md`.\n<!-- parker-desktop:end -->")
+        bom = b"\xef\xbb\xbf"
+        for own in (b"rules\n", b"rules", b"rules\n\n", bom + b"rules\n"):
+            self.assertEqual(split(own + b"\n" + part + b"\n"), (own, part))
+            self.assertEqual(split(own), (own, b""))
+        crlf = part.replace(b"\n", b"\r\n")
+        self.assertEqual(split(b"rules\r\n\r\n" + crlf + b"\r\nmore\r\n"), (b"rules\r\nmore\r\n", crlf))
+        # At the top of a long file, and alone in a file.
+        self.assertEqual(split(part + b"\n\nrules\n"), (b"rules\n", part))
+        self.assertEqual(split(bom + part + b"\n\nrules\n"), (bom + b"rules\n", part))
+        self.assertEqual(split(part + b"\n"), (b"", part))
+        # Nobody can say which text is the team's: left as it is.
+        for broken in (part[:-10] + b"\n", part + b"\n" + part + b"\n", b"a <!-- parker-desktop:end -->\n"):
+            self.assertEqual(split(broken), (broken, b""))
+        self.assertEqual(join(b"new\n", crlf), b"new\n\n" + part + b"\n")
+        self.assertEqual(join(b"new\n", b""), b"new\n")
+
+        with tempfile.TemporaryDirectory(prefix="parker desktop part test ") as directory:
+            root = Path(directory).resolve()
+            mount = root / "parker-system"
+            source = mount / "templates/brand-routines/AGENTS.md"
+            source.parent.mkdir(parents=True)
+            env = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_NOSYSTEM": "1"}
+
+            def git(*args):
+                subprocess.run(
+                    ["git", "-c", "user.name=Runtime Test", "-c", "user.email=runtime@example.invalid",
+                     "-c", "core.autocrlf=false", "-c", "commit.gpgsign=false", *args],
+                    cwd=mount, env=env, check=True, capture_output=True, text=True,
+                )
+
+            git("init", "-q")
+            for version in ("v1", "v2", "v3"):
+                source.write_bytes(f"brand agents {version}\n".encode())
+                git("add", "-A")
+                git("commit", "-qm", f"Fixture {version}")
+                git("tag", version)
+
+            agents = root / "AGENTS.md"
+
+            def sync(text, old="v2"):
+                if text is not None:
+                    agents.write_bytes(text)
+                result = subprocess.run([sys.executable, str(SYNC), "--from", old],
+                                        cwd=root, env=env, capture_output=True, text=True, timeout=60)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                return result.stdout, agents.read_bytes()
+
+            tail = b"\n" + part + b"\n"
+            out, text = sync(b"brand agents v2\n" + tail)
+            self.assertIn("refreshed: AGENTS.md", out)
+            self.assertEqual(text, b"brand agents v3\n" + tail)
+            out, text = sync(None)
+            self.assertIn("already current: 1", out)
+            self.assertEqual(text, b"brand agents v3\n" + tail)
+            out, text = sync(b"brand agents v1\n" + tail)
+            self.assertIn("refreshed: AGENTS.md (was an older factory copy)", out)
+            self.assertEqual(text, b"brand agents v3\n" + tail)
+            # The team's own words are theirs, with or without the part.
+            out, text = sync(b"brand agents v2\nOur rule.\n" + tail)
+            self.assertIn("left alone", out)
+            self.assertEqual(text, b"brand agents v2\nOur rule.\n" + tail)
+            # The team deleted our copy, and Desktop made a file for its part.
+            out, text = sync(part + b"\n")
+            self.assertIn("left deleted", out)
+            self.assertEqual(text, part + b"\n")
+
     def test_routine_skill_twins_match_except_dream(self):
         # The factory's own copy of a routine skill never ships (the routine
         # bundle wins the name), but a brain built by hand before v23 could hold

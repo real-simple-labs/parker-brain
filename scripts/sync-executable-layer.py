@@ -31,6 +31,11 @@ has the rules.
 Schedule recipes (schedules/*.md) get one normalization: the `- **Status:**` line
 that /setup-routines stamps per-account is ignored when comparing, and the brand's
 stamped line is preserved when copying, so an armed schedule doesn't read as edited.
+
+AGENTS.md gets another: Parker Desktop keeps a part of its own in it, between
+`<!-- parker-desktop:start v1 ... -->` and `<!-- parker-desktop:end -->`. The part is
+left out when comparing and put back when copying, so the team's copy still reads as
+untouched and the part is never lost or doubled.
 """
 
 import argparse
@@ -43,6 +48,9 @@ from pathlib import Path
 MOUNT = Path("parker-system")
 STATUS_LINE = re.compile(r"^- \*\*Status:\*\*", re.MULTILINE)
 SKIP_NAMES = {"__pycache__", ".DS_Store"}
+# Parker Desktop's own part of AGENTS.md: two whole lines and all between them.
+DESKTOP_START = re.compile(rb"<!-- parker-desktop:start v\d+\b[^\r\n]*-->[ \t]*")
+DESKTOP_END = re.compile(rb"<!-- parker-desktop:end -->[ \t]*")
 
 
 def git(*args: str) -> str:
@@ -77,6 +85,55 @@ def hash_file(path: Path) -> str:
         ["git", "-C", str(MOUNT), "hash-object", "--", str(path.resolve())],
         check=True, capture_output=True, text=True,
     ).stdout.strip()
+
+
+def hash_text(dest: str, text: bytes) -> str:
+    """hash_file for text that isn't on disk in this form: the same line-end
+    rules apply, since git is told the path it stands for."""
+    return subprocess.run(
+        ["git", "-C", str(MOUNT), "hash-object", "--stdin", "--path", dest],
+        check=True, capture_output=True, input=text,
+    ).stdout.decode().strip()
+
+
+def split_desktop_part(text: bytes) -> tuple[bytes, bytes]:
+    """The team's own text, and Parker Desktop's part (b"" when there is none).
+
+    Desktop adds the part with exactly one line end before it and one after it
+    (at the top of a long file: two after it), so taking those out gives back the
+    text from before, byte for byte. Tags that don't pair up, or more than one
+    part, are left as they are: then nobody can say which text is the team's."""
+    top = 3 if text.startswith(b"\xef\xbb\xbf") else 0
+    starts, ends = [], []
+    at = top
+    for line in text[top:].splitlines(keepends=True) if text else []:
+        bare = line.rstrip(b"\r\n")
+        if DESKTOP_START.fullmatch(bare):
+            starts.append(at)
+        elif DESKTOP_END.fullmatch(bare):
+            ends.append(at + len(bare))
+        at += len(line)
+    if len(starts) != 1 or len(ends) != 1 or ends[0] < starts[0]:
+        return text, b""
+    start, end = starts[0], ends[0]
+    part = text[start:end]
+
+    def line_end(at: int) -> int:
+        return 2 if text[at:at + 2] == b"\r\n" else 1 if text[at:at + 1] == b"\n" else 0
+
+    rest = end + line_end(end)
+    if start == top:
+        return text[:top] + text[rest + line_end(rest):], part
+    before = text[:start]
+    before = before[:-2] if before.endswith(b"\r\n") else before[:-1]
+    return before + text[rest:], part
+
+
+def with_desktop_part(new_text: bytes, part: bytes) -> bytes:
+    """A new factory copy with Desktop's part at its end, as Desktop adds it."""
+    if not part:
+        return new_text
+    return new_text + b"\n" + part.replace(b"\r\n", b"\n") + b"\n"
 
 
 def skippable(path: str) -> bool:
@@ -287,14 +344,18 @@ def main() -> int:
         if not safe_dest(dest):
             edited.append(dest)  # symlink / dir / escaping path: theirs, never touch it
             continue
-        if not dest_path.exists():
+        own, part = b"", b""
+        if dest == "AGENTS.md" and dest_path.exists():
+            own, part = split_desktop_part(dest_path.read_bytes())
+        # A file with only Desktop's part in it holds no copy of ours.
+        if not dest_path.exists() or (part and not own.strip()):
             if old_src:
                 deleted_by_team.append(dest)   # was shipped before; deleted is a decision
             else:
                 added.append(dest)             # genuinely new in this release
-                writes.append((dest_path, blob(args.new_tag, src)))
+                writes.append((dest_path, with_desktop_part(blob(args.new_tag, src), part)))
             continue
-        b = hash_file(dest_path)
+        b = hash_text(dest, own) if part else hash_file(dest_path)
         n = new[src]
         o = old.get(old_src) if old_src else None
         if b == n:
@@ -319,11 +380,11 @@ def main() -> int:
             continue
         if o is not None and b == o:
             updated.append(dest)
-            writes.append((dest_path, blob(args.new_tag, src)))
+            writes.append((dest_path, with_desktop_part(blob(args.new_tag, src), part)))
         elif b in shipped_versions(dest, args.new_tag, trees):
             updated.append(dest)
             stale.add(dest)
-            writes.append((dest_path, blob(args.new_tag, src)))
+            writes.append((dest_path, with_desktop_part(blob(args.new_tag, src), part)))
         else:
             edited.append(dest)
 

@@ -419,6 +419,20 @@ class Scaffold(unittest.TestCase):
         self.assertIn("- **Status:** active (armed 2026-09-25)", schedule.read_text(encoding="utf-8"))
         self.assertEqual((brand / "running-notes/brand-rules.md").read_text(), "team notes\n")
 
+        # Parker Desktop's own part of AGENTS.md is no edit, and it stays when
+        # the rest of the file is put back.
+        agents = brand / "AGENTS.md"
+        shipped = agents.read_bytes()
+        part = b"\n<!-- parker-desktop:start v1 -->\nRead `.parker/status.md`.\n<!-- parker-desktop:end -->\n"
+        agents.write_bytes(shipped + part)
+        untouched = run_script("init", "--target", str(brand), "--restore-copies")
+        self.assertIn("restored 0 method files", untouched.stdout)
+        self.assertEqual(agents.read_bytes(), shipped + part)
+        agents.write_bytes(b"Edited by mistake.\n" + shipped + part)
+        again = run_script("init", "--target", str(brand), "--restore-copies")
+        self.assertIn("restored 1 method files", again.stdout)
+        self.assertEqual(agents.read_bytes(), shipped + part)
+
         # --only restores just the named copies; a copy the team edited on purpose stays.
         team_skill = brand / ".claude/skills/get-started/SKILL.md"
         team_skill.write_bytes(team_skill.read_bytes() + b"\nOur team's own note.\n")
