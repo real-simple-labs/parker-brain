@@ -96,6 +96,8 @@ safe_dest = _sync["safe_dest"]
 is_schedule = _sync["is_schedule"]
 normalized = _sync["normalized"]
 merge_status = _sync["merge_status"]
+split_desktop_part = _sync["split_desktop_part"]
+with_desktop_part = _sync["with_desktop_part"]
 
 NOT_CAPTURED = "Not captured yet."
 
@@ -734,8 +736,11 @@ def restore_copies(factory: Factory, tag: str, args) -> int:
                 if normalized(current) == normalized(wanted):
                     continue
                 wanted = merge_status(wanted, current)  # keep the armed Status line
-            elif current == wanted:
-                continue
+            else:
+                own, part = split_desktop_part(current) if entry.path == "AGENTS.md" else (current, b"")
+                if own == wanted:
+                    continue
+                wanted = with_desktop_part(wanted, part)  # keep Parker Desktop's own part
         if not safe_dest(entry.path):
             problems.append(f"skipped {entry.path}: a symlink or folder is in the way")
             continue
